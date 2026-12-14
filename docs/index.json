@@ -1,0 +1,102 @@
+{
+  "version": "0.2.0",
+  "catalog": "https://rnekhoda.github.io/jes/catalog.html",
+  "modules": [
+    {
+      "id": "brief",
+      "title": "Бриф",
+      "use": "сбор задания и проверка условий",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/brief.html"
+    },
+    {
+      "id": "goals",
+      "title": "Задачи",
+      "use": "что можно проверить и как",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/goals.html"
+    },
+    {
+      "id": "ideas",
+      "title": "Разгон",
+      "use": "замысел, неожиданный ход и эскиз",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/ideas.html"
+    },
+    {
+      "id": "text",
+      "title": "Текст",
+      "use": "чтение первоисточника",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/text.html"
+    },
+    {
+      "id": "discussion",
+      "title": "Дискуссия",
+      "use": "обсуждение с аргументами",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/discussion.html"
+    },
+    {
+      "id": "game",
+      "title": "Игра",
+      "use": "правила, пробный ход и разбор",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/game.html"
+    },
+    {
+      "id": "workshop",
+      "title": "Мастерская",
+      "use": "предмет, который помогает думать",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/workshop.html"
+    },
+    {
+      "id": "event",
+      "title": "Событие",
+      "use": "Шаббат, праздник, лагерь, шаббатон",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/event.html"
+    },
+    {
+      "id": "adapt",
+      "title": "Адаптация",
+      "use": "другая группа или условия",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/adapt.html"
+    },
+    {
+      "id": "recall",
+      "title": "Повторение",
+      "use": "самостоятельная попытка и перенос",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/recall.html"
+    },
+    {
+      "id": "review",
+      "title": "Экспертиза",
+      "use": "аудит готового пособия",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/review.html"
+    },
+    {
+      "id": "de-ai",
+      "title": "Редактура",
+      "use": "три режима de-ai по мотивам Sepia",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/de-ai.html"
+    },
+    {
+      "id": "visual",
+      "title": "Арт-дирекция",
+      "use": "визуальная идея и стиль серии",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/visual.html"
+    },
+    {
+      "id": "slides",
+      "title": "Презентация",
+      "use": "драматургия, слайды и проверка файла",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/slides.html"
+    },
+    {
+      "id": "stickers",
+      "title": "Стикеры",
+      "use": "серия реакций и печать",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/stickers.html"
+    },
+    {
+      "id": "images",
+      "title": "Изображения",
+      "use": "иллюстрации, афиши и мемы",
+      "url": "https://rnekhoda.github.io/jes/v/0.2.0/images.html"
+    }
+  ]
+}

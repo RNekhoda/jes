@@ -1,0 +1,122 @@
+"""Build the JES starter, portable plugin and static GitHub Pages. Python 3.10+."""
+from pathlib import Path
+from html import escape
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+import json
+import re
+import hashlib
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "docs"
+PLUGIN = ROOT / "plugins/jes"
+SKILL = PLUGIN / "skills/jes"
+BASE = "https://rnekhoda.github.io/jes/"
+WORD = "кипарис"
+SEP = "\n## Библиотека\n"
+
+
+def read(path):
+    return path.read_text(encoding="utf-8-sig").strip()
+
+
+def put(target, content):
+    path = OUT / target
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content.strip() + "\n", encoding="utf-8", newline="\n")
+
+
+def check(ok, err):
+    if not ok:
+        raise ValueError(err)
+
+
+def page(title, content):
+    return f"""<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)} · JES</title>
+<link rel="stylesheet" href="{BASE}paper.css"></head>
+<body><main>{content}</main></body></html>"""
+
+
+def render(template, values):
+    for k,v in values.items():
+        template = template.replace("%%" + k + "%%", escape(str(v)))
+    check("%%" not in template, "unknown template field")
+    return template
+
+
+def build():
+    meta = json.loads(read(PLUGIN / "plugin.json"))
+    version = meta["version"]
+    check(re.fullmatch(r"\d+\.\d+\.\d+", version), "version")
+    check(meta["name"] == "jes", "plugin")
+    hub = json.loads(read(ROOT / ".agents/plugins/marketplace.json"))["plugins"][0]
+    check(hub["name"] == "jes" and hub["source"]["path"] == "./plugins/jes", "marketplace")
+    raw = read(SKILL / "SKILL.md")
+    check(raw.startswith("---\nname: jes\ndescription: "), "frontmatter")
+    head, rest = raw.split("\n---\n", 1)[1].strip().split(SEP)
+    check(head.startswith("# JES " + version + " · "), "version mismatch")
+    online = head.strip() + "\n\n" + read(ROOT / "tools/online.md")
+    check(BASE+"catalog.html" in online and WORD not in online and len(online)<7600,"starter")
+    local = head.strip() + "\n\n## Работа с файлом\n\n" + (
+        "Это автономная версия. Используй карточки ниже по задаче. Не утверждай, что читал сайт. "
+        "На /JES проверка и /JES версия сообщи локальную версию и отсутствие сетевой проверки.")
+    modules, paths = [], []
+    files = [PLUGIN / "plugin.json", SKILL / "SKILL.md", SKILL / "agents/openai.yaml"]
+    for row in rest.splitlines():
+        if not row.startswith("- "):
+            continue
+        match = re.fullmatch(r"- \[([^\]]+)\]\(references/([a-z0-9-]+)\.md\) — (.+)",row)
+        check(match, "bad reference " + row)
+        name, key, trigger = match.groups()
+        path = SKILL / "references" / (key+".md")
+        check(path not in paths and path.is_file(), key)
+        paths.append(path)
+        doc = read(path)
+        title,body = doc.split("\n\n",1)
+        check(title.startswith("# ") and len(body)>120, "empty: "+key)
+        target = f"v/{version}/{key}.html"
+        content = f'<header><a href="{BASE}catalog.html">JES · Каталог</a> / {version}</header>'
+        content += f'<h1>{escape(title[2:])}</h1>'
+        content += "\n".join(f"<p>{escape(p).replace(chr(10),'<br>')}</p>" for p in body.split("\n\n"))
+        if key == "ideas":
+            content += f'<footer>Контрольное слово для проверки связи — {WORD}.</footer>'
+        if key == "de-ai":
+            content += '<footer><a href="https://github.com/Nanako0129/sepia">Sepia · первоисточник подхода</a></footer>'
+        put(target, page(title[2:],content))
+        modules.append(dict(id=key, title=name, use=trigger, url=BASE+target))
+        local += "\n\n" + doc
+    check(set(paths)==set((SKILL / "references").glob("*.md")), "missing cards")
+    check({"brief","goals","ideas","de-ai","visual","images","slides","stickers"}<=
+          {m["id"] for m in modules}, "required card missing")
+    files.extend(paths)
+    catalog = f'<header><a href="{BASE}">JES</a> / {version}</header><h1>Каталог JES {version}</h1>'
+    catalog += '<p>Выберите нужные для текущего шага методики. Все ссылки ведут на карточки одного выпуска.</p><ol>'
+    for m in modules:
+        catalog += f'\n<li><a href="{m["url"]}">{escape(m["title"])}</a> — {escape(m["use"])}.</li>'
+    put("catalog.html", page("Каталог",catalog+"</ol>"))
+    put("index.json", json.dumps(dict(version=version, catalog=BASE+"catalog.html", modules=modules),
+                                 indent=2, ensure_ascii=False))
+    put("JES-START.txt", online)
+    put("JES-offline.txt", local)
+    put("index.html", render(read(ROOT/"tools/start.html"), {
+        "VERSION":version, "INSTRUCTIONS":online, "COUNT":len(paths)}))
+    put("paper.css",read(ROOT/"tools/paper.css"))
+    (OUT/".nojekyll").touch()
+    archive = OUT/"JES-plugin.zip"
+    with ZipFile(archive, "w") as z:
+        for path in files:
+            check(path.resolve().is_relative_to(PLUGIN.resolve()) and not path.is_symlink(),"bad path")
+            item = ZipInfo(path.relative_to(PLUGIN).as_posix(), date_time=(2026,1,1,0,0,0))
+            item.compress_type = ZIP_DEFLATED
+            item.external_attr = 0o100644 << 16
+            z.writestr(item,path.read_bytes().replace(b"\r\n",b"\n"))
+    with ZipFile(archive) as z:
+        check(z.testzip() is None and len(z.namelist()) == len(files), "bad zip")
+    print(f'JES {version} / {len(paths)} cards / {len(online)} starter characters / '
+          f'ZIP {hashlib.sha256(archive.read_bytes()).hexdigest()[:12]}')
+
+
+if __name__ == "__main__":
+    build()

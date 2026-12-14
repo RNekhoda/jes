@@ -1,0 +1,11 @@
+{
+  "name": "jes-library",
+  "plugins": [
+    {
+      "name": "jes",
+      "source": { "source": "local", "path": "./plugins/jes" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Education"
+    }
+  ]
+}
