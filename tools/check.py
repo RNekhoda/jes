@@ -46,7 +46,7 @@ def verify():
     check(set(start.buttons)=={"rules","probe","trial"} and set(start.buttons)<=start.ids,"copy targets")
     check("".join(start.rules)==online and WORD not in online, "starter and site diverged")
     check(version in online and version in catalog.body and index["catalog"] in online, "version")
-    check("references/" not in online and BASE not in local, "nonportable instruction")
+    check("references/" not in online and "автономная версия" in local and "заново открой" not in local, "nonportable instruction")
     check(WORD not in catalog.body, "probe should require a second request")
     plain = read(OUT/"catalog.txt")
     check(RAW+"catalog.txt" in online and WORD not in plain and version in plain, "text catalog")
@@ -79,8 +79,26 @@ def verify():
             url = urljoin(BASE + path.relative_to(OUT).as_posix(), link)
             check(urlsplit(url).scheme=="https",link)
             if url.startswith(BASE):
-                check((OUT/(url[len(BASE):] or "index.html")).is_file(),link)
+                target=OUT/url[len(BASE):].split("#")[0]
+                check((target/"index.html" if target.is_dir() else target).is_file(),link)
         check(not re.search(r'(?:[A-Za-z]:[\\/]+Users[\\/]|%%\w+%%)',read(path)),str(path))
+    with ZipFile(OUT/"season/kit.zip") as kit:
+        check(kit.testzip() is None and len(kit.namelist()) == 2,"season archive")
+        for f in ("index.html","guide.html"):
+            check(kit.read(f).decode() == (OUT/"season"/f).read_text(encoding="utf-8"),f)
+    def registry(name):
+        return json.loads(read(OUT/"library"/(name+".json")))
+    og = registry("opengame")
+    check(read(OUT/f"v/{version}/catalog.txt")==plain and f"v/{version}/catalog.txt" in online,"catalog mirror")
+    for key, title, desc in og["mechanics"]:
+        check(f"/templates/mechanics/{key}/SKILL.md" in read(OUT/"library/mechanics.txt"),key)
+    check(len(og["games"])==475 and len(og["mechanics"])==14,"opengame")
+    check(len(registry("education")["skills"])==165 and len(registry("components"))==150,"sources")
+    for record in registry("education")["skills"]:
+        check(record[3] in read(OUT/"library"/("edu-"+record[0]+".txt")),record[1])
+    ids = {x[0] for x in og["games"] + og["mechanics"]}
+    for key in re.findall("studio/#([a-z0-9-]+)",read(OUT/"library/play.txt")):
+        check(key in read(OUT/"studio/index.html") and (key=="story" or key in ids),key)
     print("OK",version,len(docs),"pages + local fallback, routes, probe, copy actions and plugin")
 
 

@@ -1,0 +1,12 @@
+Вопросы и обсуждение · Gareth Manning · CC BY-SA 4.0
+
+Dialogic Teaching Move Generator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/questioning-discussion/dialogic-teaching-move-generator/SKILL.md
+Discussion Protocol Selector & Facilitation Guide
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/questioning-discussion/discussion-protocol-selector/SKILL.md
+Hinge Question Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/questioning-discussion/hinge-question-designer/SKILL.md
+Perspective-Taking Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/questioning-discussion/perspective-taking-designer/SKILL.md
+Socratic Questioning Sequence Generator Подготовить последовательность вопросов для обсуждения.
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/questioning-discussion/socratic-questioning-sequence-generator/SKILL.md

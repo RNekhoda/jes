@@ -1,0 +1,11 @@
+JES 0.3.0 · Адаптации исходных принципов OpenGame в самостоятельном коде JES.
+Источник https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/
+Маршруты games/<id>/game.json и mechanics/gate-legion/SKILL.md. Ссылки ниже загружают собственные демонстрации с редактором.
+daily-meme-quiz · выбор и разбор https://rnekhoda.github.io/jes/studio/#daily-meme-quiz
+word-card-sort · сортировка https://rnekhoda.github.io/jes/studio/#word-card-sort
+memory-cards-2pg · пары для двух команд https://rnekhoda.github.io/jes/studio/#memory-cards-2pg
+gate-legion · последствия выбора и перенос бюджета https://rnekhoda.github.io/jes/studio/#gate-legion
+fix-the-typo · различение знаков https://rnekhoda.github.io/jes/studio/#fix-the-typo
+Собственный движок JES для сцен https://rnekhoda.github.io/jes/studio/#story
+Формат https://raw.githubusercontent.com/RNekhoda/jes/main/docs/studio/format.txt
+Спецвыпуск для двух команд https://rnekhoda.github.io/jes/season/

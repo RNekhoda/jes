@@ -1,0 +1,28 @@
+Самостоятельная учёба · Gareth Manning · CC BY-SA 4.0
+
+AI Claim Checker
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/ai-claim-checker/SKILL.md
+Confidence Calibration Check
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/confidence-calibration-check/SKILL.md
+Explain-First Interrogator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/explain-first-interrogator/SKILL.md
+Fading Manager
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/fading-manager/SKILL.md
+Productive Failure Protocol
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/productive-failure-protocol/SKILL.md
+Progressive Hint Ladder
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/progressive-hint-ladder/SKILL.md
+Retrieve-First Gate
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/retrieve-first-gate/SKILL.md
+SRL Session Wrapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/srl-session-wrapper/SKILL.md
+Stuck & Error Diagnosis Coach
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/stuck-and-error-diagnosis-coach/SKILL.md
+Teach-Back Evaluator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/teach-back-evaluator/SKILL.md
+Transfer Bridge
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/transfer-bridge/SKILL.md
+Unassisted Evidence Checkpoint
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/unassisted-evidence-checkpoint/SKILL.md
+Weekly Agency Review
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/student-learning/weekly-agency-review/SKILL.md

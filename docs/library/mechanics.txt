@@ -1,0 +1,43 @@
+OpenGame · 14 исходных описаний механик. Ссылки для чтения.
+
+Comet Guard · Перехватывать кометы и сохранять запас защиты
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/comet-guard/SKILL.md
+
+Arithmetic Gate Legion · Выбирать между двумя арифметическими операциями и видеть, как меняется количество
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/gate-legion/SKILL.md
+
+Glyph Garden · Менять соседние элементы местами и создавать ряды совпадений
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/glyph-garden/SKILL.md
+
+Three-Lane Turret Defense · Распределять внимание между тремя дорожками и подбирать улучшения
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/lane-turret/SKILL.md
+
+Lantern Hop · Рассчитывать одиночный и двойной прыжок между крышами
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/lantern-hop/SKILL.md
+
+Merge Bakery · Объединять одинаковые предметы, чтобы выполнить заказ
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/merge-bakery/SKILL.md
+
+Neon Drift · Оценивать интервалы в потоке и выбирать траекторию
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/neon-drift/SKILL.md
+
+Pin Rescue · Определять порядок действий по последствиям каждого шага
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/pin-rescue/SKILL.md
+
+Sky Runner · Следить за препятствиями, менять дорожку и собирать бонусы
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/sky-runner/SKILL.md
+
+Skyline Courier · Выбирать точку прыжка, собирать посылки и достигать контрольной точки
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/skyline-courier/SKILL.md
+
+Slime Swell · Сравнивать размеры и переходить к более крупным объектам
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/slime-swell/SKILL.md
+
+Stack the Moon · Совмещать падающие блоки и сохранять ширину опоры
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/stack-the-moon/SKILL.md
+
+Starlight Bastion · Выбирать улучшение между раундами
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/starlight-bastion/SKILL.md
+
+Tidebreaker · Проходить контрольные точки с ограничением времени
+https://raw.githubusercontent.com/nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/mechanics/tidebreaker/SKILL.md

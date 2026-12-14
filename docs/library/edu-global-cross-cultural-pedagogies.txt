@@ -1,0 +1,20 @@
+Методы разных культур · Gareth Manning · CC BY-SA 4.0
+
+Concrete-Pictorial-Abstract Sequence Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/cpa-sequence-designer/SKILL.md
+Cross-Cultural Task Validity Checker
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/cross-cultural-task-validity-checker/SKILL.md
+Culturally Responsive Teaching Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/culturally-responsive-teaching-designer/SKILL.md
+Emergent Project Design Scaffold
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/emergent-project-design-scaffold/SKILL.md
+Phenomenon-Based Unit Anchor
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/phenomenon-based-unit-anchor/SKILL.md
+Place-Based Inquiry Anchor
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/place-based-inquiry-anchor/SKILL.md
+Reggio Documentation Protocol
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/reggio-documentation-protocol/SKILL.md
+Ubuntu Collective Knowledge Task Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/ubuntu-collective-knowledge-task-designer/SKILL.md
+Variation Theory Task Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/variation-theory-task-designer/SKILL.md

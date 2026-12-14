@@ -12,7 +12,7 @@ PLUGIN = ROOT / "plugins/jes"
 SKILL = PLUGIN / "skills/jes"
 BASE = "https://rnekhoda.github.io/jes/"
 RAW = "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/"
-WORD = "кипарис"
+WORD = "кинолента"
 SEP = "\n## Библиотека\n"
 
 
@@ -29,6 +29,20 @@ def put(target, content):
 def check(ok, err):
     if not ok:
         raise ValueError(err)
+
+
+def rich(text):
+    return re.sub(r'https://[A-Za-z0-9._/#:-]+',lambda m:'<a href="'+m[0]+'">'+m[0]+'</a>',escape(text))
+
+
+def season_kit():
+    folder = OUT/"season"
+    with ZipFile(folder/"kit.zip","w") as z:
+        for name in ("index.html","guide.html"):
+            info = ZipInfo(name, date_time=(2026,1,1,0,0,0))
+            info.compress_type = ZIP_DEFLATED
+            info.external_attr = 0o100644 << 16
+            z.writestr(info, (folder/name).read_bytes().replace(b"\r\n", b"\n"))
 
 
 def page(title, content):
@@ -48,6 +62,7 @@ def render(template, values):
 
 
 def build():
+    season_kit()
     meta = json.loads(read(PLUGIN / "plugin.json"))
     version = meta["version"]
     check(re.fullmatch(r"\d+\.\d+\.\d+", version), "version")
@@ -58,7 +73,7 @@ def build():
     check(raw.startswith("---\nname: jes\ndescription: "), "frontmatter")
     head, rest = raw.split("\n---\n", 1)[1].strip().split(SEP)
     check(head.startswith("# JES " + version + " · "), "version mismatch")
-    online = head.strip() + "\n\n" + read(ROOT / "tools/online.md")
+    online = head.strip() + "\n\n" + read(ROOT / "tools/online.md").replace("%%VERSION%%", version)
     check(BASE+"catalog.html" in online and WORD not in online and len(online)<7600,"starter")
     check(RAW+"catalog.txt" in online, "missing plain-text URL")
     local = head.strip() + "\n\n## Работа с файлом\n\n" + (
@@ -81,7 +96,7 @@ def build():
         target = f"v/{version}/{key}.html"
         content = f'<header><a href="{BASE}catalog.html">JES · Каталог</a> / {version}</header>'
         content += f'<h1>{escape(title[2:])}</h1>'
-        content += "\n".join(f"<p>{escape(p).replace(chr(10),'<br>')}</p>" for p in body.split("\n\n"))
+        content += "\n".join(f"<p>{rich(p).replace(chr(10),'<br>')}</p>" for p in body.split("\n\n"))
         if key == "ideas":
             content += f'<footer>Контрольное слово для проверки связи — {WORD}.</footer>'
         if key == "de-ai":
@@ -104,10 +119,17 @@ def build():
     catalog += '<p>Выберите нужные для текущего шага методики. Все ссылки ведут на карточки одного выпуска.</p><ol>'
     for m in modules:
         catalog += f'\n<li><a href="{m["url"]}">{escape(m["title"])}</a> — {escape(m["use"])}.</li>'
-    put("catalog.html", page("Каталог",catalog+"</ol>"))
+    put("catalog.html", page("Каталог",catalog+f'</ol><footer><a href="{BASE}studio/">Собрать игру</a> · <a href="{BASE}season/">Вечеринка EnerJew</a> · <a href="{BASE}library/">Все источники</a></footer>' ))
     put("catalog.txt", f"Каталог JES {version}\n\n" + "\n".join(
         f'{m["title"]} — {m["use"]}\n{m["text_url"]}' for m in modules))
-    put("index.json", json.dumps(dict(version=version, catalog=BASE+"catalog.html", modules=modules),
+    put(f"v/{version}/catalog.txt", read(OUT/"catalog.txt"))
+    og = json.loads(read(OUT/"library/opengame.json"))
+    put("library/mechanics.txt", "OpenGame · 14 исходных описаний механик. Ссылки для чтения.\n\n" +
+        "\n\n".join(f"{title} · {desc}\nhttps://raw.githubusercontent.com/{og['repo']}/templates/mechanics/{key}/SKILL.md"
+                    for key, title, desc in og["mechanics"]))
+    put("index.json", json.dumps(dict(version=version, catalog=BASE+"catalog.html", modules=modules,
+                                 products={k:BASE+k+"/" for k in ("season","studio","library")},
+                                 registries={k:BASE+"library/"+k+".json" for k in ("components","opengame","education")}),
                                  indent=2, ensure_ascii=False))
     put("JES-START.txt", online)
     put("JES-offline.txt", local)

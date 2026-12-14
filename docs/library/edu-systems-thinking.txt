@@ -1,0 +1,18 @@
+Системное мышление · Gareth Manning · CC BY-SA 4.0
+
+Agency Circles for Systems Action
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/agency-circles-for-systems-action/SKILL.md
+Aspirational Systems Iceberg
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/aspirational-systems-iceberg/SKILL.md
+Hexagon Complexity Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/hexagon-complexity-mapper/SKILL.md
+Ladder of Inference Reflection
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/ladder-of-inference-reflection/SKILL.md
+Leverage and Response Design
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/leverage-and-response-design/SKILL.md
+Mental Model Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/mental-model-mapper/SKILL.md
+Systems Awareness Iceberg
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/systems-awareness-iceberg/SKILL.md
+Systems Wellbeing Impact Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/systems-thinking/systems-wellbeing-impact-mapper/SKILL.md

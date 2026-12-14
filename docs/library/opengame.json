@@ -1,0 +1,3877 @@
+{
+ "repo": "nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba",
+ "games": [
+  [
+   "3d-mahjong",
+   "3D Physics Mahjong",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "3ix3eq7jt7nfxngibmkhvh-sv",
+   "Line Draw Cash",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "5kaolpdcut8zl3w7rwgywl-sv",
+   "Galaxy Map Explorer",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "76fjrforkhd0a4cl5nio3u-sv",
+   "Golfing",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ace-archer-3d",
+   "Ace Archer",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "air-hockey-2pg",
+   "Air Hockey",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "alien-sniper-3d",
+   "Alien Sniper Watch",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "all-star-gunner",
+   "All-Star Gunner",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "animal-tower-stack",
+   "Animal Tower Stack",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "apex-drift-3d",
+   "Apex Drift 3D",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "apex-food-chain",
+   "Apex Food Chain",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "archero-bow-legend",
+   "Archero Bow Legend",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "arkanoid-blocks",
+   "Arkanoid Blocks",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "arrow-out-3d",
+   "Arrow Out 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "arrow-pop-clear",
+   "Arrow Pop Clear",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "arrow-shift",
+   "Arrow Shift",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "assault-duel-combat",
+   "Assault Duel",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "b2wi5bsrgeusgdtgsx171o-sv",
+   "Static",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "backpack-hero",
+   "Backpack Hero",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ball-laser-bounce",
+   "Ball Laser Bounce",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ball-match",
+   "Jelly Ball Chain Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "balloon-pop-frenzy",
+   "Balloon Pop Frenzy",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "barehand-fish-catch",
+   "Barehand Fish Catch",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "base-defense-battle",
+   "Base Defense Battle",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "battle-cars-arena",
+   "Battle Cars Arena",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "battle-cats-clash",
+   "Battle Cats Clash",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "battle-royale-squad",
+   "Battle Royale Blitz",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "battlefield-formation",
+   "Warfield Tactics",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "beach-soccer-pro",
+   "Beach Soccer Pro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bear-boxing-champ",
+   "Bear Boxing Champ",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bear-dash-runner",
+   "Bear Dash Runner",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "beardie-craft-survival",
+   "Beardie Craft Survival",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "big-hero-squad",
+   "Big Hero Squad",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "billiards-3d-pro",
+   "3D Billiards Pro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "billiards-trick-shot",
+   "Billiards Trick Shot",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bistro-match-pop",
+   "Bistro Match Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "blade-clash-arena",
+   "Blade Clash Arena",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "blade-spin-survivor",
+   "Blade Spin Survivor",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "block-blast",
+   "Block Blast: Board Sweeper",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "block-blast-master",
+   "Block Blast Master",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "block-gem-clear",
+   "Block Gem Clear",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "block-jigsaw-3d",
+   "3D Block Jigsaw",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "blossom-bloom-match",
+   "Blossom Bloom Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "blossom-garden-sim",
+   "Blossom Garden Sim",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "blumgi-rocket",
+   "Blumgi Rocket",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "boba-tea-adventure",
+   "Boba Tea Adventure",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bottle-fill-puzzle",
+   "Bottle Fill Puzzle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "breakout-fire",
+   "Breakout Squad",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "breakout-siege-3d",
+   "Breakout Siege 3D",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bubble-ball-pop",
+   "Bouncy Ball Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bubble-bath-pop",
+   "Bubble Bath Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bubble-hex-dragon",
+   "Hex Bubble Dragon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bubble-key-shooter",
+   "Retro Bubble Cannon",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bug-catcher-3d",
+   "Bug Catcher 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bug-sprint-2d",
+   "Bug Sprint 2D",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bullet-bros",
+   "Bullet Bros",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bullet-storm-horde",
+   "Bullet Storm Horde",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "bus-queue-sort",
+   "Bus Queue Sort",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "button-cut-200",
+   "Button Cut 200",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "candy-blocks",
+   "Candy Blocks",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "candy-match",
+   "Candy Island Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "candy-match3-engine",
+   "Sweet Tile Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cant-catch-me-run",
+   "Can't Catch Me!",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "car-circle",
+   "Car Circle",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "car-color-jam",
+   "Car Color Jam",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "car-klotski-3d",
+   "Car Klotski 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "car-unblock-rush",
+   "Parking Unblock Rush",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cargo-train-puzzle",
+   "Cargo Train Puzzle",
+   "casual",
+   true,
+   true,
+   "Перевести стрелки и отправить поезда на нужные станции. Это другой шаблон, к созданию «Поезда слогов» он не привлекался."
+  ],
+  [
+   "castle-crush",
+   "Castle Crush",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "catch-fish",
+   "Catch the Big Fish",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "catch-goose-3d",
+   "Catch the Goose 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "catch-kitty-3d",
+   "Catch Kitty 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "catch-piggy",
+   "Catch Piggy: Toy Pile Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cats-vs-dogs-td",
+   "Cats vs Dogs Siege",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ceo-comeback-sim",
+   "CEO Comeback Sim",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "chamber-block-clear",
+   "Chamber Block Clear",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "chibi-3kingdoms",
+   "Chibi Three Kingdoms",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "chill-puzzle-300",
+   "300 Relax Puzzles",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "chinese-chess-solo",
+   "Chinese Chess Solo",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "chubby-bird-gym",
+   "Chubby Bird Gym",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "chubby-hero-run",
+   "Chubby Hero Quest",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "circle-word",
+   "Circle Word",
+   "casual",
+   true,
+   true,
+   "Соединять буквы в слово. Для иврита отдельно проверить направление и порядок знаков."
+  ],
+  [
+   "classic-2048-zen",
+   "Classic 2048 Zen",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "classic-hit-brick",
+   "Neon Hit Brick",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "classic-jigsaw",
+   "Classic Jigsaw",
+   "casual",
+   true,
+   true,
+   "Собрать цельную иллюстрацию из фрагментов, затем объяснить выбранную деталь."
+  ],
+  [
+   "classic-sokoban-box",
+   "Classic Sokoban",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "classic-sudoku-pro",
+   "Classic Sudoku Pro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cliff-escape-jump",
+   "Cliff Escape Run",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cloud-2048-match",
+   "Cloud 2048 Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "coin-sort-chill",
+   "Coin Sort Chill",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "color-jump-arcade",
+   "Color Jump Switch",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "color-up-hop",
+   "Color Up Bounce",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "comeback-life-quest",
+   "Comeback Life Quest",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "comet-guard",
+   "Comet Guard",
+   "shooter",
+   true,
+   false,
+   ""
+  ],
+  [
+   "corgi-dash-run",
+   "Corgi Dash Run",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "crazy-ball-bubble3d",
+   "Crash Ball Pop 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "crazy-barbarian-rogue",
+   "Wild Barbarian Arena",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "crazy-crow-shooter",
+   "Crazy Crow Shooter",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "crazy-crowd-brawl",
+   "Crazy Crowd Brawl",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "crazy-fish-escape",
+   "Crazy Fish Escape",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "crowd-rush-3d",
+   "Crowd Rush 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cube-chain-2048",
+   "Cube Chain 2048",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cube-match-3d",
+   "Cube Match 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cubic-sheep-match",
+   "Blocky Sheep Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cut-the-rope-mini",
+   "Cut the Rope Mini",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cute-critter-match3",
+   "Cute Critter Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cyber-squad-defense",
+   "Cyber Squad Defense",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "cyber-wooden-fish",
+   "Cyber Wooden Fish",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d83adcicdqbc73c7oqc0-sv",
+   "Cube Rhythm Dash",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8amh2qjv5nc73bhhs7g-sv",
+   "Parkour Runner",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8aonkqjv5nc73bhj46g-sv",
+   "Beeware",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8clo3vilsvc739fvhc0-sv",
+   "Wash My Belly",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8ej6hn8t37c738e34og-sv",
+   "Claim It",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8foe067vcbs73ernvc0-sv",
+   "Railroad Game",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8gpehi89h8s73e5nscg-sv",
+   "Motorcycle Road 3",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8hgksu6kl9c73fdmlrg-sv",
+   "Super Escape",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8i0gq4ce6kc739mbsv0-sv",
+   "Sword Action",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8id9s4ce6kc739mh1mg-sv",
+   "Motorcycle Road 4",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8j7u62bk06c73dbl0ig-sv",
+   "Curbed Courbet Breakdown",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8kdki4ce6kc739nd08g-sv",
+   "Mouse Snack Raid",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8kuh17f32ec73ek1qug-sv",
+   "Motorcycle Road 2",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8ldj7itpo7c73ecq7j0-sv",
+   "Car Crash",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8lfcg2tpo7c73ecref0-sv",
+   "Your Nightmare Hunt",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8lt05itpo7c73ed24e0-sv",
+   "Amama",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8m4iuff32ec73ekmfj0-sv",
+   "Chess Game",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8m8ja7f32ec73ekocmg-sv",
+   "Parkour Heroes",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "d8mnfi81cgvc738udncg-sv",
+   "Ray Barrier",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8n3r3updqmc73cv1740-sv",
+   "Motorcycle Road",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8nhoopvo8bs73bivshg-sv",
+   "Motorcycle Road 5",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "d8ohrc6pdqmc73cvp23g-sv",
+   "Catl",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "daily-drift-3d",
+   "Daily Drift 3D",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "daily-match-pop",
+   "Daily Match Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "daily-meme-quiz",
+   "Daily Meme Quiz",
+   "casual",
+   true,
+   true,
+   "Выбрать ответ на вопрос"
+  ],
+  [
+   "dead-again-dtq",
+   "Dead Again",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "defense-battle-td",
+   "Defense Battle TD",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "deluxe-arcade-pinball",
+   "Deluxe Arcade Pinball",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dino-island-3d",
+   "Dino Island 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dino-merge-evo",
+   "Dino Merge Evolution",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dino-park-tycoon-3d",
+   "Dino Land 3D Tycoon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dirtnap-sandbox",
+   "Dirtnap | Sandbox",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "diva-hair-salon",
+   "Diva Hair Salon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "doctor-sim-3d",
+   "Doctor Sim 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "doomsday-escape-run",
+   "Doomsday Escape",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "doomsday-survivor",
+   "Doomsday Survivor",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "doomsday-zombie-rush",
+   "Doomsday Zombie Rush",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "draw-maze-puzzle",
+   "Draw Maze Puzzle",
+   "casual",
+   true,
+   true,
+   "Провести персонажей к разным пунктам назначения. Обсудить порядок движения."
+  ],
+  [
+   "draw-to-smash-logic-puzzle",
+   "Draw To Smash Logic Puzzle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dreadhead-parkour",
+   "Dreadhead Parkour",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dream-kitchen-chef",
+   "Dream Kitchen Chef",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "drift-dash",
+   "Drift Dash",
+   "racing",
+   true,
+   false,
+   ""
+  ],
+  [
+   "drift-king-rush",
+   "Drift King Rush",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "drift-speed-circuit",
+   "Drift Speed Circuit",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "drive-mad",
+   "Drive Mad",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dual-hand-soccer",
+   "Pro Soccer Striker",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dual-lane-racer",
+   "Dual Lane Racer",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "duck-king-arena",
+   "Duck King Arena",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "duke-duck-quest",
+   "Duke Duck Adventure",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "dungeon-escape-horde",
+   "Dungeon Escape Horde",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "duxwt7laadhl7jcdqtb0bu-sv",
+   "Ears Are Buzzing",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "eagle-eye-spotter",
+   "Eagle Eye Spotter",
+   "casual",
+   true,
+   true,
+   "Найти в иллюстрации детали, которые противоречат прочитанному отрывку."
+  ],
+  [
+   "earn-100-million",
+   "Earn 100 Million",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "edyzxgmtr24p8ltnry1dog-sv",
+   "Luminous Fusion",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "endless-roll-ball",
+   "Endless Roll Ball",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "escape-match",
+   "Royal Chamber Escape",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "escape-parking-jam",
+   "Escape Parking Jam",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fake-or-break-sg",
+   "Fake or Break",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fantasy-hero-dream",
+   "Fantasy Hero Quest",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "farm-match-harvest",
+   "Farm Match Harvest",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "find-the-cow",
+   "Find the Cow",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "find-the-cow-puzzle",
+   "Find The Hidden Cow",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fire-water-duo",
+   "Fire & Water Duo",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "five-star-clinic",
+   "Five-Star Clinic Tycoon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fix-the-typo",
+   "Fix the Typo",
+   "casual",
+   true,
+   true,
+   "Искать ошибку в тексте. Для иврита можно предложить найти неверную огласовку."
+  ],
+  [
+   "flappy-pixel-bird",
+   "Flappy Pixel Bird",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "flip-bros",
+   "Flip Bros",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "forest-spirit-magic",
+   "Forest Spirit Magic",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fragile-glass-dash",
+   "Fragile Glass Dash",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "frontline-assault-2d",
+   "Frontline Defense TD",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fruit-bubble-pop",
+   "Fruit Bubble Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fruit-gym",
+   "Fruit Gym Tycoon",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "fruit-link-match",
+   "Fruit Link Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fruit-slash-frenzy",
+   "Fruit Slash Frenzy",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "fy03mqzzl6wg3ynp85vkkf-sv",
+   "Orbit",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "garden-makeover-match",
+   "Garden Makeover Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "gate-legion",
+   "Gate Legion",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "gem-voyage-match3",
+   "Gem Voyage Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "giant-rush-3d",
+   "Giant Rush 3D",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "glyph-garden",
+   "Glyph Garden",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "gold-miner",
+   "Gold Miner Classic",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "golf",
+   "Golf",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "gomoku-ai-pro",
+   "Gomoku AI Pro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "goods-sort-master",
+   "Shelf Match Master",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "goofy-crazy-td",
+   "Goofy Crazy TD",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "gourmet-piggy-feast",
+   "Gourmet Piggy Feast",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "grab-a-baozi",
+   "Grab a Baozi",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "grandma-bay-tycoon",
+   "Grandma's Bay Tycoon",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "gun-duel",
+   "Gun Duel",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "gunner-rooster-run",
+   "Gunner Rooster",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hammer-screw-jam",
+   "Hammer & Screw Jam",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hanzi-brain-spot",
+   "Hanzi Brain Spot",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hanzi-meme",
+   "Ink & Riddle",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "happy-chick-jump",
+   "Happy Chick Hop",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "happy-filled-glass",
+   "Happy Filled Glass",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "happy-glass-draw",
+   "Happy Glass Draw",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "happy-village-life",
+   "Happy Village Life",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "harbor-skirmish",
+   "Harbor Skirmish",
+   "shooter",
+   true,
+   false,
+   ""
+  ],
+  [
+   "haunted-dorm-clash",
+   "Haunted Dorm Clash",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "head-soccer",
+   "Head Soccer 2022",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hero-duel-rpg",
+   "Hero Duel Arena",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hero-guard-td",
+   "Hero Guard Defense",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hero-tower-climb",
+   "Hero Tower Climb",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "heroes-tactics-war",
+   "Heroes Tactics War",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hexa-clear-puzzle",
+   "Hexa Clear Puzzle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hide-ball-brain-teaser",
+   "Hide Ball Brain Teaser",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hoop-dunk-master",
+   "Hoop Dunk Master",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "human-cannon-blast",
+   "Human Cannon Blast",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "hzyqilwh8wppdftkjd4ejs-sv",
+   "Flappy Bingle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "i5ehxmqmnywnsz6n4io7eg-sv",
+   "Dig Deeper",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "idiom-blossom-garden",
+   "Idiom Blossom Garden",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "idiom-chain-pro",
+   "Idiom Chain Pro",
+   "casual",
+   true,
+   true,
+   "Вставить пропущенные части пересекающихся выражений. Для иврита нужна новая языковая разметка."
+  ],
+  [
+   "idiom-hero-202",
+   "Idiom Hero 202",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "idiom-sheep-match",
+   "Idiom Stack Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "idiom-tile-link",
+   "Idiom Tile Builder",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "idle-big-boss",
+   "Idle Big Boss",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "idle-gun-survivor",
+   "Idle Gun Survivor",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "idle-kingdoms-rpg",
+   "Idle Kingdoms RPG",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "immortal-cultivation-rpg",
+   "Immortal Path RPG",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "imperial-palace-merge",
+   "Imperial Palace Merge",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "invincible-tower-td",
+   "Invincible Tower TD",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "island-raider-mow",
+   "Island Raider Horde",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "j6nbvg3zvmnyhrtq0mswek-sv",
+   "Synth Drift",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "jingyang-ridge",
+   "Jingyang Ridge",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "journey-brick-breaker",
+   "Monkey King Bricks",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "joy-tile-connect",
+   "Joy Tile Connect",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "judge-idiom-court",
+   "Judge Idiom Court",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "jump-jump-3d",
+   "Jump Jump 3D",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "kazehane",
+   "Kazehane: Skywing Bay",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "kids-doodle-studio",
+   "Doodle Color Studio",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "king-brick-breaker",
+   "King Brick Breaker",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "kitty-block-jam",
+   "Kitty Block Jam",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "kitty-fishing-bay",
+   "Kitty Fishing Bay",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "kitty-match-3d",
+   "Kitty Match 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "kitty-snack-shop",
+   "Kitty Snack Shop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "kitty-stack-40",
+   "Kitty Stack 40",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "knife-hit-2pg",
+   "Knife Hit",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "knife-throw-frenzy",
+   "Knife Throw Frenzy",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "knit-98k-shooter",
+   "Knit a 98K",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "knit-yarn-unravel",
+   "Knit Yarn Unravel",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ladder-climb-pro",
+   "Ladder Climb Pro",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "lane-turret",
+   "Lane Turret",
+   "strategy",
+   true,
+   false,
+   ""
+  ],
+  [
+   "lantern-hop",
+   "Lantern Hop",
+   "platformer",
+   true,
+   false,
+   ""
+  ],
+  [
+   "last-light",
+   "Last Light",
+   "horror",
+   true,
+   false,
+   ""
+  ],
+  [
+   "lazy-cat-runner",
+   "Lazy Cat Runner",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "legion-chronicles-td",
+   "Legion Chronicles",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "life-restart-sim",
+   "Life Restart Sim",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "lighthouse-log",
+   "Lighthouse Log",
+   "story",
+   true,
+   false,
+   ""
+  ],
+  [
+   "lines98",
+   "Lines 98",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "lipstick-pin-hit",
+   "Lipstick Pin Hit",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "liquid-swarm",
+   "Liquid Swarm",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "livestream-tycoon",
+   "Livestream Tycoon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "longcat",
+   "Longcat",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ludo-aero-chess",
+   "Aeroplane Chess Ludo",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "lumen-vne",
+   "Lumen",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "magic-candy",
+   "Magic Candy",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "magic-tower-rpg",
+   "Magic Tower Classic",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mahjong-chill-sort",
+   "Mahjong Chill Sort",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mahjong-kong-pop",
+   "Mahjong Kong Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mahjong-meld-pop",
+   "Mahjong Meld Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mahjong-pairs",
+   "Mahjong Slide & Pair",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mahjong-slide-pairs",
+   "Mahjong Slide Pairs",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mandarin-star-pop",
+   "Imperial Star Pop",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "marry-billionaire-sim",
+   "Marry a Billionaire",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "master-chef-bistro",
+   "Master Chef Bistro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "master-hunter-3d",
+   "Master Hunter 3D",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mcdappolyeeeck8w4rpu-sv",
+   "Dreamy Backroom",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "meme-spot-diff",
+   "Meme Spot the Difference",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "meme-spot-diff-3x",
+   "Meme Spot The Diff",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "meme-spotter-king",
+   "Meme Spotter King",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "memory-cards-2pg",
+   "Memory Cards 2pg",
+   "casual",
+   true,
+   true,
+   "Открывать карточки по очереди. Для занятия можно собрать пары «место и событие»."
+  ],
+  [
+   "memory-journey-card",
+   "Memory Journey Match",
+   "casual",
+   true,
+   true,
+   "Запоминать положение одинаковых сцен. Для второго раунда предложить назвать место действия."
+  ],
+  [
+   "merge-bakery",
+   "Merge Bakery",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "merge-cards-vintage",
+   "Merge Cards Vintage",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "merge-dream-home",
+   "Merge Dream Home",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "merge-fight-td",
+   "Merge & Fight TD",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "merge-plants-zombies",
+   "Merge Plants vs Zombies",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "merge-to-ten",
+   "Merge to Ten",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "merge-tower-defense",
+   "Merge Tower Defense",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mermaid-pin-rescue",
+   "Mermaid Pin Rescue",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "milk-for-cat",
+   "Milk For Cat",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mnwk6gotvpepp9mkvab5t2-sv",
+   "Handwriting Recognition",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "model-jigsaw-3d",
+   "Model Jigsaw",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "monkey-dash-3d",
+   "Monkey Dash 3D",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "monkey-mart-idle",
+   "Monkey Mart Idle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mono-pixel-bird",
+   "Mono Pixel Bird",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "monster-boss-rpg",
+   "Demon King Slayer",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "monster-match-mega",
+   "Monster Pop Arcade",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "monster-tile-sheep",
+   "Critter Tile Battle",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "moto-trap",
+   "Moto Trap",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mouse-path",
+   "Mouse Path",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mr-bullet",
+   "Mr Bullet",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "mr-shoot",
+   "Mr Bullet",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "music-ball-3d",
+   "3D Music Ball Hop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "music-rhythm-beat",
+   "Neon Rhythm Beat",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "my-burger-bistro",
+   "My Burger Bistro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "n2itqfitdhkxnjx0qw8trf-sv",
+   "Tree Fractal",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "nails-diy-manicure-master",
+   "Nails Diy Manicure Master",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "necrofort",
+   "Necrofort",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "neon-drift",
+   "Neon Drift",
+   "racing",
+   true,
+   false,
+   ""
+  ],
+  [
+   "neon-hunter-defense",
+   "Neon Hunter Defense",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "nhdo8e8nltwmnxbd5ndxx9-sv",
+   "Tycoon of Doom",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "night-train",
+   "Night Train Letters",
+   "story",
+   true,
+   false,
+   ""
+  ],
+  [
+   "ninja-parkour-run",
+   "Shadow Ninja Dash",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "number-link-2248",
+   "Number Link 2248",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "number-stack-drop",
+   "Number Stack Merge",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "nuts-and-bolts-2",
+   "Nuts And Bolts 2",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ocean-fish-match",
+   "Ocean Fish Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "olby2zob1sqdgtqnu3mlj0-sv",
+   "Spiral Circles",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "one-stroke-dots",
+   "One Stroke Dots",
+   "casual",
+   true,
+   true,
+   "Провести путь по всем клеткам одним движением. Можно обсуждать ограничения и стратегию."
+  ],
+  [
+   "onet-fish",
+   "Onet Fish",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "orb-pop-match3",
+   "Neon Orb Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "panda-bubble-pop",
+   "Panda Bubble Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "paper-cut-master",
+   "Paper Cut Master",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "paper-maze-klotski",
+   "Paper Maze Klotski",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "parking-jam-hero",
+   "Parking Jam Hero",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "peach-garden-brawl",
+   "Peach Garden Brawl",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "periscope-depth",
+   "Periscope Depth",
+   "shooter",
+   true,
+   false,
+   ""
+  ],
+  [
+   "phantom-shooter",
+   "Phantom Shooter",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "piggy-escape-jam",
+   "Piggy Farm Escape",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pill-syringe-sort",
+   "Pill & Syringe Sort",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pin-rescue",
+   "Pin Rescue",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "pinball-bricks-2999",
+   "Pinball Bricks 2999",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pinball-rush",
+   "Pinball Rush",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ping-pong-2pg",
+   "Ping Pong 2pg",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pipe-ball-sort",
+   "Coin Stack Sort",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pipe-twist-flow",
+   "Pipe Twist Flow",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pixel-air-strike",
+   "Pixel Air Strike",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pixel-block-clear",
+   "Pixel Block Clear",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pixel-fish-ocean",
+   "Pixel Fish Ocean",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "plane-fight-arcade",
+   "Plane Fight Arcade",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "planet-knife-battle",
+   "Planet Knife Battle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "plants-vs-zombies",
+   "Garden vs Zombies",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "plinko-idle-aku",
+   "Plinko Idle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "plinky",
+   "Plinky",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pocket-jurassic-war",
+   "Pocket Jurassic Clash",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "poetry-flower-chain",
+   "Poetry Flower Chain",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pool-2pg",
+   "Pool 2pg",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "power-ludo-chess",
+   "Power-Up Ludo",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "prism-ucd",
+   "PRISM",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pudding-boy-hop",
+   "Pudding Boy Hop",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "pull-pin-rescue",
+   "Pull the Pin Rescue",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "puzzle-tap-sheep",
+   "Puzzle Tap Triple",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "queen-run-3d",
+   "Catwalk Queen Run 3D",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "quirky-tile-match",
+   "Quirky Tile Stack",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "red-dot-clash",
+   "Red Dot Clash",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ring-stack-match",
+   "Ring Stack Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ring-unlock-puzzle",
+   "Ring Unlock Puzzle",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "river-pals-sail",
+   "River Pals Sail",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "rocket-blast-match3",
+   "Rocket Blast Match",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "rogue-horde-vanguard",
+   "Rogue Horde Vanguard",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "roll-ball-home",
+   "Roll Ball Home",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "rooftop-roast",
+   "Rooftop Roast",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "rope-untangle-3d",
+   "Tangle Knot 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sand-tetris",
+   "Sandfall Blocks",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sandbox-particle-world",
+   "Particle World",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sausage-runner-2d",
+   "Sausage Runner",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "save-girl-draw",
+   "Save the Girl Draw",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "save-the-chick",
+   "Save the Chick",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "save-the-dog",
+   "Save the Pup",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "save-the-pets",
+   "Save the Pets",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "school-tycoon-3d",
+   "Campus Tycoon 3D",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "screw-puzzle",
+   "Screw Jam: Unbolt Everything",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "shader-jigsaw-art",
+   "Luminous Jigsaw Art",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "shaman-block-pop",
+   "Shaman Block Pop",
+   "casual",
+   false,
+   false,
+   ""
+  ],
+  [
+   "shanghai-vice",
+   "Shanghai Vice: Bund Outlaw",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sheep-farm-tycoon",
+   "Sheep Farm Tycoon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sheep-run-dash",
+   "Fluffy Sheep Dash",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sky-rocket-flyball",
+   "Sky Rocket Ball",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sky-runner",
+   "Sky Runner",
+   "racing",
+   true,
+   false,
+   ""
+  ],
+  [
+   "skyline-courier",
+   "Skyline Courier",
+   "platformer",
+   true,
+   false,
+   ""
+  ],
+  [
+   "slacking-evo",
+   "Slacking Evolution",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "slime-rampage-td",
+   "Slime Rampage",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "slime-swell",
+   "Slime Swell",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "smash-room",
+   "Smash Room",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "snow-dash-runner",
+   "Snow Dash Runner",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "snowball-rush-io",
+   "Snowball Rush IO",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "soccer-blitz-2d",
+   "Soccer Blitz 2D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sort-stack",
+   "Sort Stack",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "space-pinball-neon",
+   "Space Pinball Neon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "spin-wars-2pg",
+   "Spin Wars",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "spot-diff-92",
+   "Spot The Diff 92",
+   "casual",
+   true,
+   true,
+   "Сопоставить две картинки и обнаружить различия, например в деталях сцены."
+  ],
+  [
+   "squirrel-brawl-2d",
+   "Squirrel Brawl",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stack-the-moon",
+   "Stack the Moon",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "star-escape-3d",
+   "Star Escape 3D",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "star-fleet-war",
+   "Star Fleet Assault",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "star-frontier-war",
+   "Star Frontier War",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "star-match-rivals-sg",
+   "Star Match Rivals",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "star-pop-together",
+   "Star Pop Party",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "starlight-bastion",
+   "Starlight Bastion",
+   "shooter",
+   true,
+   false,
+   ""
+  ],
+  [
+   "stay-awake-dash",
+   "Stay Awake Rush",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stay-in-the-bowl",
+   "Stay in the Bowl",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stick-soccer-duel",
+   "Stick Soccer Duel",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stickman-3kingdoms",
+   "Stickman Three Kingdoms",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stickman-bike",
+   "Stickman Bike",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stickman-kingdom-clash",
+   "Stickman Kingdom Clash",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stickman-race",
+   "Stickman Parkour",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "stickman-sniper-pro",
+   "Stickman Sniper Pro",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sunny-flower-dance",
+   "Groovy Sunflower",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "super-athlete-sprint",
+   "Super Athlete Games",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "super-idiom-champion",
+   "Super Idiom Champion",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "super-stress-box",
+   "Super Stress Relief",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "supermarket-tycoon",
+   "Supermarket Tycoon",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "sweet-princess-dress",
+   "Sweet Princess Dress-Up",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tank-drift-ace",
+   "Tank Drift Ace",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tank-factory-merge",
+   "Tank Factory Merge",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "target-range-shot",
+   "Target Range Pro",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tetris-blast-boom",
+   "Tetris Blast Boom",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tetris-classic-pro",
+   "Classic Tetris Pro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tetris-desktop-pro",
+   "Arcade Block Drop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "the-last-lighthouse",
+   "The Last Lighthouse",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "three-kingdoms-cmd",
+   "Three Kingdoms Commander",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "thumb-pinball-pop",
+   "Thumb Pinball Pop",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tidebreaker",
+   "Tidebreaker",
+   "racing",
+   true,
+   false,
+   ""
+  ],
+  [
+   "tile-stack",
+   "Tile Stack: Can You Beat Lv.2?",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tilt-temple",
+   "Tilt Temple",
+   "casual",
+   true,
+   false,
+   ""
+  ],
+  [
+   "tiny-hero-quest",
+   "Tiny Hero Quest",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tiny-war-commander",
+   "Tiny War Commander",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tofu-princess-jump",
+   "Tofu Princess Jump",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "totoro-magic-tale",
+   "Forest Spirit Magic",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tower-climb-rpg",
+   "Tower Climb Quest",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tower-defense-heroes",
+   "Tower Defense Heroes",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tower-stack-3d",
+   "Tower Stack 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "treasure-dash-3d",
+   "Treasure Dash 3D",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "tribal-jungle-run",
+   "Tribal Jungle Run",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "truck-slam",
+   "Truck Slam",
+   "racing",
+   true,
+   true,
+   ""
+  ],
+  [
+   "turbo-hero-run",
+   "Turbo Hero Sprint",
+   "platformer",
+   true,
+   true,
+   ""
+  ],
+  [
+   "two-player-party",
+   "2-Player Party Arcade",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ultimate-skill-brawl",
+   "Master Of Ultimates",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ultimate-stress-box",
+   "Ultimate Stress Relief",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "unbolt-escape-jam",
+   "Unbolt Escape Jam",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "unbolt-screw-51",
+   "Screw Unbolt 51",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "unscrew-bolts-3d",
+   "Bolt Unscrew Pro",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "vice-beach-golf-club",
+   "Vice Beach: Coastal Nine Golf",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "vice-beach-motor-club",
+   "Vice Beach: Neon Drift Club",
+   "racing",
+   false,
+   false,
+   ""
+  ],
+  [
+   "video-jigsaw",
+   "Video Jigsaw",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "village-defense",
+   "Village Defense",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "village-guard-td",
+   "Village Guard TD",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "virus-buster-blast",
+   "Microbe Blaster",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "vita-mahjong-pairs",
+   "Vita Mahjong Pairs",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "voxel-space-3d",
+   "Voxel Space 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "w5birndowuflk1h7jcdrjc-sv",
+   "Weird Illusion",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "walled-city-tycoon",
+   "Walled City Tycoon",
+   "story",
+   true,
+   true,
+   ""
+  ],
+  [
+   "war-master",
+   "War Master",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "water-pipe-bath",
+   "Pipe Flow Rescue",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "water-pour-bottles",
+   "Color Pour Bottles",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "water-sort-puzzle",
+   "Chroma Pour Lab",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "watermelon-merge-3d",
+   "Mega Melon 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "whack-a-mole-2d",
+   "Whack-a-Mole Arcade",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "wheel-master",
+   "Wheel Master",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "wild-brain-meme",
+   "Wild Brain Meme",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "wild-mech-clash",
+   "Wild Mech Clash",
+   "shooter",
+   true,
+   true,
+   ""
+  ],
+  [
+   "winter-skydive-3d",
+   "Winter Skydive 3D",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "wooden-puzzle-pack",
+   "Wooden Puzzle Pack",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "word-card-sort",
+   "Word & Pic Solitaire",
+   "casual",
+   true,
+   true,
+   "Сортировать слова и иллюстрации по категориям. Например, различать слова источника, комментария и пересказа."
+  ],
+  [
+   "word-spot-meme",
+   "Character Spot Hawk",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "word-tower-defense",
+   "Ink Word Defense",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv",
+   "Critter Clash",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "xhu8jgxommyetduju0kri1-sv",
+   "Neon Snake Arena",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "xiangqi-endgame-pro",
+   "Xiangqi Endgame Puzzles",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "yarn-sort-color",
+   "Yarn Sort Studio",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "yarnglen",
+   "Yarnglen",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "yelqj8ywkgltpg7hm6iibx-sv",
+   "Hanging Net",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "zbb7d7euyz16ul82kjaral-sv",
+   "Stacking",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "zen-tile-triple",
+   "Zen Tile Triple",
+   "casual",
+   true,
+   true,
+   ""
+  ],
+  [
+   "zombie-siege-3d",
+   "Zombie Siege 3D",
+   "strategy",
+   true,
+   true,
+   ""
+  ],
+  [
+   "zuma-marble-blast",
+   "Zuma Marble Blast",
+   "casual",
+   true,
+   true,
+   ""
+  ]
+ ],
+ "mechanics": [
+  [
+   "comet-guard",
+   "Comet Guard",
+   "Перехватывать кометы и сохранять запас защиты"
+  ],
+  [
+   "gate-legion",
+   "Arithmetic Gate Legion",
+   "Выбирать между двумя арифметическими операциями и видеть, как меняется количество"
+  ],
+  [
+   "glyph-garden",
+   "Glyph Garden",
+   "Менять соседние элементы местами и создавать ряды совпадений"
+  ],
+  [
+   "lane-turret",
+   "Three-Lane Turret Defense",
+   "Распределять внимание между тремя дорожками и подбирать улучшения"
+  ],
+  [
+   "lantern-hop",
+   "Lantern Hop",
+   "Рассчитывать одиночный и двойной прыжок между крышами"
+  ],
+  [
+   "merge-bakery",
+   "Merge Bakery",
+   "Объединять одинаковые предметы, чтобы выполнить заказ"
+  ],
+  [
+   "neon-drift",
+   "Neon Drift",
+   "Оценивать интервалы в потоке и выбирать траекторию"
+  ],
+  [
+   "pin-rescue",
+   "Pin Rescue",
+   "Определять порядок действий по последствиям каждого шага"
+  ],
+  [
+   "sky-runner",
+   "Sky Runner",
+   "Следить за препятствиями, менять дорожку и собирать бонусы"
+  ],
+  [
+   "skyline-courier",
+   "Skyline Courier",
+   "Выбирать точку прыжка, собирать посылки и достигать контрольной точки"
+  ],
+  [
+   "slime-swell",
+   "Slime Swell",
+   "Сравнивать размеры и переходить к более крупным объектам"
+  ],
+  [
+   "stack-the-moon",
+   "Stack the Moon",
+   "Совмещать падающие блоки и сохранять ширину опоры"
+  ],
+  [
+   "starlight-bastion",
+   "Starlight Bastion",
+   "Выбирать улучшение между раундами"
+  ],
+  [
+   "tidebreaker",
+   "Tidebreaker",
+   "Проходить контрольные точки с ограничением времени"
+  ]
+ ]
+}

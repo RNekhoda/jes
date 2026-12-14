@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Библиотека · JES</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 4%;max-width:1220px;background:#f8f6ec;color:#162043;font:17px/1.44 'Segoe UI',Arial,sans-serif}a{color:#193ed2;text-underline-offset:.2em}h1{font:900 clamp(42px,6.6vw,80px)/1 Arial;letter-spacing:-.06em;margin:28px 0 16px}
+h2{font-size:22px;letter-spacing:-.04em;margin:6px 0;overflow-wrap:anywhere;line-height:1.15}nav,.bar,footer{display:flex;flex-wrap:wrap;gap:12px;align-items:center}nav{justify-content:space-between;border-bottom:1px solid;padding-bottom:15px}p{margin:8px 0 16px}
+button,input,select,.act{font:inherit;border:1px solid #162043;border-radius:8px;padding:10px 14px;max-width:100%;background:white;color:inherit}input{flex:1;min-width:180px}button,.act{cursor:pointer;background:transparent;font-weight:650;font-size:15px}button[aria-pressed=true]{color:white;background:#193ed2;border-color:#193ed2}.act{background:#e6fa6c;text-decoration:none}
+#tabs{margin:26px 0 12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:15px}
+article{background:white;border-radius:14px;padding:20px;display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+article .bar{margin-top:auto}article a{font-size:15px}small{font-size:13px;font-weight:700;color:#4f5876}#msg{padding:10px 0 0;margin-top:8px}footer{margin-top:30px;font-size:15px}#more{margin-top:20px}
+</style></head>
+<body><nav><strong>JES. / Библиотека</strong><div class="bar"><a href="../">Подключить</a><a href="../catalog.html">Методики</a><a class="act" href="../studio/">Мастерская ↗</a></div></nav>
+<h1>Из чего собрать занятие?</h1>
+<p>«Играть» открывает самостоятельную реализацию JES с редактором. «Источник» ведёт к материалам авторов. Внешние технологии могут требовать установки и своих разрешений.</p>
+<div id="tabs" class="bar"></div><div class="bar"><input id="q" type="search" aria-label="Поиск по названию" placeholder="Например, пары, meme, feedback, иврит"><select id="category" aria-label="Раздел"></select></div>
+<p id="msg" role="status">Загружаем реестры…</p><div id="grid" class="cards"></div><button hidden id="more">Показать ещё</button>
+<footer><a href="sources.txt">Снимки источников</a><a href="og-license.txt">OpenGame · Apache 2.0</a><a href="ed-license.txt">Gareth Manning · CC BY-SA 4.0</a><a href="../sepia/LICENSE.txt">Sepia · MIT</a><a href="../season/">Пример EnerJew ↗</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+function el(tag,txt){let e=document.createElement(tag);e.textContent=txt;return e}
+function link(text,url){let a=el('a',text);a.href=url;a.rel='noopener noreferrer';return a}
+let all,active,limit;
+const tabs={games:'OpenGame',mechanics:'Пакеты механик',edu:'Методики Manning',components:'Инструменты'};
+function select(k){
+ active=Object.hasOwn(tabs,k)?k:'games';limit=18;$('q').value='';$('category').replaceChildren(new Option('Все разделы',''));
+ let entries=all[active];
+ for(const c of new Set(entries.map(x=>x.cat)))$('category').add(new Option(c,c));
+ for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(b.value===active));
+ refresh()
+}
+function refresh(){
+ let cat=$('category').value,query=$('q').value.toLowerCase().trim().split(/\s+/);
+ let list=all[active].filter(x=>(!cat||x.cat===cat)&&query.every(w=>[x.name,x.id,x.cat,x.info,x.tags].join(' ').toLowerCase().includes(w)));
+ $('msg').textContent='Найдено '+list.length+' · на экране '+Math.min(limit,list.length);
+ $('grid').replaceChildren();$('more').hidden=list.length<=limit;
+ for(const x of list.slice(0,limit)){
+  let item=document.createElement('article'),buttons=el('div','');buttons.className='bar';
+  item.append(el('small',x.cat),el('h2',x.name),el('p',x.info));
+  if(x.launch){let a=link('Играть',x.launch);a.className='act';buttons.append(a)}
+  buttons.append(link('Источник ↗',x.url));
+  if(x.extra)buttons.append(link(x.extraText||'Условия',x.extra));
+  item.append(buttons);$('grid').append(item)
+ }
+}
+async function load(){
+ let [o,e,c]=await Promise.all(['opengame','education','components'].map(async k=>{let r=await fetch(k+'.json');if(!r.ok)throw Error(k);return r.json()}));
+ const [owner,repo,rev]=o.repo.split('/'),root='https://github.com/'+owner+'/'+repo;
+ function entry(id,name,cat,info,isMechanic,extra){
+  const playable=['memory-cards-2pg','daily-meme-quiz','fix-the-typo','word-card-sort','gate-legion'].includes(id);
+  const path=rev+'/templates/'+(isMechanic?'mechanics':'games')+'/'+id;
+  return {id,name,cat,info,url:root+'/tree/'+path,extra:extra?root+'/blob/'+path+'/'+(isMechanic?'RIGHTS.md':'provenance.json'):null,extraText:isMechanic?'Права':'Файлы',launch:playable?'../studio/#'+id:null}
+ }
+ const rank=(a,b)=>Number(!!b.launch)-Number(!!a.launch);
+ all={games:o.games.map(([id,n,cat,html,prov,desc])=>entry(id,n,cat,desc||(html?'У автора есть HTML-версия.':'Справочная карточка.')+' '+id,false,prov)).sort(rank),
+ mechanics:o.mechanics.map(([id,n,desc])=>entry(id,n,'Принцип игры',desc,true,true)).sort(rank),
+ edu:e.skills.map(([domain,id,name,path,desc,tags])=>({id,name,cat:e.domains[domain],info:desc||tags.slice(0,4).join(' · '),tags,url:'https://raw.githubusercontent.com/'+e.repo+'/'+path,extra:'ed-license.txt'})),
+ components:c.map(([id,name,url,extra,kind,lic,cat,desc])=>({id,name,url,extra,cat,info:desc+' · '+lic,extraText:'Сведения',launch:id==='og'?'../season/':null}))};
+ for(const k of Object.keys(tabs)){let b=el('button',tabs[k]+' · '+all[k].length);b.value=k;b.onclick=()=>{location.hash=k;select(k)};$('tabs').append(b)}
+ select(location.hash.slice(1));onhashchange=()=>select(location.hash.slice(1));
+ $('q').oninput=$('category').onchange=()=>{limit=18;refresh()};$('more').onclick=()=>{limit+=24;refresh()}
+}
+load().catch(()=>{$('msg').textContent='Не удалось открыть реестр. Откройте страницу на сайте JES или обновите её.'})
+</script></body></html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Конструктор игр · JES</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ec;color:#162043;font:18px/1.48 'Segoe UI',Arial,sans-serif}main{width:min(980px,92%);margin:25px auto}nav,section,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{justify-content:space-between;margin-bottom:26px}b{letter-spacing:-.03em}a{color:#193ed2}h1{font:900 clamp(34px,6vw,65px)/1 Arial;letter-spacing:-.06em;margin:.4em 0}h2{font-size:clamp(25px,3vw,39px);line-height:1.24;letter-spacing:-.03em;margin:12px 0 22px;overflow-wrap:anywhere}
+button,select{max-width:100%;border:0;border-radius:10px;font:inherit;font-weight:650;padding:12px 17px;color:#162043;background:#e6fa6c;cursor:pointer}select,.blue{background:#193ed2;color:white}button:hover{filter:brightness(.93)}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:4px solid #ff6b40;outline-offset:3px}button:disabled{opacity:.55;cursor:default}
+#play{padding:clamp(18px,4vw,47px);border-radius:18px;color:white;background:#162043;margin:22px 0;min-height:290px;overflow-wrap:anywhere}button[data-opt]{font-size:1.18em;min-height:68px;flex:1 1 190px}
+#choices{display:flex;flex-wrap:wrap;gap:12px}#feedback{font-size:1.09em;color:#e6fa6c;margin:18px 0}p{margin:13px 0}.card{width:calc(25% - 10px);min-height:115px;font-size:1.4em;background:#b797ff;overflow-wrap:anywhere;color:#162043}.open{background:#fffaf0}.pair{background:#a6f5dc}textarea{width:100%;padding:14px;min-height:280px;font:16px/1.4 monospace;margin:14px 0;border-radius:10px}#error{color:#b02020}.meta{font:700 15px/1.34 monospace;text-transform:uppercase;letter-spacing:.06em}summary{cursor:pointer;font-weight:700}#edit{background:white;padding:20px;border-radius:16px;margin:20px 0}footer{margin-top:32px;font-size:.86em;border-top:1px solid #18224450;padding:15px 0}
+@media(max-width:580px){.card{width:calc(50% - 7px);font-size:1.1em;min-height:80px}}
+</style></head>
+<body><main><nav><b>JES. / Мастерская</b><div class="row"><a href="../library/">Библиотека</a><a href="../">Подключить JES</a></div></nav>
+<section><select id="kind" aria-label="Режим"></select><button id="restart">Новая партия</button><button id="save" class="blue">Скачать игру</button></section>
+<h1 id="title"></h1><p id="lead"></p>
+<div id="play"><div class="meta" id="progress"></div><h2 id="q" dir="auto"></h2><div id="choices"></div><p role="status" id="feedback"></p><div class="row" id="actions"></div></div>
+<details id="edit"><summary>Настроить под своё занятие</summary><p>Поменяйте данные примера или вставьте готовый JSON от JES. Для каждой игры есть свой образец. При смене режима несохранённые правки пропадут.</p><textarea id="data" aria-label="Данные игры JSON" spellcheck="false"></textarea><div class="row"><button id="apply">Применить</button><button id="export" class="blue">Скачать JSON</button></div><p id="error" role="status"></p></details>
+<footer id="source"></footer></main>
+<script type="application/json" id="custom">null</script>
+<script>
+'use strict';
+const $=k=>document.getElementById(k);
+const presets={
+'daily-meme-quiz':{mode:'daily-meme-quiz',title:'Куда делись каникулы?',items:[
+ ['Девять человек написали «я за». Почему встреча так и не состоялась?',['Забыли придумать название','В сообщении нет времени','Слишком много лайков'],1,'Заинтересованность есть. До встречи всё ещё не хватает конкретного предложения.'],
+ ['Кто-то не хочет попадать на фото. Как оставить ему место в игре?',['Доверить ему выбор кадра за камерой','Снять тайно','Убрать из команды'],0,'Действие влияет на результат, в кадр попадать не требуется.'],
+ ['Какая улика покажет, что приглашение осуществимо?',['Громкое название','Количество эмодзи','Понятно, куда и когда прийти'],2,'Пусть другой участник попробует пересказать план.']]},
+'fix-the-typo':{mode:'fix-the-typo',title:'Поезд слогов',items:[
+ ['Выбери вагон с патахом под бет.',['בָּ','בַּ','בִּ'],1,'Патах выглядит как короткая горизонтальная черта.'],
+ ['Где камац под буквой шин?',['שַׁ','שִׁ','שָׁ'],2,'У камаца под чертой есть маленькая ножка. Здесь мы смотрим на знак, а не угадываем произношение.'],
+ ['Где одна точка хирика под алеф?',['אִ','אָ','אַ'],0,'Смотри под букву. Попробуй прочесть все три варианта вслух.']]},
+'memory-cards-2pg':{mode:'memory-cards-2pg',title:'Что в рюкзаке?',items:[['סֵפֶר','Книга'],['מַיִם','Вода'],['לֶחֶם','Хлеб'],['תַּפּוּחַ','Яблоко']]},
+'word-card-sort':{mode:'word-card-sort',title:'Факт или толкование?',items:[
+ ['В рассказе сказано, что дверь открыта.',['Наблюдение','Вывод'],0,'Состояние двери названо прямо.'],['Наверное, хозяин ждал опоздавшего.',['Наблюдение','Вывод'],1,'Намерение здесь предполагают. Возможны другие объяснения.'],['В тексте трижды встречается слово «дом».',['Наблюдение','Вывод'],0,'Число повторов можно проверить.']]},
+'gate-legion':{mode:'gate-legion',title:'Успеть до заката',budget:30,items:[
+ ['Нужно позвать друзей.',['Обойти всех','Общий звонок'],[14,6],'Проверьте, все ли получили приглашение.'],['Выбираем дорогу к клубу.',['Через двор','Через парк'],[9,15],'Время переходит в следующий раунд.'],['Сколько займёт подготовка?',['Украсить зал','Расставить стулья'],[12,8],'Всегда оставляйте время на завершение.']]},
+'story':{mode:'story',title:'Пустое место',items:[
+ ['В клуб впервые пришёл гость. Все обсуждают прошлый год. Как начать?',['Попросить представиться при всех','Предложить помочь выбрать музыку'],[1,2],'Решение меняет сцену.'],
+ ['Гость говорит «Я пока послушаю». Что дальше?',['Оставить рядом свободное место','Спросить ещё раз позже'],[-1,-1],'Что в вашем ответе оставляет право отказаться?'],
+ ['Он предлагает неожиданную песню.',['Попросить показать ритм','Сыграть её на открытии'],[-1,-1],'Чьё решение изменило вечер?']]}
+};
+const modes={'daily-meme-quiz':'Выбор ответа','memory-cards-2pg':'Парные карточки','word-card-sort':'Сортировка','gate-legion':'Развилки с бюджетом','fix-the-typo':'Иврит · различение','story':'Ветвящаяся история'};
+let model,pos,score,retry,remaining,deck,open,pairs,visits,team,points;
+const text=v=>typeof v==='string'&&v.trim().length>0&&v.length<=350;
+function validate(d){
+ if(!d||!Object.hasOwn(modes,d.mode)||!text(d.title)||!Array.isArray(d.items)||!d.items.length||d.items.length>30)throw Error('Проверьте режим, название и число заданий (1–30).');
+ let gate=d.mode==='gate-legion',mem=d.mode==='memory-cards-2pg',story=d.mode==='story';
+ if(mem&&(d.items.length<2||d.items.length>8||new Set(d.items.flat()).size!==d.items.length*2))throw Error('Нужно от двух до восьми пар с разными подписями.');
+ if(gate&&(!Number.isSafeInteger(d.budget)||d.budget<1||d.budget>10000))throw Error('Проверьте начальный бюджет.');
+ d.items.forEach((v,j)=>{
+  let ok=Array.isArray(v)&&text(v[0]);
+  if(mem)ok=ok&&v.length===2&&text(v[1]);
+  else{
+   ok=ok&&v.length===4&&Array.isArray(v[1])&&v[1].length>=2&&v[1].length<=5&&v[1].every(text)&&new Set(v[1]).size===v[1].length&&text(v[3]);
+   if(gate||story)ok=ok&&Array.isArray(v[2])&&v[1].length===v[2].length&&v[2].every(n=>Number.isSafeInteger(n)&&(gate?n>=0&&n<=10000:n===-1||n>j&&n<d.items.length));
+   else ok=ok&&Number.isInteger(v[2])&&v[2]>=0&&v[2]<v[1].length
+  }
+  if(!ok)throw Error('Задание '+(j+1)+' не соответствует образцу. Проверьте варианты и ключ.')
+ });return d
+}
+function button(where,label,fn,cls=''){
+ let b=document.createElement('button');b.textContent=label;b.className=cls;b.onclick=fn;b.dir='auto';$(where).append(b);return b
+}
+function fresh(){
+ $('q').textContent=$('feedback').textContent='';$('choices').replaceChildren();$('actions').replaceChildren()
+}
+function start(data){
+ model=validate(data);$('kind').value=model.mode;$('data').value=JSON.stringify(model,null,2);$('error').textContent='';$('title').textContent=model.title;
+ $('lead').textContent=({'memory-cards-2pg':'Две команды по очереди находят пару по смыслу. Выберите две карточки.','gate-legion':'Ведущий нажимает выбор команды. Пройдите весь маршрут, сохранив хотя бы ноль минут.','story':'Обсудите решение с группой. Выбор меняет следующую сцену.'})[model.mode]||'Договоритесь об ответе. Ошибку можно исправить, первый выбор записывается отдельно.';
+ $('source').textContent=model.mode==='story'?'JES · собственный сценарный проигрыватель.':'JES · самостоятельная реализация принципа игры. ';
+ if(model.mode!=='story'){let a=document.createElement('a');a.textContent='Механика OpenGame / '+model.mode;a.href='https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/'+(model.mode==='gate-legion'?'mechanics':'games')+'/'+model.mode;$('source').append(a)}
+ pos=score=pairs=visits=team=0;points=[0,0];retry=false;remaining=model.budget;open=[];
+ if(model.mode==='memory-cards-2pg'){
+   deck=model.items.flatMap((p,i)=>p.map(t=>({t,i,done:false})));
+   for(let j=deck.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[deck[k],deck[j]]=[deck[j],deck[k]]}
+ }
+ render()
+}
+function render(){
+ fresh();
+ let gate=model.mode==='gate-legion',story=model.mode==='story',mem=model.mode==='memory-cards-2pg',n=model.items.length;
+ if(pos>=n||pos<0||mem&&pairs===n||gate&&remaining<0){
+   $('progress').textContent='Финал';
+   $('q').textContent=mem?'Все пары открыты. А '+points[0]+' · Б '+points[1]:gate?(remaining<0?'Не хватило '+(-remaining)+' мин.':'Удалось! В запасе '+remaining+' мин.'):story?'Сцен в вашей истории — '+visits:'С первого раза — '+score+' из '+n;
+   $('feedback').textContent=story?'Какой выбор дал бы другой финал?':mem?'Назовите самую неожиданную пару.':gate?'Измените одно решение и сравните остаток.':'Что помогло выбрать ответ? Придумайте новый пример.';
+   button('actions','Ещё раз',()=>start(model));return
+ }
+ if(mem){
+   $('progress').textContent='Ход команды '+(team?'Б':'А')+' · '+points[0]+' : '+points[1];
+   deck.forEach((card,j)=>{
+    let shown=card.done||open.includes(j);
+    let b=button('choices',shown?card.t:String(j+1),()=>{open.push(j);render()},'card '+(card.done?'pair':shown?'open':''));b.disabled=shown||open.length===2;
+   });
+   if(open.length===2){
+    let [a,b]=open.map(j=>deck[j]);let match=a.i===b.i;
+    $('feedback').textContent=match?'Есть пара! Как связаны эти слова?':'Пока мимо. Запомните места карточек.';
+    button('actions',match?'Засчитать пару':'Передать ход',()=>{if(match){a.done=b.done=true;pairs++;points[team]++}team=1-team;open=[];render()})
+   }return
+ }
+ let [q,options,key,why]=model.items[pos];
+ $('progress').textContent=(story?'Сцена ':'Раунд ')+(pos+1)+' / '+n+(gate?' · '+remaining+' мин.':'');
+ $('q').textContent=q;
+ options.forEach((label,i)=>{
+   let b=button('choices',label+(gate?' · −'+key[i]+' мин.':''),()=>{
+    if(!story&&!gate&&i!==key){retry=true;b.disabled=true;$('feedback').textContent='Попробуйте ещё. '+why;return}
+    $('choices').querySelectorAll('button').forEach(el=>el.disabled=true);b.style.opacity=1;b.style.background='#75efc3';
+    if(gate)remaining-=key[i];if(!retry)score++;
+    visits++;$('feedback').textContent=(gate?'Остаток '+remaining+' мин. ':story?'':retry?'После подсказки. ':'Верно. ')+why;
+    button('actions','Дальше →',()=>{pos=story?key[i]:pos+1;retry=false;render()})
+   });b.dataset.opt=i
+ })
+}
+function download(body,type,name){
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type}));a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+$('save').onclick=()=>{
+ let clone=document.documentElement.cloneNode(true);
+ clone.querySelector('#custom').textContent=JSON.stringify(model).replace(/</g,'\\u003c');
+ clone.querySelector('#kind').replaceChildren();clone.querySelector('#edit').removeAttribute('open');
+ clone.querySelectorAll('nav a').forEach(a=>a.setAttribute('href',new URL(a.getAttribute('href'),'https://rnekhoda.github.io/jes/studio/').href));
+ download('<!doctype html>\n'+clone.outerHTML,'text/html;charset=utf-8','JES-game.html')
+};
+$('export').onclick=()=>download(JSON.stringify(model,null,2),'application/json','JES-data.json');
+$('apply').onclick=()=>{try{start(JSON.parse($('data').value));$('edit').open=false;window.scrollTo(0,0)}catch(e){$('error').textContent=e.message}};
+$('restart').onclick=()=>start(model);
+for(let [k,v] of Object.entries(modes))$('kind').add(new Option(v,k));
+$('kind').onchange=()=>start(presets[$('kind').value]);
+let id=location.hash.slice(1);
+start(JSON.parse($('custom').textContent)||presets[Object.hasOwn(presets,id)?id:'daily-meme-quiz']);
+window.addEventListener('hashchange',()=>{let key=location.hash.slice(1);if(Object.hasOwn(presets,key))start(presets[key])})
+</script></body></html>

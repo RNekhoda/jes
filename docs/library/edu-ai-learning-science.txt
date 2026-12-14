@@ -1,0 +1,30 @@
+Обучение с ИИ · Gareth Manning · CC BY-SA 4.0
+
+Adaptive Hint Sequence Designer Составить подсказки с постепенным раскрытием ответа.
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/adaptive-hint-sequence-designer/SKILL.md
+AI-Facilitated Collaborative Learning Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/ai-facilitated-collaborative-learning-designer/SKILL.md
+AI Feedback Design Principles
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/ai-feedback-design-principles/SKILL.md
+Cognitive Tutoring Architecture Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/cognitive-tutoring-architecture-designer/SKILL.md
+Digital Worked Example Sequence
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/digital-worked-example-sequence/SKILL.md
+Erroneous Example Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/erroneous-example-designer/SKILL.md
+Formative Assessment Loop Designer for AI Systems
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/formative-assessment-loop-designer/SKILL.md
+Individual Spacing Algorithm Explainer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/individual-spacing-algorithm-explainer/SKILL.md
+Intelligent Tutoring Dialogue Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/intelligent-tutoring-dialogue-designer/SKILL.md
+Learning Analytics Interpretation Guide
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/learning-analytics-interpretation-guide/SKILL.md
+Metacognitive Monitoring in AI Contexts
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/metacognitive-monitoring-ai-contexts/SKILL.md
+Productive Failure & Desirable Difficulty Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/productive-failure-desirable-difficulty-designer/SKILL.md
+Self-Explanation Prompt Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/self-explanation-prompt-designer/SKILL.md
+Worked Example to Problem Solving Transition Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-learning-science/worked-example-to-problem-solving-transition-designer/SKILL.md

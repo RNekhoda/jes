@@ -1,0 +1,22 @@
+Развитие преподавателя · Gareth Manning · CC BY-SA 4.0
+
+Competency Framework Translator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/competency-framework-translator/SKILL.md
+Instructional Coaching Conversation Guide
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/instructional-coaching-conversation-guide/SKILL.md
+Lesson Observation Protocol Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/lesson-observation-protocol-designer/SKILL.md
+Lesson Study Cycle Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/lesson-study-cycle-designer/SKILL.md
+Panel review — seven-role independent-mode review of framework artefacts
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/panel-review/SKILL.md
+Pedagogical Content Knowledge Developer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/pedagogical-content-knowledge-developer/SKILL.md
+Professional Development Session Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/professional-development-session-designer/SKILL.md
+Reflective Practice Prompt Generator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/reflective-practice-prompt-generator/SKILL.md
+Teacher Inquiry Cycle Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/teacher-inquiry-cycle-designer/SKILL.md
+Technological Pedagogical Content Knowledge Developer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/professional-learning/technological-pedagogical-content-knowledge-developer/SKILL.md

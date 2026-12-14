@@ -1,0 +1,21 @@
+Gareth Manning · CC BY-SA 4.0
+ai-learning-science · Обучение с ИИ https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-ai-learning-science.txt
+ai-literacy · Грамотность в области ИИ https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-ai-literacy.txt
+curriculum-alignment · Согласование программы https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-curriculum-alignment.txt
+curriculum-assessment · Учебный план и оценивание https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-curriculum-assessment.txt
+eal-language-development · Язык и словарный запас https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-eal-language-development.txt
+environmental-experiential-learning · Обучение через опыт и среду https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-environmental-experiential-learning.txt
+explicit-instruction · Поэтапное объяснение https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-explicit-instruction.txt
+global-cross-cultural-pedagogies · Методы разных культур https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-global-cross-cultural-pedagogies.txt
+historical-thinking · Источники и история https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-historical-thinking.txt
+inclusive-design · Инклюзивный дизайн https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-inclusive-design.txt
+literacy-critical-thinking · Чтение и критическое мышление https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-literacy-critical-thinking.txt
+memory-learning-science · Память и повторение https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-memory-learning-science.txt
+montessori-alternative-approaches · Монтессори и альтернативные подходы https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-montessori-alternative-approaches.txt
+original-frameworks · Авторские подходы https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-original-frameworks.txt
+professional-learning · Развитие преподавателя https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-professional-learning.txt
+questioning-discussion · Вопросы и обсуждение https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-questioning-discussion.txt
+self-regulated-learning · Саморегуляция и рефлексия https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-self-regulated-learning.txt
+student-learning · Самостоятельная учёба https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-student-learning.txt
+systems-thinking · Системное мышление https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-systems-thinking.txt
+wellbeing-motivation-agency · Мотивация и самостоятельность https://raw.githubusercontent.com/RNekhoda/jes/main/docs/library/edu-wellbeing-motivation-agency.txt

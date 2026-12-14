@@ -1,0 +1,12 @@
+Язык и словарный запас · Gareth Manning · CC BY-SA 4.0
+
+Academic Language Sentence Frame Generator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/eal-language-development/academic-language-sentence-frame-generator/SKILL.md
+Language Demand Analyser
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/eal-language-development/language-demand-analyser/SKILL.md
+Scaffolded Task Modifier
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/eal-language-development/scaffolded-task-modifier/SKILL.md
+Sheltered Instruction Lesson Modifier
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/eal-language-development/sheltered-instruction-lesson-modifier/SKILL.md
+Vocabulary Tiering Tool
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/eal-language-development/vocabulary-tiering-tool/SKILL.md

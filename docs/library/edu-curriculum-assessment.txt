@@ -1,0 +1,28 @@
+Учебный план и оценивание · Gareth Manning · CC BY-SA 4.0
+
+Assessment Validity Checker Проверить, действительно ли задание измеряет выбранный результат.
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/assessment-validity-checker/SKILL.md
+Backwards Design Unit Planner Начать с результата, затем спланировать занятие.
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/backwards-design-unit-planner/SKILL.md
+Competency Unpacker
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/competency-unpacker/SKILL.md
+Criterion-Referenced Rubric Generator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/criterion-referenced-rubric-generator/SKILL.md
+Curriculum Knowledge Architecture Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/curriculum-knowledge-architecture-designer/SKILL.md
+Differentiation Adapter Предложить разные уровни сложности.
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/differentiation-adapter/SKILL.md
+Discipline-Specific Critical Thinking Task Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/discipline-specific-critical-thinking-task-designer/SKILL.md
+Formative Assessment Technique Selector
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/formative-assessment-technique-selector/SKILL.md
+Gap Analysis from Student Work
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/gap-analysis-from-student-work/SKILL.md
+KUD Knowledge Type Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/kud-knowledge-type-mapper/SKILL.md
+Learning Progression Builder
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/learning-progression-builder/SKILL.md
+Project Brief Designer (PBL)
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/project-brief-designer/SKILL.md
+Scope and Sequence Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/scope-and-sequence-designer/SKILL.md

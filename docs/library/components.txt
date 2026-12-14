@@ -1,0 +1,152 @@
+Справочные компоненты JES. Внешние средства требуют отдельного подключения.
+
+Истории и сценарии · DozenTwelve/Papermorph · Навык создания интерактивной веб-книги со сценами, озвучкой и экспортом SCORM. https://github.com/DozenTwelve/Papermorph
+Медиатека и модели · neuregex/freefield · Формы параметров, каталог приложений и запуск графов ComfyUI. https://github.com/neuregex/freefield
+Методика и обучение · virgiliojr94/book-to-skill · Подготовка навыка из книг и документов. Использовался для /tasbir. Право на исходные книги проверяется отдельно. https://github.com/virgiliojr94/book-to-skill
+Методика и обучение · amosblomqvist/learnharness · Первоисточник /lomdim. Один вопрос, попытка без подсказки, разбор ошибки и возврат к месту остановки. https://github.com/amosblomqvist/learnharness
+Игры и задания · nexu-io/opengame · Студия и каталог веб-игр. Вкладки «Игры» и «Механики» показывают конкретные папки и происхождение материалов. https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba
+Методика и обучение · SirhanMacx/Claw-ED · EDUagent, прежнее название репозитория и имя пакета PyPI. План урока по материалам преподавателя, задания и слайды с ручной проверкой. https://github.com/SirhanMacx/Claw-ED
+Методика и обучение · academeio/academe-h5p · Подбор упражнения H5P по компетенции. Интересен принцип выбора формы по цели. Зависимости и типы H5P проверять отдельно. https://github.com/academeio/academe-h5p
+Методика и обучение · Orenda-Project/rumi-platform · Методическая поддержка преподавателя в мессенджере, планы, чтение и голос. https://github.com/Orenda-Project/rumi-platform
+Игры и задания · discoveryquest/discovery-quest · Урок и озвучка заданы данными курса. Один движок проводит разные квесты. https://github.com/discoveryquest/discovery-quest
+Редактор и выпуск · course-code-framework/coursecode · Курс как редактируемые файлы. Предпросмотр, тестирование, SCORM, cmi5, LTI. https://github.com/course-code-framework/coursecode
+Методика и обучение · ahmedEid1/lumen · Из цели в курс. Ответы со ссылками на урок, проверка качества и затрат. https://github.com/ahmedEid1/lumen
+Истории и сценарии · xikhar/papercraft · Навык бумажной анимации. В ChatGPT есть два выпуска про Аврама. Отдельный проект от Papermorph. https://github.com/xikhar/papercraft
+Методика и обучение · Nanako0129/sepia · Редакторский навык /de-ai. Вычитка учебных текстов и опросника методистов. Расширение для интерфейсов обсуждалось отдельно. https://github.com/Nanako0129/sepia
+Редактор и выпуск · brainbend/studio · Визуальный редактор учебных слайдов и интерактивных объектов, экспорт SCORM и DOCX. https://github.com/brainbend/studio
+Редактор и выпуск · LiaScript/LiaScript · Интерактивный курс в текстовом формате Markdown. https://github.com/LiaScript/LiaScript
+H5P и обмен с LMS · h5p/h5p-multi-choice · Вопрос с выбором ответа, обратной связью и событиями xAPI. https://github.com/h5p/h5p-multi-choice
+Игры и задания · phaserjs/phaser · Полноценная 2D игровая сцена, ввод, физика. https://github.com/phaserjs/phaser
+Истории и сценарии · inkle/ink · Разветвлённое повествование, выборы и последствия. https://github.com/inkle/ink
+Методика и обучение · Letter + Nikud Drill · Выбор изученных букв и огласовок, прослушивание и проверка. Образец для «Поезда слогов». https://readhebrew.app/en/combo-drill
+Методика и обучение · wellofwisdom/wellofwisdom · Игровой маршрут, повторение, прогресс и голосовой помощник. https://github.com/wellofwisdom/wellofwisdom
+Работа команды · BerriAI/litellm · Шлюз моделей, учёт расходов, лимиты. Файлы Enterprise проверять отдельно. https://github.com/BerriAI/litellm
+Работа команды · LibreChat-AI/LibreChat · Обсуждался как возможный веб-интерфейс методистов. Прежняя ссылка danny-avila/LibreChat. https://github.com/LibreChat-AI/LibreChat
+Работа команды · alanforester/myllm · Общий доступ к моделям и навыкам для методистов из разных городов. В JES не подтверждён запуск. https://gitlab.com/alanforester/myllm
+H5P и обмен с LMS · Lumieducation/Lumi · Настольный редактор и экспорт H5P. https://github.com/Lumieducation/Lumi
+H5P и обмен с LMS · Lumieducation/H5P-Nodejs-library · Серверная библиотека и экспорт H5P для Node. https://github.com/Lumieducation/H5P-Nodejs-library
+H5P и обмен с LMS · h5p/h5p-php-library · H5P core: загрузка, библиотеки, зависимости. https://github.com/h5p/h5p-php-library
+Игры и задания · h5p/h5p-drag-text · Перетаскивание слов в текст. https://github.com/h5p/h5p-drag-text
+H5P и обмен с LMS · h5p/h5p-interactive-video · Вопросы внутри видео с типизированными взаимодействиями. https://github.com/h5p/h5p-interactive-video
+Истории и сценарии · h5p/h5p-branching-scenario · Ветвление сценариев на основе решений. https://github.com/h5p/h5p-branching-scenario
+Редактор и выпуск · slidevjs/slidev · Markdown/Vue презентации для технического авторинга. https://github.com/slidevjs/slidev
+Редактор и выпуск · thexerteproject/xerteonlinetoolkits · Полный authoring toolkit для learning objects. https://github.com/thexerteproject/xerteonlinetoolkits
+Истории и сценарии · klembot/twinejs · Авторинг ветвящихся интерактивных историй. https://github.com/klembot/twinejs
+Медиатека и модели · Comfy-Org/ComfyUI · Исполняемый граф media-моделей и узлов. https://github.com/Comfy-Org/ComfyUI
+Видео и анимация · motion-canvas/motion-canvas · Точная программная анимация с timeline. https://github.com/motion-canvas/motion-canvas
+Видео и анимация · heygen-com/hyperframes · HTML/CSS timeline и headless video rendering. https://github.com/heygen-com/hyperframes
+Видео и анимация · ManimCommunity/manim · Точные математические/геометрические объяснения. https://github.com/ManimCommunity/manim
+Видео и анимация · midrender/revideo · TypeScript video rendering с React player. https://github.com/midrender/revideo
+Видео и анимация · Zulko/moviepy · Монтаж существующих клипов и звука. https://github.com/Zulko/moviepy
+Видео и анимация · remotion-dev/remotion · React-based deterministic video. https://github.com/remotion-dev/remotion
+Видео и анимация · FFmpeg/FFmpeg · Кодирование, монтаж, mux, субтитры. https://github.com/FFmpeg/FFmpeg
+Медиатека и модели · huggingface/diffusers · Python pipelines для diffusion-моделей. https://github.com/huggingface/diffusers
+Голос и речь · hexgrad/kokoro · Компактный локальный TTS. https://github.com/hexgrad/kokoro
+Голос и речь · OHF-Voice/piper1-gpl · Локальный TTS с отдельными голосовыми моделями. https://github.com/OHF-Voice/piper1-gpl
+Голос и речь · openai/whisper · Распознавание и тайминг речи, субтитры. https://github.com/openai/whisper
+Медиатека и модели · Wan-Video/Wan2.2 · Генерация видео из текста/изображений. https://github.com/Wan-Video/Wan2.2
+Карты и время · maplibre/maplibre-gl-js · Векторные карты, камеры, слои. https://github.com/maplibre/maplibre-gl-js
+Карты и время · opengeos/maplibre-gl-storymaps · История с перемещением по карте при прокрутке. https://github.com/opengeos/maplibre-gl-storymaps
+Карты и время · Leaflet/Leaflet · Лёгкие 2D raster/vector overlays. https://github.com/Leaflet/Leaflet
+Карты и время · openlayers/openlayers · Сложные GIS слои и проекции. https://github.com/openlayers/openlayers
+Карты и время · visjs/vis-timeline · Шкала времени с событиями и диапазонами. https://github.com/visjs/vis-timeline
+Карты и время · NUKnightLab/TimelineJS3 · Редакционная media timeline. https://github.com/NUKnightLab/TimelineJS3
+Карты и время · mirl-ucsb/mirl-map · Фотоэссе на карте с Leaflet. https://github.com/mirl-ucsb/mirl-map
+Схемы и графика · xyflow/xyflow · Редактор графов и связей для автора. https://github.com/xyflow/xyflow
+Схемы и графика · cytoscape/cytoscape.js · Анализ и layout сетей/родословных. https://github.com/cytoscape/cytoscape.js
+Схемы и графика · d3/d3 · Гибкие низкоуровневые визуализации. https://github.com/d3/d3
+Схемы и графика · mermaid-js/mermaid · Декларативные небольшие схемы и связи. https://github.com/mermaid-js/mermaid
+Схемы и графика · apache/echarts · Диаграммы данных с готовыми взаимодействиями. https://github.com/apache/echarts
+Схемы и графика · excalidraw/excalidraw · Ручное редактирование рисунков/схем. https://github.com/excalidraw/excalidraw
+Игры и задания · pixijs/pixijs · Быстрый 2D renderer. https://github.com/pixijs/pixijs
+Игры и задания · 4ian/GDevelop · Визуальный game authoring и runtime. https://github.com/4ian/GDevelop
+Редактор и выпуск · eKoopmans/html2pdf.js · Браузерная HTML→PDF упаковка. https://github.com/eKoopmans/html2pdf.js
+Игры и задания · aframevr/aframe · 360 сцены и виртуальная экспозиция. https://github.com/aframevr/aframe
+Платформы · LearningApps · Официальный API: поиск, templates, apps, редактор создания в iframe, documented completion/saved messages. https://learningapps.org/api.php
+Платформы · Genially · Официальный REST для workspace/material metadata/tracking, OAuth/PAT и webhooks. HTML/SCORM export по плану. https://developers.genially.com/
+Платформы · Wordwall · Одни совместимые задания переключаются между шаблонами, официальный share/embed. https://wordwall.net/features
+Платформы · Educaplay · MCP создания/редактирования игр с OAuth, OpenAPI REST reports/guests, offline download имеет ограничения sync. https://api.educaplay.com/docs/
+Игры и задания · Baamboozle · Командная игра с одним экраном, без устройств участников. https://www.baamboozle.com/
+Истории и сценарии · Deck.Toys · Маршрут урока с условиями прохода и study sets. https://deck.toys/
+Игры и задания · Kahoot! · Живое проведение quiz, готовая экосистема ведущего и участников. https://kahoot.com/terms-and-conditions/
+Игры и задания · Blooket · Quiz bank + игровые режимы в закрытом сервисе. https://www.blooket.com/terms
+Игры и задания · Gimkit · Игровые режимы вокруг вопросных наборов. https://www.gimkit.com/
+Проведение занятий · Nearpod · Слайды, участие класса, задания и данные преподавателю. https://nearpod.com/
+Игры и задания · ThingLink · Hotspots и пространственные/360 материалы. https://www.thinglink.com/
+Игры и задания · Flippity · Простые игры из таблиц/quick tools и печатные задания. https://www.flippity.net/
+Работа команды · GitHub · Discovery, исходный код, pinned commits, будущие PR/CI. https://github.com
+Источники и поиск · Hugging Face · Model cards, revisions и demos Spaces, Gradio/Docker/static. https://huggingface.co/docs/hub/spaces-overview
+Голос и речь · hexgrad/Kokoro-82M · Model card указывает Apache-2.0, лёгкий TTS candidate. https://huggingface.co/hexgrad/Kokoro-82M
+Медиатека и модели · Wan-AI/Wan2.2-TI2V-5B · Выбранная 5B model card указывает Apache-2.0. https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B
+Медиатека и модели · Lightricks/LTX-2.5 · Freefield manifest указывает LTX-2.x Community License. https://huggingface.co/Lightricks/LTX-2.5
+Медиатека и модели · black-forest-labs/flux-3-image-klein-comfy · Freefield manifest указывает FLUX Kommunity License. https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy
+Источники и поиск · BAAI/bge-m3 · MIT model card, multilingual embedding candidate. https://huggingface.co/BAAI/bge-m3
+Источники и поиск · intfloat/multilingual-e5-large · MIT model card, multilingual embedding candidate. https://huggingface.co/intfloat/multilingual-e5-large
+Редактор и выпуск · Lumieducation/Lumi-AI-Editor · UX чата и структура worksheet, отдельные подходы https://github.com/Lumieducation/Lumi-AI-Editor
+H5P и обмен с LMS · h5p/h5p-editor-php-library · Редактор по semantics.json https://github.com/h5p/h5p-editor-php-library
+Редактор и выпуск · ueberdosis/tiptap · Блочный редактор занятия со своими типами содержимого. https://github.com/ueberdosis/tiptap
+Редактор и выпуск · ProseMirror/prosemirror · Документная модель через Tiptap https://github.com/ProseMirror/prosemirror
+Редактор и выпуск · yjs/yjs · Слияние редакторских операций после MVP https://github.com/yjs/yjs
+Работа команды · langchain-ai/langgraph · Состояние занятия, точки сохранения и проверка человеком. https://github.com/langchain-ai/langgraph
+Работа команды · langchain-ai/langchain · Точечные адаптеры https://github.com/langchain-ai/langchain
+Источники и поиск · run-llama/llama_index · Retrieval adapters https://github.com/run-llama/llama_index
+Источники и поиск · deepset-ai/haystack · Альтернатива orchestration https://github.com/deepset-ai/haystack
+Работа команды · huggingface/smolagents · Референс ограниченных tools https://github.com/huggingface/smolagents
+Источники и поиск · docling-project/docling · Извлечение структуры из документов, включая PDF. https://github.com/docling-project/docling
+Источники и поиск · Unstructured-IO/unstructured · Резервный parser https://github.com/Unstructured-IO/unstructured
+Источники и поиск · pymupdf/PyMuPDF · Только после выбора лицензии https://github.com/pymupdf/PyMuPDF
+Источники и поиск · pgvector/pgvector · Расширение Postgres https://github.com/pgvector/pgvector
+Источники и поиск · qdrant/qdrant · Резерв при росте поиска https://github.com/qdrant/qdrant
+Источники и поиск · infiniflow/ragflow · Референс ingestion/pipelines https://github.com/infiniflow/ragflow
+Источники и поиск · Sefaria/Sefaria-Project · API и канонические refs вместо форка https://github.com/Sefaria/Sefaria-Project
+Редактор и выпуск · jgm/pandoc · Изолированная альтернативная конвертация https://github.com/jgm/pandoc
+Редактор и выпуск · dolanmiu/docx · Генерация пакета ведущего https://github.com/dolanmiu/docx
+Редактор и выпуск · gitbrent/PptxGenJS · Экспорт простых слайдов после основного MVP https://github.com/gitbrent/PptxGenJS
+Работа команды · microsoft/playwright · Регрессия UI и PDF/скриншотов https://github.com/microsoft/playwright
+H5P и обмен с LMS · moodle/moodle · LTI/SCORM интеграция по потребности https://github.com/moodle/moodle
+H5P и обмен с LMS · instructure/canvas-lms · Outcomes/LTI reference https://github.com/instructure/canvas-lms
+Редактор и выпуск · ProseMirror/prosemirror-model · Транзитивно через Tiptap https://github.com/ProseMirror/prosemirror-model
+Работа команды · keycloak/keycloak · Стандартный OIDC, self-host по необходимости https://github.com/keycloak/keycloak
+Источники и поиск · mozilla/pdf.js · Просмотр оригинала рядом с извлечением https://github.com/mozilla/pdf.js
+Источники и поиск · python-openxml/python-docx · Структурный импорт DOCX https://github.com/python-openxml/python-docx
+Редактор и выпуск · meta/lexical · Резервный редактор JSON/custom nodes https://github.com/meta/lexical
+H5P и обмен с LMS · openedx/openedx-platform · Ссылки на курс/модули, API после MVP https://github.com/openedx/openedx-platform
+Источники и поиск · BrainyBlaze/mistaber-xlog · Provenance + human-review contracts https://github.com/BrainyBlaze/mistaber-xlog
+Источники и поиск · jinaai/jina-embeddings-v3 · Candidate retrieval embeddings https://huggingface.co/jinaai/jina-embeddings-v3
+Платформы · Eduaide.AI · Паттерн диалога и адаптации, не содержательный арбитр https://www.eduaide.ai/
+Платформы · Coursebox · Быстрый курс, но экспорт live-функций и подписка создают зависимость https://www.coursebox.ai/
+Платформы · MagicSchool · Ролевой набор инструментов и формы параметров https://www.magicschool.ai/
+Платформы · Brisk · Импорт из рабочего контекста и быстрые правки https://www.briskteaching.com/
+Платформы · Curipod · Режим проведения и цикл feedback→revision https://curipod.com/
+Платформы · Easygenerator · Упрощённый authoring+review, не ориентирован на мадриха https://www.easygenerator.com/
+Платформы · Nolej · Паттерн document→editable blocks→portable artifact https://nolej.io/
+Платформы · H5P · Адаптер интерактивов, JSON JES остаётся источником истины https://h5p.org/
+Платформы · iSpring · Пакет ведущего и обмен с LMS https://www.ispringsolutions.com/ispring-suite
+Платформы · Twinkl · Навигация по age/topic и готовности материала https://www.twinkl.com/
+Платформы · Articulate · Storyline для сложных сценариев и переменных, Rise для сборки по готовым шаблонам. https://www.articulate.com/360/
+Платформы · Wayground · Адаптация одного знания между форматами без потери идентичности https://wayground.com/
+Платформы · SessionLab · Лучший референс тайминга, блоков и работы методиста https://www.sessionlab.com/
+Платформы · Miro · Карта программы/участие, не canonical source storage https://miro.com/education/
+Методика и обучение · TerraByte-Dev/OpenEdu · Индивидуальный тьютор с локальными моделями. https://github.com/TerraByte-Dev/OpenEdu
+Методика и обучение · locus-taxy/openship · Персональный план и адаптация пути обучения. https://github.com/locus-taxy/openship
+Редактор и выпуск · docxology/curriculum · Курс по описанию YAML, лабораторные работы и тесты. В LICENSE указаны ограничения на коммерческое использование и производные работы. https://github.com/docxology/curriculum
+Редактор и выпуск · coursekit/coursekit · Визуальный редактор блоков и встраивание в LMS. Лицензия по сайту проекта. https://coursekit.app/
+Редактор и выпуск · Mindsmith · Редактирование сценария через диалог и ветвления. https://www.mindsmith.ai/
+Работа команды · n8n-io/n8n · Автоматизация передачи файлов, уведомлений и рутинных шагов. https://github.com/n8n-io/n8n
+Источники и поиск · aicodeking/leanrea · Основа идеи Site & App Investigator. Важна граница между общим принципом и авторским оформлением чужого продукта. https://github.com/aicodeking/leanrea
+Схемы и графика · Microck/openvector · Трассировка в редактируемый SVG. https://github.com/Microck/openvector
+Медиатека и модели · AskAillex/comic-maker · Сценарий в панели, реплики и страницы комикса. Для серии важна согласованность героя. https://github.com/AskAillex/comic-maker
+Медиатека и модели · MRA-Labs/neverending-styles · Как хранить стили, совместимые модели, слова активации, превью и лицензии файлов. https://huggingface.co/MRA-Labs/neverending-styles
+Медиатека и модели · Acly/krita-ai-diffusion · Работа с контурами, референсами и локальной правкой области рисунка. https://github.com/Acly/krita-ai-diffusion
+Медиатека и модели · stabilityai/stable-diffusion-xl-base-1.0 · Базовая модель для иллюстраций. У дополнений свои условия. https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+Видео и анимация · opentoonz/opentoonz · Рисованная анимация. Проверять сторонние библиотеки и кисти отдельно. https://github.com/opentoonz/opentoonz
+Видео и анимация · ToonCrafter/ToonCrafter · Промежуточные кадры между двумя рисунками. Условия весов требуют отдельной проверки. https://github.com/ToonCrafter/ToonCrafter
+Видео и анимация · ali-vilab/VACE · Управляемая обработка видео по маскам и референсам. Версии моделей отличаются. https://github.com/ali-vilab/VACE
+Видео и анимация · Lightricks/LTX-2 · Программная часть обработки видео и обучения LoRA. Движение камеры как отдельная настройка. Это не лицензия на веса LTX. https://github.com/Lightricks/LTX-2
+Схемы и графика · vega/vega-lite · Учебная диаграмма из данных. Точные надписи и числа можно менять отдельно от фона. https://github.com/vega/vega-lite
+Видео и анимация · v2.video · Версии видеопроекта, замечания к конкретному кадру, повторное использование монтажа следующей серией. https://v2.video/
+Голос и речь · phonikud/phonikud-tts · Проба ивритской речи. У данных и моделей дополнительные ограничения на сферу применения. https://github.com/phonikud/phonikud-tts
+Голос и речь · gcompris/GCompris-voices · Имена алеф, бет и шин в «Поезде слогов». https://github.com/gcompris/GCompris-voices
+Голос и речь · Lingua Libre · Человеческие записи слогов и огласовок, указанные в SOURCES.txt «Поезда слогов». https://lingualibre.org/
+Источники и поиск · BrainyBlaze/ravchat-skill · Предметные правила, поиск и ссылки. Проверка факта обращения к источникам не гарантирует точность каждой цитаты. Внутренний проект. https://github.com/BrainyBlaze/ravchat-skill
+Методика и обучение · LangPlat · Занятия иврита и карточки. /helang помогает работать с формами в браузере. https://he.langplat.com/

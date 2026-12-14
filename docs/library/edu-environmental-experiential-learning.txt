@@ -1,0 +1,14 @@
+Обучение через опыт и среду · Gareth Manning · CC BY-SA 4.0
+
+Biophilic Learning Environment Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/environmental-experiential-learning/biophilic-learning-environment-designer/SKILL.md
+Ecological Inquiry Anchor Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/environmental-experiential-learning/ecological-inquiry-anchor-designer/SKILL.md
+Experiential Learning Cycle Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/environmental-experiential-learning/experiential-learning-cycle-designer/SKILL.md
+Interdisciplinary Real-World Connection Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/environmental-experiential-learning/interdisciplinary-real-world-connection-mapper/SKILL.md
+Outdoor Learning Sequence Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/environmental-experiential-learning/outdoor-learning-sequence-designer/SKILL.md
+Service Learning Project Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/environmental-experiential-learning/service-learning-project-designer/SKILL.md

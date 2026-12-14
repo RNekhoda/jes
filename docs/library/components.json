@@ -1,0 +1,1502 @@
+[
+ [
+  "papermorph",
+  "DozenTwelve/Papermorph",
+  "https://github.com/DozenTwelve/Papermorph",
+  "https://github.com/DozenTwelve/Papermorph/blob/618aeeaad9852c8857db7bcaccc34f8d64c20b68/LICENSE",
+  "Код",
+  "MIT",
+  "Истории и сценарии",
+  "Навык создания интерактивной веб-книги со сценами, озвучкой и экспортом SCORM."
+ ],
+ [
+  "freefield",
+  "neuregex/freefield",
+  "https://github.com/neuregex/freefield",
+  "https://github.com/neuregex/freefield/blob/f3d32ce2e3128c58bb2fe38c8942edf87cdb2e4c/LICENSE",
+  "Код",
+  "MIT",
+  "Медиатека и модели",
+  "Формы параметров, каталог приложений и запуск графов ComfyUI."
+ ],
+ [
+  "book",
+  "virgiliojr94/book-to-skill",
+  "https://github.com/virgiliojr94/book-to-skill",
+  "https://github.com/virgiliojr94/book-to-skill/blob/master/LICENSE.md",
+  "Код",
+  "MIT",
+  "Методика и обучение",
+  "Подготовка навыка из книг и документов. Использовался для /tasbir. Право на исходные книги проверяется отдельно."
+ ],
+ [
+  "harness",
+  "amosblomqvist/learnharness",
+  "https://github.com/amosblomqvist/learnharness",
+  "https://github.com/amosblomqvist/learnharness/blob/main/LICENSE",
+  "Код",
+  "AGPL-3.0",
+  "Методика и обучение",
+  "Первоисточник /lomdim. Один вопрос, попытка без подсказки, разбор ошибки и возврат к месту остановки."
+ ],
+ [
+  "og",
+  "nexu-io/opengame",
+  "https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba",
+  "https://github.com/nexu-io/opengame/blob/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/LICENSE",
+  "Код",
+  "Apache-2.0 · файлы шаблонов отдельно",
+  "Игры и задания",
+  "Студия и каталог веб-игр. Вкладки «Игры» и «Механики» показывают конкретные папки и происхождение материалов."
+ ],
+ [
+  "edu",
+  "SirhanMacx/Claw-ED",
+  "https://github.com/SirhanMacx/Claw-ED",
+  "https://github.com/SirhanMacx/Claw-ED/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Методика и обучение",
+  "EDUagent, прежнее название репозитория и имя пакета PyPI. План урока по материалам преподавателя, задания и слайды с ручной проверкой."
+ ],
+ [
+  "academe",
+  "academeio/academe-h5p",
+  "https://github.com/academeio/academe-h5p",
+  "https://github.com/academeio/academe-h5p/blob/main/README.md",
+  "Код",
+  "MIT по README",
+  "Методика и обучение",
+  "Подбор упражнения H5P по компетенции. Интересен принцип выбора формы по цели. Зависимости и типы H5P проверять отдельно."
+ ],
+ [
+  "rumi",
+  "Orenda-Project/rumi-platform",
+  "https://github.com/Orenda-Project/rumi-platform",
+  "https://github.com/Orenda-Project/rumi-platform/blob/main/LICENSE",
+  "Код",
+  "Apache-2.0",
+  "Методика и обучение",
+  "Методическая поддержка преподавателя в мессенджере, планы, чтение и голос."
+ ],
+ [
+  "quest",
+  "discoveryquest/discovery-quest",
+  "https://github.com/discoveryquest/discovery-quest",
+  "https://github.com/discoveryquest/discovery-quest/blob/main/LICENSE",
+  "Код",
+  "AGPL-3.0-or-later · курсы CC BY-SA 4.0",
+  "Игры и задания",
+  "Урок и озвучка заданы данными курса. Один движок проводит разные квесты."
+ ],
+ [
+  "course",
+  "course-code-framework/coursecode",
+  "https://github.com/course-code-framework/coursecode",
+  "https://github.com/course-code-framework/coursecode/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Курс как редактируемые файлы. Предпросмотр, тестирование, SCORM, cmi5, LTI."
+ ],
+ [
+  "lumen",
+  "ahmedEid1/lumen",
+  "https://github.com/ahmedEid1/lumen",
+  "https://github.com/ahmedEid1/lumen/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Методика и обучение",
+  "Из цели в курс. Ответы со ссылками на урок, проверка качества и затрат."
+ ],
+ [
+  "paper",
+  "xikhar/papercraft",
+  "https://github.com/xikhar/papercraft",
+  "https://github.com/xikhar/papercraft/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Истории и сценарии",
+  "Навык бумажной анимации. В ChatGPT есть два выпуска про Аврама. Отдельный проект от Papermorph."
+ ],
+ [
+  "sepia",
+  "Nanako0129/sepia",
+  "https://github.com/Nanako0129/sepia",
+  "https://github.com/Nanako0129/sepia/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Методика и обучение",
+  "Редакторский навык /de-ai. Вычитка учебных текстов и опросника методистов. Расширение для интерфейсов обсуждалось отдельно."
+ ],
+ [
+  "brainbend",
+  "brainbend/studio",
+  "https://github.com/brainbend/studio",
+  "https://github.com/brainbend/studio/blob/6365f3da5d03298f420a84f027b71b978fc170af/LICENSE-MIT",
+  "Код",
+  "Apache-2.0 OR MIT",
+  "Редактор и выпуск",
+  "Визуальный редактор учебных слайдов и интерактивных объектов, экспорт SCORM и DOCX."
+ ],
+ [
+  "liascript",
+  "LiaScript/LiaScript",
+  "https://github.com/LiaScript/LiaScript",
+  "https://github.com/LiaScript/LiaScript/blob/547a9e448b6286a639c54d8cff9a16d638c3158a/LICENSE",
+  "Код",
+  "BSD-3-Clause",
+  "Редактор и выпуск",
+  "Интерактивный курс в текстовом формате Markdown."
+ ],
+ [
+  "h5p-mcq",
+  "h5p/h5p-multi-choice",
+  "https://github.com/h5p/h5p-multi-choice",
+  "https://github.com/h5p/h5p-multi-choice/blob/d9c8cd3077a1728b65802ea037a085d1ec369b66/README.md",
+  "Код",
+  "MIT",
+  "H5P и обмен с LMS",
+  "Вопрос с выбором ответа, обратной связью и событиями xAPI."
+ ],
+ [
+  "phaser",
+  "phaserjs/phaser",
+  "https://github.com/phaserjs/phaser",
+  "https://github.com/phaserjs/phaser/blob/02d8931b626d9764c133cbb3fbf99966c03c757c/LICENSE.md",
+  "Код",
+  "MIT",
+  "Игры и задания",
+  "Полноценная 2D игровая сцена, ввод, физика."
+ ],
+ [
+  "ink",
+  "inkle/ink",
+  "https://github.com/inkle/ink",
+  "https://github.com/inkle/ink/blob/35c63e52f1d36060930dc7ed3cfba38ea224b528/LICENSE.txt",
+  "Код",
+  "MIT",
+  "Истории и сценарии",
+  "Разветвлённое повествование, выборы и последствия."
+ ],
+ [
+  "read",
+  "Letter + Nikud Drill",
+  "https://readhebrew.app/en/combo-drill",
+  "",
+  "Сервис",
+  "Условия сервиса",
+  "Методика и обучение",
+  "Выбор изученных букв и огласовок, прослушивание и проверка. Образец для «Поезда слогов»."
+ ],
+ [
+  "wisdom",
+  "wellofwisdom/wellofwisdom",
+  "https://github.com/wellofwisdom/wellofwisdom",
+  "https://github.com/wellofwisdom/wellofwisdom/blob/main/LICENSE",
+  "Код",
+  "AGPL-3.0",
+  "Методика и обучение",
+  "Игровой маршрут, повторение, прогресс и голосовой помощник."
+ ],
+ [
+  "lite",
+  "BerriAI/litellm",
+  "https://github.com/BerriAI/litellm",
+  "https://github.com/BerriAI/litellm/blob/main/LICENSE",
+  "Код",
+  "MIT вне исключений Enterprise",
+  "Работа команды",
+  "Шлюз моделей, учёт расходов, лимиты. Файлы Enterprise проверять отдельно."
+ ],
+ [
+  "libre",
+  "LibreChat-AI/LibreChat",
+  "https://github.com/LibreChat-AI/LibreChat",
+  "https://github.com/LibreChat-AI/LibreChat/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Работа команды",
+  "Обсуждался как возможный веб-интерфейс методистов. Прежняя ссылка danny-avila/LibreChat."
+ ],
+ [
+  "myllm",
+  "alanforester/myllm",
+  "https://gitlab.com/alanforester/myllm",
+  "https://habr.com/ru/articles/1115194/",
+  "Код",
+  "AGPL-3.0 по статье автора",
+  "Работа команды",
+  "Общий доступ к моделям и навыкам для методистов из разных городов. В JES не подтверждён запуск."
+ ],
+ [
+  "lumi",
+  "Lumieducation/Lumi",
+  "https://github.com/Lumieducation/Lumi",
+  "https://github.com/Lumieducation/Lumi/blob/236912f8e3c07a6b5c7ece4930b98fec2b6d3f6a/package.json",
+  "Код",
+  "AGPL-3.0 (package declaration)",
+  "H5P и обмен с LMS",
+  "Настольный редактор и экспорт H5P."
+ ],
+ [
+  "h5p-node",
+  "Lumieducation/H5P-Nodejs-library",
+  "https://github.com/Lumieducation/H5P-Nodejs-library",
+  "https://github.com/Lumieducation/H5P-Nodejs-library/blob/493cd3ee5c9a9b7dddaa6c6ce95750f92485dead/LICENSE",
+  "Код",
+  "GPL-3.0 • сервер GPL-3.0-or-later",
+  "H5P и обмен с LMS",
+  "Серверная библиотека и экспорт H5P для Node."
+ ],
+ [
+  "h5p-core",
+  "h5p/h5p-php-library",
+  "https://github.com/h5p/h5p-php-library",
+  "https://github.com/h5p/h5p-php-library/blob/2d7f937a03c925e1332651b16ac6e56ac7544431/LICENSE.txt",
+  "Код",
+  "GPL-3.0",
+  "H5P и обмен с LMS",
+  "H5P core: загрузка, библиотеки, зависимости."
+ ],
+ [
+  "h5p-drag-text",
+  "h5p/h5p-drag-text",
+  "https://github.com/h5p/h5p-drag-text",
+  "https://github.com/h5p/h5p-drag-text/blob/ad14c9519670426a42efbe91caa917a9ed2634af/LICENSE.md",
+  "Код",
+  "MIT",
+  "Игры и задания",
+  "Перетаскивание слов в текст."
+ ],
+ [
+  "h5p-video",
+  "h5p/h5p-interactive-video",
+  "https://github.com/h5p/h5p-interactive-video",
+  "https://github.com/h5p/h5p-interactive-video/blob/7319be9206c122a9e19dc6f4f5e13b79a439fa8b/LICENCE.md",
+  "Код",
+  "MIT",
+  "H5P и обмен с LMS",
+  "Вопросы внутри видео с типизированными взаимодействиями."
+ ],
+ [
+  "h5p-branch",
+  "h5p/h5p-branching-scenario",
+  "https://github.com/h5p/h5p-branching-scenario",
+  "https://github.com/h5p/h5p-branching-scenario/blob/ecb3732bbfafd474ead6001c78138889af650220/README.md",
+  "Код",
+  "MIT",
+  "Истории и сценарии",
+  "Ветвление сценариев на основе решений."
+ ],
+ [
+  "slidev",
+  "slidevjs/slidev",
+  "https://github.com/slidevjs/slidev",
+  "https://github.com/slidevjs/slidev/blob/437f139ccd4c8482a193b217922e7800a5b3baec/LICENSE",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Markdown/Vue презентации для технического авторинга."
+ ],
+ [
+  "xerte",
+  "thexerteproject/xerteonlinetoolkits",
+  "https://github.com/thexerteproject/xerteonlinetoolkits",
+  "https://github.com/thexerteproject/xerteonlinetoolkits/blob/f7d256a96ec5de0f42d9e4712f574555c714e835/LICENSE",
+  "Код",
+  "Apache-2.0",
+  "Редактор и выпуск",
+  "Полный authoring toolkit для learning objects."
+ ],
+ [
+  "twine",
+  "klembot/twinejs",
+  "https://github.com/klembot/twinejs",
+  "https://github.com/klembot/twinejs/blob/2c3b80144ba6f1fe9d8a4e5e11a2349ba55fc310/LICENSE",
+  "Код",
+  "GPL-3.0",
+  "Истории и сценарии",
+  "Авторинг ветвящихся интерактивных историй."
+ ],
+ [
+  "comfyui",
+  "Comfy-Org/ComfyUI",
+  "https://github.com/Comfy-Org/ComfyUI",
+  "https://github.com/Comfy-Org/ComfyUI/blob/eee59185ff4f43ae2d9ad122b245619d27d9daad/LICENSE",
+  "Код",
+  "GPL-3.0",
+  "Медиатека и модели",
+  "Исполняемый граф media-моделей и узлов."
+ ],
+ [
+  "motion-canvas",
+  "motion-canvas/motion-canvas",
+  "https://github.com/motion-canvas/motion-canvas",
+  "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/LICENSE",
+  "Код",
+  "MIT",
+  "Видео и анимация",
+  "Точная программная анимация с timeline."
+ ],
+ [
+  "hyperframes",
+  "heygen-com/hyperframes",
+  "https://github.com/heygen-com/hyperframes",
+  "https://github.com/heygen-com/hyperframes/blob/5aea6d5b68b7f49947144acc86b3928f73e353b7/LICENSE",
+  "Код",
+  "Apache-2.0",
+  "Видео и анимация",
+  "HTML/CSS timeline и headless video rendering."
+ ],
+ [
+  "manim",
+  "ManimCommunity/manim",
+  "https://github.com/ManimCommunity/manim",
+  "https://github.com/ManimCommunity/manim/blob/e8afc6398bc7ac4d4beaa2debd79325f9167d374/LICENSE",
+  "Код",
+  "MIT",
+  "Видео и анимация",
+  "Точные математические/геометрические объяснения."
+ ],
+ [
+  "revideo",
+  "midrender/revideo",
+  "https://github.com/midrender/revideo",
+  "https://github.com/midrender/revideo/blob/b5de67a009a55aa2768a1e178b0446b2479a0b4e/LICENSE",
+  "Код",
+  "MIT",
+  "Видео и анимация",
+  "TypeScript video rendering с React player."
+ ],
+ [
+  "moviepy",
+  "Zulko/moviepy",
+  "https://github.com/Zulko/moviepy",
+  "https://github.com/Zulko/moviepy/blob/211e4b15f6ce4f34a6a9efbfff40590e43a68f77/LICENCE.txt",
+  "Код",
+  "MIT",
+  "Видео и анимация",
+  "Монтаж существующих клипов и звука."
+ ],
+ [
+  "remotion",
+  "remotion-dev/remotion",
+  "https://github.com/remotion-dev/remotion",
+  "https://github.com/remotion-dev/remotion/blob/cc7879e13f7dc5ef33d8d735ffee33c94e983b47/LICENSE.md",
+  "Код",
+  "Custom Remotion License",
+  "Видео и анимация",
+  "React-based deterministic video."
+ ],
+ [
+  "ffmpeg",
+  "FFmpeg/FFmpeg",
+  "https://github.com/FFmpeg/FFmpeg",
+  "https://github.com/FFmpeg/FFmpeg/blob/bcbc1832649770fbcedee069bbaae1b5622f9f9a/COPYING.GPLv2",
+  "Код",
+  "LGPL-2.1-or-later / GPL depending on build",
+  "Видео и анимация",
+  "Кодирование, монтаж, mux, субтитры."
+ ],
+ [
+  "diffusers",
+  "huggingface/diffusers",
+  "https://github.com/huggingface/diffusers",
+  "https://github.com/huggingface/diffusers/blob/43e30028af5120d8b0868cb6975b9fad39cc4fab/LICENSE",
+  "Код",
+  "Apache-2.0",
+  "Медиатека и модели",
+  "Python pipelines для diffusion-моделей."
+ ],
+ [
+  "kokoro",
+  "hexgrad/kokoro",
+  "https://github.com/hexgrad/kokoro",
+  "https://github.com/hexgrad/kokoro/blob/dfb907a02bba8152ca444717ca5d78747ccb4bec/LICENSE",
+  "Код",
+  "Apache-2.0",
+  "Голос и речь",
+  "Компактный локальный TTS."
+ ],
+ [
+  "piper",
+  "OHF-Voice/piper1-gpl",
+  "https://github.com/OHF-Voice/piper1-gpl",
+  "https://github.com/OHF-Voice/piper1-gpl/blob/6565650f47648de2fb053f622544e46e32c9d0e7/COPYING",
+  "Код",
+  "GPL-3.0",
+  "Голос и речь",
+  "Локальный TTS с отдельными голосовыми моделями."
+ ],
+ [
+  "whisper",
+  "openai/whisper",
+  "https://github.com/openai/whisper",
+  "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/LICENSE",
+  "Код",
+  "MIT",
+  "Голос и речь",
+  "Распознавание и тайминг речи, субтитры."
+ ],
+ [
+  "wan",
+  "Wan-Video/Wan2.2",
+  "https://github.com/Wan-Video/Wan2.2",
+  "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt",
+  "Код",
+  "Apache-2.0 (code; selected 5B card also Apache-2.0)",
+  "Медиатека и модели",
+  "Генерация видео из текста/изображений."
+ ],
+ [
+  "maplibre",
+  "maplibre/maplibre-gl-js",
+  "https://github.com/maplibre/maplibre-gl-js",
+  "https://github.com/maplibre/maplibre-gl-js/blob/04359f204e3e73ff0de36a30bba840a7091c5193/LICENSE.txt",
+  "Код",
+  "BSD-3-Clause + bundled notices",
+  "Карты и время",
+  "Векторные карты, камеры, слои."
+ ],
+ [
+  "maplibre-storymaps",
+  "opengeos/maplibre-gl-storymaps",
+  "https://github.com/opengeos/maplibre-gl-storymaps",
+  "https://github.com/opengeos/maplibre-gl-storymaps/blob/fb73b38a7673d95427216059804bf52dbcce76ff/LICENSE",
+  "Код",
+  "MIT",
+  "Карты и время",
+  "История с перемещением по карте при прокрутке."
+ ],
+ [
+  "leaflet",
+  "Leaflet/Leaflet",
+  "https://github.com/Leaflet/Leaflet",
+  "https://github.com/Leaflet/Leaflet/blob/c53f137a32fd1afb1cde5d2bfc907641858a0a4a/LICENSE",
+  "Код",
+  "BSD-2-Clause",
+  "Карты и время",
+  "Лёгкие 2D raster/vector overlays."
+ ],
+ [
+  "openlayers",
+  "openlayers/openlayers",
+  "https://github.com/openlayers/openlayers",
+  "https://github.com/openlayers/openlayers/blob/33bcbad9945b3779c5bd7bb44226e5505c088264/LICENSE.md",
+  "Код",
+  "BSD-2-Clause",
+  "Карты и время",
+  "Сложные GIS слои и проекции."
+ ],
+ [
+  "vis-timeline",
+  "visjs/vis-timeline",
+  "https://github.com/visjs/vis-timeline",
+  "https://github.com/visjs/vis-timeline/blob/488a6f2d91f5a1ea116c679f655910994d900a9f/LICENSE.MIT.txt",
+  "Код",
+  "Apache-2.0 OR MIT",
+  "Карты и время",
+  "Шкала времени с событиями и диапазонами."
+ ],
+ [
+  "timelinejs",
+  "NUKnightLab/TimelineJS3",
+  "https://github.com/NUKnightLab/TimelineJS3",
+  "https://github.com/NUKnightLab/TimelineJS3/blob/12a80199b967394a020f8faa7b001162a71e2494/LICENSE",
+  "Код",
+  "MPL-2.0",
+  "Карты и время",
+  "Редакционная media timeline."
+ ],
+ [
+  "mirl-map",
+  "mirl-ucsb/mirl-map",
+  "https://github.com/mirl-ucsb/mirl-map",
+  "https://github.com/mirl-ucsb/mirl-map/blob/25b6b646cb862c822aa0d53805b7d362d736eb78/LICENSE",
+  "Код",
+  "MIT",
+  "Карты и время",
+  "Фотоэссе на карте с Leaflet."
+ ],
+ [
+  "react-flow",
+  "xyflow/xyflow",
+  "https://github.com/xyflow/xyflow",
+  "https://github.com/xyflow/xyflow/blob/1bc405cd113618c17fd181b931a9fe573bec9fee/LICENSE",
+  "Код",
+  "MIT",
+  "Схемы и графика",
+  "Редактор графов и связей для автора."
+ ],
+ [
+  "cytoscape",
+  "cytoscape/cytoscape.js",
+  "https://github.com/cytoscape/cytoscape.js",
+  "https://github.com/cytoscape/cytoscape.js/blob/b768734100fa49d24f5652361e4f2f3bdbcbce86/LICENSE",
+  "Код",
+  "MIT",
+  "Схемы и графика",
+  "Анализ и layout сетей/родословных."
+ ],
+ [
+  "d3",
+  "d3/d3",
+  "https://github.com/d3/d3",
+  "https://github.com/d3/d3/blob/db118c93a429e82b83f091dbaa18fd0a82c06130/LICENSE",
+  "Код",
+  "ISC",
+  "Схемы и графика",
+  "Гибкие низкоуровневые визуализации."
+ ],
+ [
+  "mermaid",
+  "mermaid-js/mermaid",
+  "https://github.com/mermaid-js/mermaid",
+  "https://github.com/mermaid-js/mermaid/blob/2b1e7f66c2bafcfa2cf5cfe1fdf5db569d7ffddb/LICENSE",
+  "Код",
+  "MIT",
+  "Схемы и графика",
+  "Декларативные небольшие схемы и связи."
+ ],
+ [
+  "echarts",
+  "apache/echarts",
+  "https://github.com/apache/echarts",
+  "https://github.com/apache/echarts/blob/34f4d927eafe251f26f63afd3aeefa30f2feba30/LICENSE",
+  "Код",
+  "Apache-2.0",
+  "Схемы и графика",
+  "Диаграммы данных с готовыми взаимодействиями."
+ ],
+ [
+  "excalidraw",
+  "excalidraw/excalidraw",
+  "https://github.com/excalidraw/excalidraw",
+  "https://github.com/excalidraw/excalidraw/blob/3a317b55f508815d10a4c12acca99df30f026521/LICENSE",
+  "Код",
+  "MIT",
+  "Схемы и графика",
+  "Ручное редактирование рисунков/схем."
+ ],
+ [
+  "pixijs",
+  "pixijs/pixijs",
+  "https://github.com/pixijs/pixijs",
+  "https://github.com/pixijs/pixijs/blob/1e707686d00a2a8cd6432b047e56034fc7e7a909/LICENSE",
+  "Код",
+  "MIT",
+  "Игры и задания",
+  "Быстрый 2D renderer."
+ ],
+ [
+  "gdevelop",
+  "4ian/GDevelop",
+  "https://github.com/4ian/GDevelop",
+  "https://github.com/4ian/GDevelop/blob/a64399633fa1389fee7b48043398bf255b47aa9a/LICENSE.md",
+  "Код",
+  "MIT • ядро и GDJS, бренды отдельно",
+  "Игры и задания",
+  "Визуальный game authoring и runtime."
+ ],
+ [
+  "html2pdf",
+  "eKoopmans/html2pdf.js",
+  "https://github.com/eKoopmans/html2pdf.js",
+  "https://github.com/eKoopmans/html2pdf.js/blob/6ebca2f761b8fa9cd7f8591bfbf0ccea925cb1f7/LICENSE",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Браузерная HTML→PDF упаковка."
+ ],
+ [
+  "aframe",
+  "aframevr/aframe",
+  "https://github.com/aframevr/aframe",
+  "https://github.com/aframevr/aframe/blob/022bcc5f6eef09ff60d3f2110604c78cae0cd5b1/LICENSE",
+  "Код",
+  "MIT",
+  "Игры и задания",
+  "360 сцены и виртуальная экспозиция."
+ ],
+ [
+  "learningapps",
+  "LearningApps",
+  "https://learningapps.org/api.php",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Платформы",
+  "Официальный API: поиск, templates, apps, редактор создания в iframe, documented completion/saved messages."
+ ],
+ [
+  "genially",
+  "Genially",
+  "https://developers.genially.com/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Платформы",
+  "Официальный REST для workspace/material metadata/tracking, OAuth/PAT и webhooks. HTML/SCORM export по плану."
+ ],
+ [
+  "wordwall",
+  "Wordwall",
+  "https://wordwall.net/features",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Платформы",
+  "Одни совместимые задания переключаются между шаблонами, официальный share/embed."
+ ],
+ [
+  "educaplay",
+  "Educaplay",
+  "https://api.educaplay.com/docs/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Платформы",
+  "MCP создания/редактирования игр с OAuth, OpenAPI REST reports/guests, offline download имеет ограничения sync."
+ ],
+ [
+  "baamboozle",
+  "Baamboozle",
+  "https://www.baamboozle.com/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Игры и задания",
+  "Командная игра с одним экраном, без устройств участников."
+ ],
+ [
+  "decktoys",
+  "Deck.Toys",
+  "https://deck.toys/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Истории и сценарии",
+  "Маршрут урока с условиями прохода и study sets."
+ ],
+ [
+  "kahoot",
+  "Kahoot!",
+  "https://kahoot.com/terms-and-conditions/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Игры и задания",
+  "Живое проведение quiz, готовая экосистема ведущего и участников."
+ ],
+ [
+  "blooket",
+  "Blooket",
+  "https://www.blooket.com/terms",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Игры и задания",
+  "Quiz bank + игровые режимы в закрытом сервисе."
+ ],
+ [
+  "gimkit",
+  "Gimkit",
+  "https://www.gimkit.com/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Игры и задания",
+  "Игровые режимы вокруг вопросных наборов."
+ ],
+ [
+  "nearpod",
+  "Nearpod",
+  "https://nearpod.com/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Проведение занятий",
+  "Слайды, участие класса, задания и данные преподавателю."
+ ],
+ [
+  "thinglink",
+  "ThingLink",
+  "https://www.thinglink.com/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Игры и задания",
+  "Hotspots и пространственные/360 материалы."
+ ],
+ [
+  "flippity",
+  "Flippity",
+  "https://www.flippity.net/",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Игры и задания",
+  "Простые игры из таблиц/quick tools и печатные задания."
+ ],
+ [
+  "github",
+  "GitHub",
+  "https://github.com",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Работа команды",
+  "Discovery, исходный код, pinned commits, будущие PR/CI."
+ ],
+ [
+  "huggingface",
+  "Hugging Face",
+  "https://huggingface.co/docs/hub/spaces-overview",
+  "",
+  "Сервис",
+  "Правила сервиса",
+  "Источники и поиск",
+  "Model cards, revisions и demos Spaces, Gradio/Docker/static."
+ ],
+ [
+  "kokoro-model",
+  "hexgrad/Kokoro-82M",
+  "https://huggingface.co/hexgrad/Kokoro-82M",
+  "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "Модель",
+  "Apache-2.0",
+  "Голос и речь",
+  "Model card указывает Apache-2.0, лёгкий TTS candidate."
+ ],
+ [
+  "wan-model",
+  "Wan-AI/Wan2.2-TI2V-5B",
+  "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+  "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/tree/921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+  "Модель",
+  "Apache-2.0",
+  "Медиатека и модели",
+  "Выбранная 5B model card указывает Apache-2.0."
+ ],
+ [
+  "ltx-model",
+  "Lightricks/LTX-2.5",
+  "https://huggingface.co/Lightricks/LTX-2.5",
+  "https://huggingface.co/Lightricks/LTX-2.5/tree/49b093a39c19169a8a81721dcc541e07e945232f",
+  "Модель",
+  "ltx-2.x-community-license-agreement",
+  "Медиатека и модели",
+  "Freefield manifest указывает LTX-2.x Community License."
+ ],
+ [
+  "flux-model",
+  "black-forest-labs/flux-3-image-klein-comfy",
+  "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+  "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/tree/9d36114cf7a2e03a45c28f5cc4987d20ebfdb6c1",
+  "Модель",
+  "flux-kommunity-license",
+  "Медиатека и модели",
+  "Freefield manifest указывает FLUX Kommunity License."
+ ],
+ [
+  "bge-m3",
+  "BAAI/bge-m3",
+  "https://huggingface.co/BAAI/bge-m3",
+  "https://huggingface.co/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181",
+  "Модель",
+  "MIT",
+  "Источники и поиск",
+  "MIT model card, multilingual embedding candidate."
+ ],
+ [
+  "e5",
+  "intfloat/multilingual-e5-large",
+  "https://huggingface.co/intfloat/multilingual-e5-large",
+  "https://huggingface.co/intfloat/multilingual-e5-large/tree/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+  "Модель",
+  "MIT",
+  "Источники и поиск",
+  "MIT model card, multilingual embedding candidate."
+ ],
+ [
+  "oct02",
+  "Lumieducation/Lumi-AI-Editor",
+  "https://github.com/Lumieducation/Lumi-AI-Editor",
+  "https://github.com/Lumieducation/Lumi-AI-Editor/blob/cdceef80edd4cd5ecdad8266c4958d97ff0c5e0f/LICENSE.md",
+  "Код",
+  "MIT • проверить происхождение",
+  "Редактор и выпуск",
+  "UX чата и структура worksheet, отдельные подходы"
+ ],
+ [
+  "oct05",
+  "h5p/h5p-editor-php-library",
+  "https://github.com/h5p/h5p-editor-php-library",
+  "https://github.com/h5p/h5p-editor-php-library/blob/master/README.md",
+  "Код",
+  "MIT • Open Sans отдельно",
+  "H5P и обмен с LMS",
+  "Редактор по semantics.json"
+ ],
+ [
+  "oct08",
+  "ueberdosis/tiptap",
+  "https://github.com/ueberdosis/tiptap",
+  "https://github.com/ueberdosis/tiptap/blob/4b803a093ba2aaffb7b14297804d66cbb62011b6/LICENSE.md",
+  "Код",
+  "MIT • ядро",
+  "Редактор и выпуск",
+  "Блочный редактор занятия со своими типами содержимого."
+ ],
+ [
+  "oct09",
+  "ProseMirror/prosemirror",
+  "https://github.com/ProseMirror/prosemirror",
+  "https://github.com/ProseMirror/prosemirror/blob/master/README.md",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Документная модель через Tiptap"
+ ],
+ [
+  "oct10",
+  "yjs/yjs",
+  "https://github.com/yjs/yjs",
+  "https://github.com/yjs/yjs/blob/0e0dc3401b9753fbffb60699f6b68460cf1bcdf9/LICENSE",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Слияние редакторских операций после MVP"
+ ],
+ [
+  "oct11",
+  "langchain-ai/langgraph",
+  "https://github.com/langchain-ai/langgraph",
+  "https://github.com/langchain-ai/langgraph/blob/ffc3336367e8139668d11e5f0b0e6def57e7c762/LICENSE",
+  "Код",
+  "MIT",
+  "Работа команды",
+  "Состояние занятия, точки сохранения и проверка человеком."
+ ],
+ [
+  "oct12",
+  "langchain-ai/langchain",
+  "https://github.com/langchain-ai/langchain",
+  "https://github.com/langchain-ai/langchain/blob/master/README.md",
+  "Код",
+  "MIT",
+  "Работа команды",
+  "Точечные адаптеры"
+ ],
+ [
+  "oct13",
+  "run-llama/llama_index",
+  "https://github.com/run-llama/llama_index",
+  "https://github.com/run-llama/llama_index/blob/main/README.md",
+  "Код",
+  "MIT • фреймворк",
+  "Источники и поиск",
+  "Retrieval adapters"
+ ],
+ [
+  "oct14",
+  "deepset-ai/haystack",
+  "https://github.com/deepset-ai/haystack",
+  "https://github.com/deepset-ai/haystack/blob/main/README.md",
+  "Код",
+  "Apache-2.0",
+  "Источники и поиск",
+  "Альтернатива orchestration"
+ ],
+ [
+  "oct15",
+  "huggingface/smolagents",
+  "https://github.com/huggingface/smolagents",
+  "https://github.com/huggingface/smolagents/blob/main/README.md",
+  "Код",
+  "Apache-2.0",
+  "Работа команды",
+  "Референс ограниченных tools"
+ ],
+ [
+  "oct16",
+  "docling-project/docling",
+  "https://github.com/docling-project/docling",
+  "https://github.com/docling-project/docling/blob/9051777f9e420fa3a37df77425b08f22d0bf5981/LICENSE",
+  "Код",
+  "MIT • код, модели отдельно",
+  "Источники и поиск",
+  "Извлечение структуры из документов, включая PDF."
+ ],
+ [
+  "oct17",
+  "Unstructured-IO/unstructured",
+  "https://github.com/Unstructured-IO/unstructured",
+  "https://github.com/Unstructured-IO/unstructured/blob/main/README.md",
+  "Код",
+  "Apache-2.0 core",
+  "Источники и поиск",
+  "Резервный parser"
+ ],
+ [
+  "oct18",
+  "pymupdf/PyMuPDF",
+  "https://github.com/pymupdf/PyMuPDF",
+  "https://github.com/pymupdf/PyMuPDF/blob/main/README.md",
+  "Код",
+  "AGPL-3.0 или коммерческая",
+  "Источники и поиск",
+  "Только после выбора лицензии"
+ ],
+ [
+  "oct19",
+  "pgvector/pgvector",
+  "https://github.com/pgvector/pgvector",
+  "https://github.com/pgvector/pgvector/blob/44624c1f8d17327943fbe9a62fa96b3fbd59d2b2/LICENSE",
+  "Код",
+  "PostgreSQL License",
+  "Источники и поиск",
+  "Расширение Postgres"
+ ],
+ [
+  "oct20",
+  "qdrant/qdrant",
+  "https://github.com/qdrant/qdrant",
+  "https://github.com/qdrant/qdrant/blob/master/README.md",
+  "Код",
+  "Apache-2.0",
+  "Источники и поиск",
+  "Резерв при росте поиска"
+ ],
+ [
+  "oct21",
+  "infiniflow/ragflow",
+  "https://github.com/infiniflow/ragflow",
+  "https://github.com/infiniflow/ragflow/blob/main/README.md",
+  "Код",
+  "Apache-2.0",
+  "Источники и поиск",
+  "Референс ingestion/pipelines"
+ ],
+ [
+  "oct22",
+  "Sefaria/Sefaria-Project",
+  "https://github.com/Sefaria/Sefaria-Project",
+  "https://github.com/Sefaria/Sefaria-Project/blob/af96a1a1695a6307a3d616493455a6802455be1b/LICENSE.md",
+  "Код",
+  "GPL-3.0 • тексты отдельно",
+  "Источники и поиск",
+  "API и канонические refs вместо форка"
+ ],
+ [
+  "oct23",
+  "jgm/pandoc",
+  "https://github.com/jgm/pandoc",
+  "https://github.com/jgm/pandoc/blob/main/README.md",
+  "Код",
+  "GPL-2.0-or-later (README)",
+  "Редактор и выпуск",
+  "Изолированная альтернативная конвертация"
+ ],
+ [
+  "oct24",
+  "dolanmiu/docx",
+  "https://github.com/dolanmiu/docx",
+  "https://github.com/dolanmiu/docx/blob/a75d7a3e941ad74735f1465fb3eba30eafcf5aac/LICENSE",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Генерация пакета ведущего"
+ ],
+ [
+  "oct25",
+  "gitbrent/PptxGenJS",
+  "https://github.com/gitbrent/PptxGenJS",
+  "https://github.com/gitbrent/PptxGenJS/blob/3c9ec1b687c174952166f6a34b5e87ebf69fa469/LICENSE",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Экспорт простых слайдов после основного MVP"
+ ],
+ [
+  "oct27",
+  "microsoft/playwright",
+  "https://github.com/microsoft/playwright",
+  "https://github.com/microsoft/playwright/blob/main/README.md",
+  "Код",
+  "Apache-2.0",
+  "Работа команды",
+  "Регрессия UI и PDF/скриншотов"
+ ],
+ [
+  "oct28",
+  "moodle/moodle",
+  "https://github.com/moodle/moodle",
+  "https://github.com/moodle/moodle/blob/main/README.md",
+  "Код",
+  "GPL-3.0",
+  "H5P и обмен с LMS",
+  "LTI/SCORM интеграция по потребности"
+ ],
+ [
+  "oct29",
+  "instructure/canvas-lms",
+  "https://github.com/instructure/canvas-lms",
+  "https://github.com/instructure/canvas-lms/blob/master/README.md",
+  "Код",
+  "AGPL-3.0",
+  "H5P и обмен с LMS",
+  "Outcomes/LTI reference"
+ ],
+ [
+  "oct33",
+  "ProseMirror/prosemirror-model",
+  "https://github.com/ProseMirror/prosemirror-model",
+  "https://github.com/ProseMirror/prosemirror-model/blob/master/README.md",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Транзитивно через Tiptap"
+ ],
+ [
+  "oct34",
+  "keycloak/keycloak",
+  "https://github.com/keycloak/keycloak",
+  "https://github.com/keycloak/keycloak/blob/main/README.md",
+  "Код",
+  "Apache-2.0",
+  "Работа команды",
+  "Стандартный OIDC, self-host по необходимости"
+ ],
+ [
+  "oct35",
+  "mozilla/pdf.js",
+  "https://github.com/mozilla/pdf.js",
+  "https://github.com/mozilla/pdf.js/blob/master/README.md",
+  "Код",
+  "Apache-2.0",
+  "Источники и поиск",
+  "Просмотр оригинала рядом с извлечением"
+ ],
+ [
+  "oct36",
+  "python-openxml/python-docx",
+  "https://github.com/python-openxml/python-docx",
+  "https://github.com/python-openxml/python-docx/blob/master/README.md",
+  "Код",
+  "MIT",
+  "Источники и поиск",
+  "Структурный импорт DOCX"
+ ],
+ [
+  "oct37",
+  "meta/lexical",
+  "https://github.com/meta/lexical",
+  "https://github.com/meta/lexical/blob/main/README.md",
+  "Код",
+  "MIT",
+  "Редактор и выпуск",
+  "Резервный редактор JSON/custom nodes"
+ ],
+ [
+  "oct38",
+  "openedx/openedx-platform",
+  "https://github.com/openedx/openedx-platform",
+  "https://github.com/openedx/openedx-platform/blob/master/README.rst",
+  "Код",
+  "AGPL-3.0",
+  "H5P и обмен с LMS",
+  "Ссылки на курс/модули, API после MVP"
+ ],
+ [
+  "oct39",
+  "BrainyBlaze/mistaber-xlog",
+  "https://github.com/BrainyBlaze/mistaber-xlog",
+  "https://github.com/BrainyBlaze/mistaber-xlog/blob/main/LICENSE_STATUS.yaml",
+  "Код",
+  "Лицензия не установлена",
+  "Источники и поиск",
+  "Provenance + human-review contracts"
+ ],
+ [
+  "oct42",
+  "jinaai/jina-embeddings-v3",
+  "https://huggingface.co/jinaai/jina-embeddings-v3",
+  "https://huggingface.co/jinaai/jina-embeddings-v3/blob/main/README.md",
+  "Модель",
+  "CC-BY-NC-4.0",
+  "Источники и поиск",
+  "Candidate retrieval embeddings"
+ ],
+ [
+  "p01",
+  "Eduaide.AI",
+  "https://www.eduaide.ai/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Паттерн диалога и адаптации, не содержательный арбитр"
+ ],
+ [
+  "p02",
+  "Coursebox",
+  "https://www.coursebox.ai/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Быстрый курс, но экспорт live-функций и подписка создают зависимость"
+ ],
+ [
+  "p03",
+  "MagicSchool",
+  "https://www.magicschool.ai/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Ролевой набор инструментов и формы параметров"
+ ],
+ [
+  "p04",
+  "Brisk",
+  "https://www.briskteaching.com/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Импорт из рабочего контекста и быстрые правки"
+ ],
+ [
+  "p05",
+  "Curipod",
+  "https://curipod.com/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Режим проведения и цикл feedback→revision"
+ ],
+ [
+  "p06",
+  "Easygenerator",
+  "https://www.easygenerator.com/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Упрощённый authoring+review, не ориентирован на мадриха"
+ ],
+ [
+  "p07",
+  "Nolej",
+  "https://nolej.io/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Паттерн document→editable blocks→portable artifact"
+ ],
+ [
+  "p12",
+  "H5P",
+  "https://h5p.org/",
+  "",
+  "Сервис",
+  "Отдельно для каждого модуля",
+  "Платформы",
+  "Адаптер интерактивов, JSON JES остаётся источником истины"
+ ],
+ [
+  "p15",
+  "iSpring",
+  "https://www.ispringsolutions.com/ispring-suite",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Пакет ведущего и обмен с LMS"
+ ],
+ [
+  "p16",
+  "Twinkl",
+  "https://www.twinkl.com/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Навигация по age/topic и готовности материала"
+ ],
+ [
+  "p19",
+  "Articulate",
+  "https://www.articulate.com/360/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Storyline для сложных сценариев и переменных, Rise для сборки по готовым шаблонам."
+ ],
+ [
+  "p20",
+  "Wayground",
+  "https://wayground.com/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Адаптация одного знания между форматами без потери идентичности"
+ ],
+ [
+  "p21",
+  "SessionLab",
+  "https://www.sessionlab.com/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Лучший референс тайминга, блоков и работы методиста"
+ ],
+ [
+  "p22",
+  "Miro",
+  "https://miro.com/education/",
+  "",
+  "Сервис",
+  "Условия платформы",
+  "Платформы",
+  "Карта программы/участие, не canonical source storage"
+ ],
+ [
+  "openedu",
+  "TerraByte-Dev/OpenEdu",
+  "https://github.com/TerraByte-Dev/OpenEdu",
+  "https://github.com/TerraByte-Dev/OpenEdu/blob/master/LICENSE",
+  "Код",
+  "MIT",
+  "Методика и обучение",
+  "Индивидуальный тьютор с локальными моделями."
+ ],
+ [
+  "openship",
+  "locus-taxy/openship",
+  "https://github.com/locus-taxy/openship",
+  "https://github.com/locus-taxy/openship/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Методика и обучение",
+  "Персональный план и адаптация пути обучения."
+ ],
+ [
+  "curr",
+  "docxology/curriculum",
+  "https://github.com/docxology/curriculum",
+  "https://github.com/docxology/curriculum/blob/main/LICENSE",
+  "Код",
+  "CC BY-NC-ND 4.0",
+  "Редактор и выпуск",
+  "Курс по описанию YAML, лабораторные работы и тесты. В LICENSE указаны ограничения на коммерческое использование и производные работы."
+ ],
+ [
+  "kit",
+  "coursekit/coursekit",
+  "https://coursekit.app/",
+  "",
+  "Код",
+  "AGPL-3.0-only",
+  "Редактор и выпуск",
+  "Визуальный редактор блоков и встраивание в LMS. Лицензия по сайту проекта."
+ ],
+ [
+  "mind",
+  "Mindsmith",
+  "https://www.mindsmith.ai/",
+  "",
+  "Сервис",
+  "Условия сервиса",
+  "Редактор и выпуск",
+  "Редактирование сценария через диалог и ветвления."
+ ],
+ [
+  "n8n",
+  "n8n-io/n8n",
+  "https://github.com/n8n-io/n8n",
+  "https://github.com/n8n-io/n8n/blob/master/LICENSE.md",
+  "Код",
+  "Sustainable Use и отдельные условия",
+  "Работа команды",
+  "Автоматизация передачи файлов, уведомлений и рутинных шагов."
+ ],
+ [
+  "lean",
+  "aicodeking/leanrea",
+  "https://github.com/aicodeking/leanrea",
+  "https://github.com/aicodeking/leanrea/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Источники и поиск",
+  "Основа идеи Site & App Investigator. Важна граница между общим принципом и авторским оформлением чужого продукта."
+ ],
+ [
+  "vector",
+  "Microck/openvector",
+  "https://github.com/Microck/openvector",
+  "https://github.com/Microck/openvector/blob/main/LICENSE",
+  "Код",
+  "AGPL-3.0",
+  "Схемы и графика",
+  "Трассировка в редактируемый SVG."
+ ],
+ [
+  "comic",
+  "AskAillex/comic-maker",
+  "https://github.com/AskAillex/comic-maker",
+  "https://github.com/AskAillex/comic-maker/blob/main/LICENSE",
+  "Код",
+  "MIT",
+  "Медиатека и модели",
+  "Сценарий в панели, реплики и страницы комикса. Для серии важна согласованность героя."
+ ],
+ [
+  "styles",
+  "MRA-Labs/neverending-styles",
+  "https://huggingface.co/MRA-Labs/neverending-styles",
+  "",
+  "Модель",
+  "Разные лицензии LoRA",
+  "Медиатека и модели",
+  "Как хранить стили, совместимые модели, слова активации, превью и лицензии файлов."
+ ],
+ [
+  "krita",
+  "Acly/krita-ai-diffusion",
+  "https://github.com/Acly/krita-ai-diffusion",
+  "https://github.com/Acly/krita-ai-diffusion/blob/main/LICENSE",
+  "Код",
+  "GPL-3.0",
+  "Медиатека и модели",
+  "Работа с контурами, референсами и локальной правкой области рисунка."
+ ],
+ [
+  "sdxl",
+  "stabilityai/stable-diffusion-xl-base-1.0",
+  "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+  "",
+  "Модель",
+  "CreativeML Open RAIL++-M",
+  "Медиатека и модели",
+  "Базовая модель для иллюстраций. У дополнений свои условия."
+ ],
+ [
+  "toonz",
+  "opentoonz/opentoonz",
+  "https://github.com/opentoonz/opentoonz",
+  "https://github.com/opentoonz/opentoonz/blob/master/LICENSE.txt",
+  "Код",
+  "BSD-3-Clause · исключения",
+  "Видео и анимация",
+  "Рисованная анимация. Проверять сторонние библиотеки и кисти отдельно."
+ ],
+ [
+  "toon",
+  "ToonCrafter/ToonCrafter",
+  "https://github.com/ToonCrafter/ToonCrafter",
+  "https://github.com/Doubiiu/ToonCrafter/blob/main/LICENSE",
+  "Код",
+  "Apache-2.0 · код",
+  "Видео и анимация",
+  "Промежуточные кадры между двумя рисунками. Условия весов требуют отдельной проверки."
+ ],
+ [
+  "vace",
+  "ali-vilab/VACE",
+  "https://github.com/ali-vilab/VACE",
+  "https://github.com/ali-vilab/VACE/blob/main/LICENSE.txt",
+  "Код",
+  "Apache-2.0 · код",
+  "Видео и анимация",
+  "Управляемая обработка видео по маскам и референсам. Версии моделей отличаются."
+ ],
+ [
+  "ltx",
+  "Lightricks/LTX-2",
+  "https://github.com/Lightricks/LTX-2",
+  "https://github.com/Lightricks/LTX-2/blob/main/LICENSE",
+  "Код",
+  "Apache-2.0 · код",
+  "Видео и анимация",
+  "Программная часть обработки видео и обучения LoRA. Движение камеры как отдельная настройка. Это не лицензия на веса LTX."
+ ],
+ [
+  "vega",
+  "vega/vega-lite",
+  "https://github.com/vega/vega-lite",
+  "https://github.com/vega/vega-lite/blob/main/LICENSE",
+  "Код",
+  "BSD-3-Clause",
+  "Схемы и графика",
+  "Учебная диаграмма из данных. Точные надписи и числа можно менять отдельно от фона."
+ ],
+ [
+  "v2",
+  "v2.video",
+  "https://v2.video/",
+  "",
+  "Сервис",
+  "Условия сервиса",
+  "Видео и анимация",
+  "Версии видеопроекта, замечания к конкретному кадру, повторное использование монтажа следующей серией."
+ ],
+ [
+  "phon",
+  "phonikud/phonikud-tts",
+  "https://github.com/phonikud/phonikud-tts",
+  "https://github.com/phonikud/phonikud-tts/blob/main/LICENSE",
+  "Код",
+  "CC BY-NC 4.0 + ограничения",
+  "Голос и речь",
+  "Проба ивритской речи. У данных и моделей дополнительные ограничения на сферу применения."
+ ],
+ [
+  "gcomp",
+  "gcompris/GCompris-voices",
+  "https://github.com/gcompris/GCompris-voices",
+  "https://github.com/gcompris/GCompris-voices/tree/master/he/alphabet",
+  "Записи",
+  "GPL-2.0-or-later для трёх записей",
+  "Голос и речь",
+  "Имена алеф, бет и шин в «Поезде слогов»."
+ ],
+ [
+  "ll",
+  "Lingua Libre",
+  "https://lingualibre.org/",
+  "",
+  "Записи",
+  "CC0 для выбранных файлов",
+  "Голос и речь",
+  "Человеческие записи слогов и огласовок, указанные в SOURCES.txt «Поезда слогов»."
+ ],
+ [
+  "rav",
+  "BrainyBlaze/ravchat-skill",
+  "https://github.com/BrainyBlaze/ravchat-skill",
+  "https://github.com/BrainyBlaze/ravchat-skill/blob/4fc3938b34fe372c847c3706a4a4025427c97acc/README.md",
+  "Код",
+  "Открытая лицензия не подтверждена",
+  "Источники и поиск",
+  "Предметные правила, поиск и ссылки. Проверка факта обращения к источникам не гарантирует точность каждой цитаты. Внутренний проект."
+ ],
+ [
+  "langplat",
+  "LangPlat",
+  "https://he.langplat.com/",
+  "",
+  "Сервис",
+  "Условия сервиса",
+  "Методика и обучение",
+  "Занятия иврита и карточки. /helang помогает работать с формами в браузере."
+ ]
+]

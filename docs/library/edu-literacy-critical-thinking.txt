@@ -1,0 +1,16 @@
+Чтение и критическое мышление · Gareth Manning · CC BY-SA 4.0
+
+Argument Structure Scaffold Generator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/literacy-critical-thinking/argument-structure-scaffold-generator/SKILL.md
+Critical Thinking Task Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/literacy-critical-thinking/critical-thinking-task-designer/SKILL.md
+Disciplinary Writing Scaffold
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/literacy-critical-thinking/disciplinary-writing-scaffold/SKILL.md
+Media Literacy Deconstruction Protocol
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/literacy-critical-thinking/media-literacy-deconstruction-protocol/SKILL.md
+Reading Comprehension Strategy Selector
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/literacy-critical-thinking/reading-comprehension-strategy-selector/SKILL.md
+Source Credibility Evaluation Protocol
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/literacy-critical-thinking/source-credibility-evaluation-protocol/SKILL.md
+Text Complexity Analyser & Scaffold Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/literacy-critical-thinking/text-complexity-analyser/SKILL.md

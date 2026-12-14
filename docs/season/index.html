@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Продолжение следует · EnerJew</title>
+<style>
+*{box-sizing:border-box}html{--bg:#141120;--fg:#fff9e8;--lime:#d8ff52;--violet:#a88bff;--hot:#ff6b92;--soft:#c5bbda;--ink:#141120}
+body{margin:0;color:var(--fg);background:var(--bg);font:clamp(17px,1.51vw,23px)/1.4 "Segoe UI",Arial,sans-serif}
+main,header,footer{margin:auto;width:min(1240px,93%)}header,footer,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:18px 0;justify-content:space-between;border-bottom:1px solid #554b68}header strong{font:900 24px/1 Arial;letter-spacing:-.05em}
+header strong i{color:var(--lime)}header a,footer a{color:inherit;text-underline-offset:4px}header a{font-size:15px}
+button,input,textarea,select{font:inherit;color:inherit;border:0;border-radius:12px}
+button{color:var(--ink);background:var(--lime);padding:13px 22px;cursor:pointer;font-weight:720;line-height:1.23;transition:transform .16s}
+button:hover{transform:translateY(-2px);filter:brightness(1.09)}button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ffbd51;outline-offset:3px}
+button.light,.link{background:none;color:var(--fg);border:1px solid #665c79;padding:10px 15px;font-size:.81em}
+.link{text-decoration:none;border-radius:10px}button.small{font-size:14px;padding:8px 12px}.selected{background:var(--violet)!important;color:var(--ink)!important}
+button:disabled{opacity:.42;cursor:default;transform:none}.pink{background:var(--hot)}.violet{background:var(--violet)}
+p,h1,h2,h3{margin:0}h1,h2,h3{font-family:Arial,sans-serif;line-height:.98;font-weight:900;letter-spacing:-.055em;text-wrap:balance}
+h1{font-size:clamp(52px,6.6vw,99px);letter-spacing:-.07em}h2{font-size:clamp(36px,4.6vw,72px)}h3{font-size:clamp(28px,3vw,49px)}
+.kicker,footer,small{font:700 clamp(13px,1.05vw,17px)/1.45 'Courier New',monospace;text-transform:uppercase;letter-spacing:.065em;color:var(--soft)}
+.kicker{color:var(--lime)}.lede{color:#e4dff2;font-size:1.07em;max-width:38em;text-wrap:pretty}
+main{padding:clamp(22px,3.8vw,60px) 0}.stack{display:flex;flex-direction:column;align-items:flex-start;gap:21px;min-width:0}
+.split,.two{display:grid;grid-template-columns:1.1fr 1fr;gap:4%;align-items:center}.two{grid-template-columns:1fr 1fr;gap:20px;align-items:stretch;width:100%}
+.hero h1 span{display:inline-block;font:italic 700 1.04em/1.1 Georgia,serif;color:var(--lime);letter-spacing:-.075em;transform:rotate(-4deg);margin:0 0 .11em}
+.hero{min-height:clamp(400px,58vh,680px)}.hero .lede{max-width:25em}
+.art{position:relative;isolation:isolate;width:100%}.art svg{width:100%;display:block;overflow:visible}
+.hero .art:before{content:"";position:absolute;inset:1% 4%;z-index:-1;background:repeating-radial-gradient(circle,#715398 1px,transparent 2px,transparent 13px);border-radius:50%;transform:rotate(17deg)}
+.hero .art svg{animation:bounce 5s ease-in-out infinite}
+@keyframes bounce{50%{transform:translateY(-9px) rotate(3deg)}}
+nav{display:flex;gap:7px;flex-wrap:wrap;padding:16px 0 0}nav button{background:#292339;color:var(--soft);border-radius:8px;font-size:.74em;font-weight:600;flex:auto;padding:10px}
+nav button.active{background:var(--fg);color:var(--ink)}nav button.done{color:var(--lime)}
+footer{justify-content:space-between;border-top:1px solid #554b68;padding:17px 0 24px;font-size:12px}
+label{display:flex;flex-direction:column;gap:6px;color:var(--soft);font-size:.87em;width:100%}input,textarea,select{width:100%;padding:11px 13px;color:var(--fg);background:#241f34;border:1px solid #716589;min-width:0}
+input[type=range]{accent-color:var(--lime);padding:0;cursor:pointer}select{font-size:1.07em}
+.opt{min-height:140px;padding:24px;color:var(--ink);border-radius:18px;display:grid;align-content:space-between;gap:20px;background:var(--violet)}
+.opt:nth-child(2){background:var(--hot)}.opt b{font:900 clamp(34px,4.2vw,72px)/1 Arial;letter-spacing:-.06em}
+.wide{width:100%}.note{font-size:.88em;color:var(--soft)}.pad{padding:24px;border:1px solid #564c6b;border-radius:18px;background:#201b2f}
+.banner{background:var(--lime);color:var(--ink);font-weight:680;padding:12px 19px;border-radius:12px}
+.time{font:900 clamp(70px,12vw,165px)/.93 Arial;letter-spacing:-.08em;color:var(--lime);font-variant-numeric:tabular-nums}
+.screen{background:var(--violet);color:var(--ink);border-radius:20px;padding:32px;min-height:400px;display:grid;align-content:center;justify-items:center;gap:20px;overflow:hidden;text-align:center}
+.screen h1{font-size:clamp(48px,7vw,107px);animation:pop .5s ease-out}.screen .art{width:min(310px,70%);animation:pop .6s ease-out}
+@keyframes pop{0%{opacity:0;transform:scale(.7) rotate(-8deg)}80%{transform:scale(1.03)}}
+.preview{display:flex;justify-content:center;min-width:0}.preview svg{border-radius:18px;width:100%;max-height:min(65vh,640px);height:auto;display:block}
+dialog{background:var(--bg);color:var(--fg);border:1px solid var(--violet);max-width:490px;padding:30px;border-radius:17px}dialog::backdrop{background:#040210cb}
+blockquote{font:italic 1.6em/1.3 Georgia,serif;margin:0}.msg{color:var(--lime);font-size:.85em;margin-top:8px}#msg:empty{margin:0}
+@media(max-width:780px){.split{grid-template-columns:1fr;gap:25px}.hero .art{width:min(76%,355px);margin:auto}.two:not(.answers){grid-template-columns:1fr}.preview svg{max-height:430px}.opt{padding:15px;min-height:125px}.stack{gap:16px}.pad{padding:17px}.two{gap:10px}.row{gap:8px}nav button{font-size:13px;flex:1 1 24%;padding:8px 5px}header{padding:12px 0}header a{font-size:13px}header strong{font-size:21px}.hero h1{font-size:clamp(45px,11vw,70px)}.opt h3{font-size:clamp(20px,5.3vw,32px);overflow-wrap:anywhere}.screen{min-height:320px;padding:15px}.screen h1{font-size:clamp(32px,8vw,61px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body><header><strong>Ener<i>Jew</i> <span style="font-weight:400">/</span> <small>Эфир 01</small></strong><div class="row"><a href="guide.html" target="_blank" rel="noopener">Мадриху</a><button class="light small" id="sound">Звук выкл.</button><button class="light small" id="fs">На весь экран</button></div></header>
+<nav aria-label="Эпизоды" id="rail" style="width:min(1240px,93%);margin:auto"></nav>
+<main><section id="stage"></section><div role="status" id="msg" class="msg"></div></main>
+<footer><span>JES / 0.3.0 &nbsp; · &nbsp; Один экран &nbsp; · &nbsp; 60 минут</span><button class="light small" id="reset">Начать заново</button></footer>
+<dialog id="ask"><div class="stack"><h3>Сбросить эфир?</h3><p>Все решения и подписи в этой вкладке исчезнут. Сохранённые картинки останутся.</p><div class="row"><button id="yes">Сбросить</button><button id="no" class="light">Отмена</button></div></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const lime='#d8ff52',hot='#ff6b92',lilac='#a88bff',ink='#141120',paper='#fff9e8';
+const tones=[lime,hot,lilac,'#63efe0'];
+function illustration(id){
+ const figures=[
+ '<g transform="rotate(-11 240 180)"><rect x="69" y="61" width="342" height="237" rx="28" fill="'+lilac+'"/><rect x="87" y="79" width="306" height="160" rx="16" fill="'+paper+'"/><path d="M88 188H392V212Q392 238 362 238H118Q88 238 88 209Z" fill="'+hot+'"/><path d="M135 298L153 259H328L344 298Z" fill="'+lime+'"/><path d="M221 135H260M106 100H151M315 101H368" stroke-width="8"/><circle cx="115" cy="270" r="6"/><circle cx="366" cy="270" r="6"/><path d="M84 160C22 -7 394 -16 402 128" fill="none" stroke-width="17"/><rect x="45" y="118" width="50" height="109" rx="22" fill="'+lime+'"/><rect x="386" y="117" width="50" height="109" rx="22" fill="'+lime+'"/></g>',
+ '<g transform="rotate(7 240 180)"><path d="M81 86Q246 -4 402 85L269 308Q239 354 211 303Z" fill="#ffb430"/><path d="M78 79Q229 -9 401 78Q430 111 390 121Q226 53 89 122Q53 114 78 79Z" fill="#fa7544"/><path d="M93 100Q121 81 146 81" stroke="'+paper+'" fill="none" stroke-width="9"/><circle cx="158" cy="155" r="27" fill="'+hot+'"/><circle cx="317" cy="162" r="27" fill="'+hot+'"/><circle cx="245" cy="267" r="23" fill="'+hot+'"/><path d="M343 204L341 249Q326 278 317 249L314 238" fill="#ffb430"/></g>',
+ '<g transform="rotate(-7 240 170)"><rect x="84" y="68" width="306" height="230" rx="36" fill="'+hot+'"/><rect x="105" y="95" width="263" height="172" rx="16" fill="'+paper+'"/><path d="M177 66V40M300 66V40" stroke="'+ink+'" stroke-width="32"/><path d="M177 60V41M300 60V41" stroke="'+lime+'" stroke-width="15"/><path d="M111 108H361" stroke-width="9"/><path d="M85 219L32 264L93 262" fill="'+hot+'"/></g>',
+ '<g transform="rotate(-7 234 185)"><path d="M74 88L248 58L411 98L390 267L232 305L71 247Z" fill="#63efe0"/><path d="M77 88L38 38L195 15L247 57L281 13L444 49L412 99L247 59Z" fill="'+lilac+'"/><path d="M80 91L235 130L407 97M232 298L235 130" fill="none"/><circle cx="99" cy="188" r="7"/><path d="M350 231L371 224M350 245L370 238" stroke-width="7"/></g>'
+ ];
+ const face=['rotate(-11 240 180) translate(0 -8)','rotate(7 240 180) translate(0 11)','rotate(-7 240 170) translate(0 22)','rotate(-7 240 180) translate(5 29)'][id];
+ const eyes=[185,286].map((x,i)=>'<ellipse cx="'+x+'" cy="151" rx="41" ry="48" fill="'+paper+'"/><ellipse cx="'+(x+(id===2?10:-7))+'" cy="151" rx="19" ry="28" fill="'+ink+'"/><circle cx="'+(x-1)+'" cy="139" r="8" fill="white" stroke="none"/>').join('');
+ const mouth=['M204 211Q244 216 277 199Q249 258 204 211Z','M207 209Q241 245 269 199','M208 215Q239 191 267 212','M213 213Q235 193 259 213Q242 248 213 213Z'][id];
+ return '<g stroke="'+ink+'" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M153 254Q111 294 160 325M301 255Q350 268 348 305" stroke-width="14" fill="none"/><path d="M140 310Q98 296 91 333H174L166 316ZM333 298V331H409Q408 298 362 307L353 295Z" fill="'+paper+'"/>'+figures[id]+'<g transform="'+face+'">'+eyes+'<path d="'+mouth+'" fill="'+(id%3===0?ink:'none')+'"/></g></g><path fill="'+paper+'" stroke="'+ink+'" stroke-width="4" d="M59 240L68 264L95 273L68 282L59 307L51 282L24 273L51 264ZM397 11L405 33L429 41L405 48L397 72L389 48L367 41L389 33Z"/>';
+}
+const art=i=>'<div class="art"><svg viewBox="0 -10 480 365" role="img" aria-label="'+['Кассета в наушниках','Кусок пиццы','Страница календаря','Коробка сюрпризов'][i]+'">'+illustration(i)+'</svg></div>';
+const labels=['Старт','Синхрон','Мемы','Дубль','Пауза','Премьера'];
+const questions=[
+ ['У чата появился бюджет в 0 ₽. Что снимаем?','Клип одним дублем','Охоту за странными вывесками'],
+ ['В главной роли осталась одна вещь. Какая?','Наушники, которые всё слышат','Последний кусок пиццы'],
+ ['Один эффект пропал. Без чего сыграем?','Без слов','Без движения'],
+ ['Где спрятан последний кадр?','В отражении','В общем ритме']
+];
+function blank(){return {page:0,open:0,n:8,votes:[],team:0,images:[0,1],caps:['Я уже выхожу. Из режима сна.','Встречаемся как-нибудь. Это во сколько?'],winner:-1,acted:[false,false],scene:0,genres:[0,1],slot:0,posters:null,finalTeam:0,exported:[false,false]}}
+let s=blank(),timer=null,audio=null,sound=false,count=45,started=0,sceneTimer=false,frame=0;
+function beep(freq=360,duration=.11){
+ if(!audio||!sound)return;
+ const t=audio.currentTime,osc=audio.createOscillator(),gain=audio.createGain();osc.type='triangle';osc.frequency.value=freq;gain.gain.setValueAtTime(.0001,t);gain.gain.exponentialRampToValueAtTime(.13,t+.012);gain.gain.exponentialRampToValueAtTime(.0001,t+duration);osc.connect(gain);gain.connect(audio.destination);osc.start(t);osc.stop(t+duration+.01)
+}
+$('sound').onclick=()=>{try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();sound=!sound;$('sound').textContent=sound?'Звук вкл.':'Звук выкл.';beep()}catch{$('msg').textContent='Звук недоступен. Все сигналы видны на экране.'}};
+$('fs').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('msg').textContent='Используйте полноэкранный режим браузера.'}};
+document.addEventListener('fullscreenchange',()=>{$('fs').textContent=document.fullscreenElement?'Свернуть':'На весь экран'});
+$('reset').onclick=()=>{if(sceneTimer)pauseScene();$('ask').showModal()};
+$('yes').onclick=()=>{$('ask').close();s=blank();go(0)};
+$('no').onclick=()=>$('ask').close();
+const button=(txt,act,cls='')=>'<button class="'+cls+'" data-do="'+act+'">'+txt+'</button>';
+const row=(...v)=>'<div class="row">'+v.join('')+'</div>';
+const spread=(a,b)=>'<div class="split"><div class="stack">'+a+'</div>'+b+'</div>';
+const kicker=t=>'<div class="kicker">'+t+'</div>';
+const title=t=>'<h2>'+t+'</h2>';
+const note=t=>'<p class="note">'+t+'</p>';
+const lead=t=>'<p class="lede">'+t+'</p>';
+const names=['А','Б'];
+function stop(){clearInterval(timer);timer=null;sceneTimer=false}
+function go(n){
+ stop();s.page=n;s.open=Math.max(n,s.open);$('msg').textContent='';beep(345+n*58);
+ $('rail').innerHTML=labels.map((v,i)=>'<button data-do="go:'+i+'" class="'+(n===i?'active':i<=s.open?'done':'')+'" '+(i>s.open?'disabled':'')+'>'+(i>s.open?'◇ ':'')+('0'+i)+' '+v+'</button>').join('');
+ $('stage').innerHTML=[home,sync,memes,film,reflection,finale][n]();window.scrollTo(0,0)
+}
+function home(){
+ return '<div class="hero split"><div class="stack">'+kicker('Клубный спецвыпуск  /  8–10 человек')+'<h1>Продолжение<br><span>следует</span></h1>'+lead('У вас час, чтобы снять финал сезона. Последнюю сцену в клубе сыграть невозможно.')+row(button('▶  Заставка','play'),button('Сразу в игру →','go:1','light'))+note('Две команды, один экран. Звук можно включить сверху.')+'</div>'+art(0)+'</div>'
+}
+const intro=[['В чате 127 сообщений.',0],['«Давайте на каникулах!»',1],['«А когда?»',2],['Тишина.',3],['Кто снимет продолжение?',0]];
+function trailer(){
+ const [line,pic]=intro[frame];$('stage').innerHTML='<div class="stack"><div class="screen wide" style="background:'+tones[frame%4]+'">'+art(pic)+'<h1>'+line+'</h1></div>'+row(button('В игру →','go:1'),button('Ещё раз','play','light'),'<small>Кадр '+(frame+1)+' / 5</small>')+'</div>';beep([220,277,330,165,440][frame],.35)
+}
+function play(){stop();frame=0;trailer();timer=setInterval(()=>{if(++frame===5)go(1);else trailer()},3400)}
+function choice(i){let v=s.votes[i];return v===s.n-v?i%2:v>s.n-v?0:1}
+function sync(){
+ const r=s.votes.length
+ if(r===questions.length)return '<div class="stack">'+kicker('01 / Синхрон · Результат')+title('Ваша версия сезона')+'<div class="two">'+questions.map((v,i)=>'<div class="pad">'+kicker('0'+(i+1)+' · '+s.votes[i]+' / '+(s.n-s.votes[i]))+'<h3>'+v[choice(i)+1]+'</h3></div>').join('')+'</div>'+lead('Эти четыре решения появятся в следующей сцене и в приглашениях.')+row(button('В мемную →','go:2'),s.open<2?button('Переголосовать','undo','light'):'')+'</div>'
+ return '<div class="stack">'+kicker('01 / Синхрон · 05–17 мин · '+(r+1)+' из 4')+title(questions[r][0])+lead('На счёт три все одновременно показывают один или два пальца. Мадрих вводит число голосов за первый ответ.')+
+ (r===0?row('<span>Играют</span>',...[8,9,10].map(n=>button(n,'n:'+n,n===s.n?'selected':'light'))):note(s.n+' участников · сначала расскажите, чем вас удивил выбор соседей.'))+
+ '<div class="two answers">'+[1,2].map((v,i)=>'<div class="opt"><h3>'+v+' / '+questions[r][v]+'</h3><b id="score'+i+'">'+(i?s.n:0)+'</b></div>').join('')+'</div><label>Голоса за первый вариант<input type="range" min="0" max="'+s.n+'" id="votes" value="0"></label>'+
+ row(button('Зафиксировать →','vote'),r?button('Шаг назад','undo','light'):'',note('При равенстве в нечётном раунде побеждает первый, в чётном — второй.'))+'</div>'
+}
+function fit(text,y,width=615,size=44,fill=ink,weight=900){
+ const clean=esc(text);
+ const fontSize=Math.max(16,Math.min(size,Math.floor(width/(Math.max(1,text.length)*.79))));
+ return '<text x="360" y="'+y+'" font-family="Arial, sans-serif" font-weight="'+weight+'" font-size="'+fontSize+'" text-anchor="middle" fill="'+fill+'">'+clean+'</text>'
+}
+function wrap(text,lim){
+ let a=[''];for(let word of text.trim().split(/\s+/)){
+  for(let block of word.match(new RegExp('.{1,'+lim+'}','gu'))||[]){
+   if((a.at(-1)+' '+block).trim().length>lim)a.push(block);
+   else a[a.length-1]=(a.at(-1)+' '+block).trim()
+  }
+ }
+ return a
+}
+function poster(i,isFinal=false){
+ let data=s.posters?.[i],cap=s.caps[i],lines=wrap(cap,24);
+ let content=fit('ENERJEW    /    '+(isFinal?'СЕРИЯ 02':'МЕМ 0'+(i+1))+'    /    '+names[i],65,640,26);
+ content+='<circle cx="360" cy="301" r="205" fill="'+ink+'"/><g transform="translate(85 100) scale(1.16)">'+illustration(s.images[i])+'</g>';
+ if(!isFinal){
+   content+=lines.map((l,j)=>fit(l,600-(lines.length-1)*26+j*52,652,51)).join('')
+ }else{
+   content+=fit(data.title,557,645,47)+fit(data.when,613,620,35)+fit(data.where,654,620,32);
+   content+='<rect x="28" y="695" width="664" height="236" rx="27" fill="'+ink+'"/>'+fit('МИССИЯ НА ВСТРЕЧУ',742,620,24,lime);
+   let action=wrap(data.what,33);
+   content+=action.map((l,j)=>fit(l,824-(action.length-1)*16+j*32,617,31,paper)).join('');
+   content+=fit('Кто хочет с нами? Дайте знать в клубном чате.',905,598,23,lilac)
+ }
+ const h=isFinal?960:720;
+ return '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="'+h+'" viewBox="0 0 720 '+h+'" role="img" aria-label="'+esc(isFinal?data.title:cap)+'"><rect width="720" height="'+h+'" fill="'+tones[s.images[i]]+'"/>'+content+'</svg>'
+}
+function saveAs(blob,name){
+ const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000)
+}
+async function download(mode,i){
+ const isSticker=mode==='sticker';
+ const xml=isSticker?'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 -70 480 480">'+illustration(s.images[i])+'</svg>':poster(i,mode==='invite');
+ const src=new Blob([xml],{type:'image/svg+xml;charset=utf-8'}),url=URL.createObjectURL(src),image=new Image(),name='EnerJew-'+mode+'-'+(i+1);
+ image.src=url;
+ try{
+   await image.decode();let c=document.createElement('canvas');c.width=image.naturalWidth*2;c.height=image.naturalHeight*2;
+   c.getContext('2d').drawImage(image,0,0,c.width,c.height);let file=await new Promise(ok=>c.toBlob(ok,'image/png'));if(!file)throw Error('PNG');
+   saveAs(file,name+'.png');$('msg').textContent='Картинка PNG подготовлена. Проверьте загрузки браузера.'
+ }catch{saveAs(src,name+'.svg');$('msg').textContent='PNG недоступен. Подготовлена векторная версия SVG.'}finally{URL.revokeObjectURL(url)}
+}
+const symbols=['Кассета','Пицца','Календарь','Сюрприз'];
+const theme=()=>questions[1][1+choice(1)];
+const task=()=>choice(0)?'Фотоохота':'Клип одним дублем';
+function memes(){
+ if(s.team===2)return '<div class="stack">'+kicker('02 / Премьера мемов')+title('Какой мем откроет дубль?')+'<div class="two">'+[0,1].map(i=>'<div class="preview">'+poster(i)+'</div>').join('')+'</div>'+
+ (s.winner<0?row(button('Выбрали А','win:0'),button('Выбрали Б','win:1','pink'),button('Ничья','win:2','violet'),button('К подписям','edit:0','light')):row(button('К съёмке →','go:3'),note('Сохранён выбор — '+(s.winner===2?'оба мема':names[s.winner]))))+'</div>';
+ let i=s.team;
+ return spread(kicker('02 / Мемная · 17–31 мин · Команда '+names[i])+title('Какой у нас вайб?')+lead('Герой серии — '+theme().toLowerCase()+'. Сочините ему отговорку на «Ты где?». На поиск идеи — три минуты.')+
+ row(...symbols.map((v,k)=>button(v,'pic:'+k,k===s.images[i]?'selected small':'light small')))+
+ '<label>Ваша реплика, до 54 знаков<input id="cap" maxlength="54" value="'+esc(s.caps[i])+'"></label>'+
+ row(button('Мем PNG','meme:'+i,'light'),button('Стикер PNG','sticker:'+i,'light'))+
+ row(button(i===0?'Ход команды Б →':'Сравнить →','edit:'+(i+1)),i?button('Назад','edit:0','light'):'')+note('Две команды обсуждают одновременно. Ведущий набирает выбранные реплики по очереди. Победителя выберите аплодисментами.'),'<div id="preview" class="preview">'+poster(i)+'</div>')
+}
+const genre=['немое кино','документалка о дикой природе','реклама из будущего','детектив','опера','спортивный репортаж'];
+const twists=['Замрите. Меняйтесь ролями по хлопку!','События пошли в обратную сторону!','Камера стала героем. Говорите с ней!','Все движения теперь в три раза медленнее!'];
+function film(){
+ const i=s.scene,leadActor=s.winner===2?i:s.winner;
+ return spread(kicker('03 / Сломанный дубль · 31–43 мин · Команда '+names[i])+title(genre[s.genres[i]].toUpperCase())+
+ lead('Задание — '+task().toLowerCase()+'. В кадре «'+theme()+'». Начните с мема «'+esc(s.caps[leadActor])+'». Правило — '+questions[2][1+choice(2)].toLowerCase()+'.')+
+ note('Подготовка — 2 минуты. Играйте вживую, снимать не нужно. Каждый получает роль, например режиссёра звука или таймера.')+
+ '<div id="clock" class="time">00:45</div><div class="banner" id="twist">На 20-й секунде правила изменятся</div>'+
+ row(button('▶  Начать','tick'),button('Другой жанр','shuffle','light'),button('Показать поворот','twist','light'))+
+ row(button(i===0?'Дубль команды Б →':'К паузе →','cut'),i?button('Дубль А','backfilm','light'):''),
+ art(s.images[leadActor]))
+}
+function showTwist(){ $('twist').textContent=twists[(choice(3)*2+s.scene)%4];beep(750,.22)}
+function pauseScene(){stop();const el=document.querySelector('[data-do="tick"]');if(el)el.textContent='▶ Продолжить'}
+function tick(){
+ if(sceneTimer){pauseScene();return}
+ if(count<=0)count=45;
+ sceneTimer=true;started=Date.now();const initial=count;
+ document.querySelector('[data-do="tick"]').textContent='Пауза';
+ timer=setInterval(()=>{
+   let old=count;count=Math.max(0,initial-Math.floor((Date.now()-started)/1000));
+   $('clock').textContent='00:'+String(count).padStart(2,'0');
+   if(old>25&&count<=25)showTwist();
+   if(old!==count&&count>0&&count<=3)beep(330);
+   if(count===0){stop();$('twist').textContent='Стоп! Чем заканчивается сцена?';beep(880,.4);document.querySelector('[data-do="tick"]').textContent='Ещё дубль'}
+ },150)
+}
+const times=['Будний день, после обеда','Будний день, вечером','Воскресенье, днём'];
+function reflection(){
+ return spread(kicker('04 / Пауза · 43–48 мин')+title('«Как-нибудь» — это когда?')+
+ '<blockquote dir="rtl" lang="he">זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ</blockquote><a class="link" href="https://www.sefaria.org/Exodus.20.8?lang=bi" rel="noopener" target="_blank">Шмот 20:8 ↗</a>'+
+ lead('В этом стихе говорится о памяти и святости Шаббата. А теперь вопрос от нас. Что мы бы успели сделать вместе, если бы заранее оставили для этого время?')+
+ note('Выберите ориентир для двух афиш. Каждая команда потом уточнит его отдельно.')+
+ row(...times.map((v,i)=>button(v,'time:'+i,i===s.slot?'selected':'light')))+button('Открыть следующую серию →','go:5'),art(2))
+}
+function firstPosters(){
+ const hook=choice(3)?'Подберите общий ритм для последнего кадра.':'Спрячьте последний кадр в отражении.';
+ return [0,1].map(i=>({title:(choice(0)?['Город вверх ногами','Следы в витринах']:['Один дубль','Титры наоборот'])[i],
+ when:times[s.slot],where:'В клубе · по договорённости',what:((choice(0)?'Найдите ':'Сыграйте ')+(i?'тень':'историю')+(choice(1)?' пиццы. ':' наушников. ')+hook)}))
+}
+const fields=[['title','Название',33],['when','День и время',35],['where','Общее место',36],['what','Что сделаем вместе',92]];
+function finale(){
+ if(!s.posters)s.posters=firstPosters();
+ let i=s.finalTeam;
+ if(i===2)return '<div class="stack">'+kicker('Финал / Сцена после титров')+title('Увидимся во второй серии?')+lead('Две премьеры готовы. Можно выбрать любую, обе или пропустить. Если есть желающие, договоритесь, кто предложит встречу в клубном чате.')+
+ '<div class="two">'+[0,1].map(i=>'<div class="stack"><div class="preview">'+poster(i,true)+'</div>'+row(button('Афиша '+names[i]+' · PNG','invite:'+i),button('Изменить','team:'+i,'light'))+'</div>').join('')+'</div>'+
+ note('После каникул можно показать, чем всё закончилось, или оставить это своей историей. Картинки сохраняются на этом устройстве. Имена и фото не нужны.')+'</div>';
+ return spread(kicker('05 / Премьера · 48–60 мин · Команда '+names[i])+title('У вашей серии есть дата?')+
+ note('Замените черновик своим планом. Укажите общественное место без адресов и личных данных. Герой афиши взят из вашего мема.')+
+ fields.map(([k,label,n])=>'<label>'+label+'<input maxlength="'+n+'" data-field="'+k+'" value="'+esc(s.posters[i][k])+'"></label>').join('')+
+ row(button('Скачать PNG','invite:'+i,'light'),button(i?'Обе премьеры →':'Вторая афиша →','team:'+(i+1))),'<div class="preview" id="preview">'+poster(i,true)+'</div>')
+}
+function changePage(n){if(n===3)count=45;go(n)}
+document.addEventListener('input',e=>{
+ let x=e.target;
+ if(x.id==='votes'){$('score0').textContent=x.value;$('score1').textContent=s.n-Number(x.value)}
+ if(x.id==='cap'){s.caps[s.team]=x.value;$('preview').innerHTML=poster(s.team)}
+ if(x.dataset.field){s.posters[s.finalTeam][x.dataset.field]=x.value;$('preview').innerHTML=poster(s.finalTeam,true)}
+});
+document.addEventListener('click',e=>{
+ const action=e.target.closest('[data-do]')?.dataset.do;if(!action)return;
+ const [k,v]=action.split(':'),i=Number(v);
+ switch(k){
+ case 'go':changePage(i);break;
+ case 'play':play();break;
+ case 'n':s.n=i;go(1);break;
+ case 'vote':s.votes.push(Number($('votes').value));go(1);break;
+ case 'undo':s.votes.pop();go(1);break;
+ case 'pic':s.images[s.team]=i;go(2);break;
+ case 'edit':if(!s.caps[s.team]?.trim()&&s.team!==2){$('msg').textContent='Нужна реплика для мема.';return}s.team=i;go(2);break;
+ case 'win':s.winner=i;s.genres=[(choice(2)?3:0)+choice(1),choice(2)?5:2];go(2);break;
+ case 'shuffle':s.genres[s.scene]=(s.genres[s.scene]+1)%genre.length;count=45;go(3);break;
+ case 'tick':tick();break;
+ case 'twist':showTwist();break;
+ case 'cut':s.acted[s.scene]=true;count=45;if(!s.scene){s.scene=1;go(3)}else go(4);break;
+ case 'backfilm':s.scene=0;count=45;go(3);break;
+ case 'time':{const old=times[s.slot];s.slot=i;if(s.posters)s.posters.forEach(p=>{if(p.when===old)p.when=times[i]});go(4);break}
+ case 'team':case 'invite':
+   if(s.finalTeam<2&&fields.some(([f])=>!s.posters[s.finalTeam][f].trim())){$('msg').textContent='Заполните четыре поля или договоритесь о черновом варианте.';return}
+   if(k==='team'){s.finalTeam=i;go(5)}else download(k,i);break;
+ case 'meme':case 'sticker':download(k,i);break;
+ }
+});
+go(0)
+</script></body></html>

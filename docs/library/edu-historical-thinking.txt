@@ -1,0 +1,22 @@
+Источники и история · Gareth Manning · CC BY-SA 4.0
+
+Central Historical Question Evaluator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/central-historical-question-evaluator/SKILL.md
+Close Reading Skill Builder Научить находить опору для вывода в самом тексте.
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/close-reading-skill-builder/SKILL.md
+Contextualisation Skill Builder
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/contextualisation-skill-builder/SKILL.md
+Corroboration Skill Builder Сопоставить свидетельства в нескольких источниках.
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/corroboration-skill-builder/SKILL.md
+Document-Based Lesson Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/document-based-lesson-designer/SKILL.md
+Historical Document Set Curator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/historical-document-set-curator/SKILL.md
+Historical Source Adapter
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/historical-source-adapter/SKILL.md
+Historical Thinking Assessment Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/historical-thinking-assessment-designer/SKILL.md
+Historical Thinking Strategy Modelling Guide
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/historical-thinking-strategy-modelling-guide/SKILL.md
+Sourcing Skill Builder
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/sourcing-skill-builder/SKILL.md

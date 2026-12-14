@@ -1,0 +1,26 @@
+Мотивация и самостоятельность · Gareth Manning · CC BY-SA 4.0
+
+Agency Scaffold Generator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/agency-scaffold-generator/SKILL.md
+Awe & Wonder Experience Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/awe-wonder-experience-designer/SKILL.md
+Belonging & Classroom Culture Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/belonging-classroom-culture-designer/SKILL.md
+Flow State Condition Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/flow-state-condition-designer/SKILL.md
+Implementation Intention Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/implementation-intention-designer/SKILL.md
+Motivation Diagnostic & Task Redesign
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/motivation-diagnostic-task-redesign/SKILL.md
+PERMA-Based Lesson Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/perma-based-lesson-designer/SKILL.md
+Restorative Practice Protocol Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/restorative-practice-protocol-designer/SKILL.md
+RULER Emotional Literacy Sequence
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/ruler-emotional-literacy-sequence/SKILL.md
+Self-Efficacy Builder Sequence
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/self-efficacy-builder-sequence/SKILL.md
+Trauma-Informed Practice Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/trauma-informed-practice-designer/SKILL.md
+Wellbeing-Learning Connection Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/wellbeing-motivation-agency/wellbeing-learning-connection-mapper/SKILL.md

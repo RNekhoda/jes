@@ -1,0 +1,16 @@
+Грамотность в области ИИ · Gareth Manning · CC BY-SA 4.0
+
+AI Expertise Interrogation Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-literacy/ai-expertise-interrogation-designer/SKILL.md
+AI Hallucination Fact-Check Protocol
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-literacy/ai-hallucination-fact-check-protocol/SKILL.md
+AI Learning Boundary Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-literacy/ai-learning-boundary-mapper/SKILL.md
+AI Output Critical Audit Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-literacy/ai-output-critical-audit-designer/SKILL.md
+AI Socratic Dialogue Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-literacy/ai-socratic-dialogue-designer/SKILL.md
+Disciplinary AI Literacy Sequence Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-literacy/disciplinary-ai-literacy-sequence-designer/SKILL.md
+Prompt Literacy Sequence Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/ai-literacy/prompt-literacy-sequence-designer/SKILL.md

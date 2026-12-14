@@ -1,0 +1,36 @@
+Авторские подходы · Gareth Manning · CC BY-SA 4.0
+
+Assessment Design Orchestrator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/assessment-design-orchestrator/SKILL.md
+Coherent Rubric Logic Builder
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/coherent-rubric-logic-builder/SKILL.md
+Compassionate Systems Awareness Orchestrator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/compassionate-systems-awareness-orchestrator/SKILL.md
+Developmental Band System Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/developmental-band-system-designer/SKILL.md
+Developmental Progression Synthesis
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/developmental-progression-synthesis/SKILL.md
+Dilemma Navigation for Education Design
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/dilemma-navigation-for-education-design/SKILL.md
+Dispositional Knowledge Assessment Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/dispositional-knowledge-assessment-designer/SKILL.md
+Inclusive Design Orchestrator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/inclusive-design-orchestrator/SKILL.md
+Purpose-Driven Learning Target Authoring Guide
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/learning-target-authoring-guide/SKILL.md
+Multi-Perspective Decision Wheel
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/multi-perspective-decision-wheel/SKILL.md
+Place-Based Curriculum Orchestrator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/place-based-curriculum-orchestrator/SKILL.md
+Regenerative Project Design Orchestrator
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/regenerative-project-design-orchestrator/SKILL.md
+Scoping for Transformative Learning Inquiry
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/scoping-for-transformative-learning-inquiry/SKILL.md
+SEEDS Regenerative Inquiry Cycle
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/seeds-regenerative-inquiry-cycle/SKILL.md
+Self-Determined Project Design Protocol
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/self-determined-project-design-protocol/SKILL.md
+Single-Point Rubric Designer
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/single-point-rubric-designer/SKILL.md
+Three Horizons Learning Transition Mapper
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/three-horizons-learning-transition-mapper/SKILL.md
