@@ -15,8 +15,12 @@ h1,h2,h3,p{margin:0}h1,h2,h3{letter-spacing:-.05em;line-height:1.04;font-family:
 h1{font-size:clamp(54px,6.6vw,88px);margin:18px 0 20px;letter-spacing:-.064em}
 h1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.055em;color:var(--blue)}
 .hero{display:grid;grid-template-columns:1.45fr 1fr;gap:5%;align-items:center;padding:48px 0}
-.intro{max-width:570px;font-size:clamp(18px,1.55vw,21px)}
-.art{align-self:center;transform:rotate(3deg);margin:0 4% 0 0}.art svg{display:block;width:100%;height:auto}
+.account{font-weight:650;font-size:clamp(19px,1.82vw,24px);letter-spacing:-.02em;margin:0 0 10px}
+.account mark{display:inline-block;position:relative;isolation:isolate;color:var(--ink);background:none;white-space:nowrap;font-weight:750}
+.account mark::before{content:"";position:absolute;inset:.07em -.25em .01em -.18em;background:var(--lemon);z-index:-1;
+ transform:rotate(-1.3deg);clip-path:polygon(0 6%,99% 0,100% 89%,64% 96%,1% 100%,2% 55%)}
+.intro{max-width:560px;font-size:clamp(17px,1.5vw,20px)}
+.art{align-self:center;margin:0}.art svg{display:block;width:100%;height:auto}
 .setup{background:var(--blue);color:#fff;border-radius:20px;padding:clamp(22px,3vw,40px)}
 h2{font-size:clamp(34px,4vw,48px)}h3{font-size:23px;margin:12px 0;letter-spacing:-.03em}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:28px 0 18px}.steps>div{border-top:1px solid #ffffff73;padding-top:16px;min-width:0}
@@ -30,8 +34,9 @@ output{display:block;font-size:15px;font-weight:600;margin-top:8px;color:var(--l
 .example{background:var(--lemon);border-radius:16px;padding:25px;align-self:start}
 .example p{font-size:21px;line-height:1.4;margin:16px 0 20px;letter-spacing:-.015em}.example button{background:var(--ink);color:white}.example output{color:var(--ink)}
 .example button:hover{background:var(--blue)}.faq p{margin:10px 0 16px}footer{border-top:1px solid;padding:24px 0 38px;justify-content:space-between}footer nav{gap:15px}
-@media(max-width:850px){.hero{grid-template-columns:1.6fr 1fr}.steps{grid-template-columns:1fr;gap:16px}.options{gap:22px}.art{margin:0}}
-@media(max-width:660px){nav,.row{gap:12px}nav a{font-size:14px}header .tag{display:none}.hero{grid-template-columns:1fr;padding:30px 0 20px;gap:20px}.art{width:62%;margin:auto}h1{font-size:clamp(44px,11vw,62px)}.options{grid-template-columns:1fr;padding:24px 0}.setup{border-radius:12px}.example p{font-size:19px}}
+@media(max-width:850px){.hero{grid-template-columns:1.6fr 1fr}.steps{grid-template-columns:1fr;gap:16px}.options{gap:22px}}
+@media(max-width:660px){nav,.row{gap:12px}nav a{font-size:14px}header .tag{display:none}.hero{grid-template-columns:1fr;padding:30px 0 20px;gap:12px}.art{width:min(78%,285px);margin:auto}h1{font-size:clamp(44px,11vw,62px);margin-bottom:14px}.options{grid-template-columns:1fr;padding:24px 0}.setup{border-radius:12px}.example p{font-size:19px}.account{font-size:clamp(17px,5.1vw,21px)}}
+@media(max-width:460px){.account mark{display:table}}
 </style></head>
 <body>
 <header><div class="row"><span class="logo">JES<i>.</i></span><span class="tag">Jewish Education Studio</span></div>
@@ -39,22 +44,68 @@ output{display:block;font-size:15px;font-weight:600;margin-top:8px;color:var(--l
 <main>
 <section class="hero"><div><span class="tag">Для методиста &nbsp; / &nbsp; версия %%VERSION%%</span>
 <h1>С чего начнём<br><em>занятие?</em></h1>
-<p class="intro">Расскажите JES о группе и первой задумке. В вашем ChatGPT помощник уточнит задачи, предложит короткий набросок и вместе с вами соберёт пособие.</p></div>
-<figure class="art"><svg viewBox="0 0 430 316" role="img" aria-label="Билет с загнутым уголком ожил и спрашивает «А если…»">
-<g transform="rotate(-12 205 170)" stroke="#172240" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-<path fill="#172240" d="M51 89H368V148Q332 166 368 188V256H51V190Q90 165 51 149Z"/>
-<path fill="#ff6635" d="M44 79H361V138Q325 156 361 178V246H44V180Q83 155 44 139Z"/>
-<path d="M297 84V244" stroke-dasharray="6 10"/>
-<path d="M85 100H224M85 225H189" fill="none" stroke-width="2"/>
-<path fill="#fffdf3" d="M124 170C117 123 135 111 150 113C169 113 180 147 176 174C173 199 128 200 124 170Z"/>
-<path fill="#fffdf3" d="M183 169C174 122 194 108 208 110C229 111 237 144 236 168C232 195 190 199 183 169Z"/>
-<g fill="#172240"><ellipse cx="160" cy="146" rx="9" ry="17"/><ellipse cx="218" cy="142" rx="9" ry="17"/></g>
-<path d="M179 210Q207 215 224 196M221 194L229 198M315 216H338M315 208H338M315 197H338" fill="none"/>
-<path d="M44 79H105L44 123Z" fill="#e6fa6c"/>
+<p class="account">JES работает <mark>в вашем аккаунте ChatGPT</mark></p>
+<p class="intro">Расскажите о группе и первой задумке. Помощник уточнит задачи, предложит короткий набросок и вместе с вами соберёт пособие.</p></div>
+<figure class="art"><svg viewBox="0 0 460 354" role="img" aria-label="Улыбчивая книга в синей кипе со звездой Давида машет рукой и спрашивает «А если…»">
+<ellipse cx="228" cy="334" rx="138" ry="9" fill="#172240" opacity=".11"/>
+<g stroke="#172240" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" fill="#fffdf3">
+<!-- Springy legs and blue sneakers -->
+<path d="M193 246Q173 274 176 306M259 251Q262 289 292 303" stroke-width="13" fill="none"/>
+<path d="M160 300Q165 293 190 296L193 322Q192 331 182 332L111 330C102 316 116 296 140 298L153 305Z" fill="#193ed2"/>
+<path d="M110 319Q137 324 192 320L194 330Q166 337 111 330Q106 327 110 319Z"/>
+<path d="M144 301L135 307M154 305L146 311" stroke="#fffdf3" stroke-width="3"/>
+<g transform="rotate(-12 303 306)">
+<path d="M275 301L303 294L309 302Q334 288 350 303Q359 312 356 324H272Z" fill="#193ed2"/>
+<path d="M272 317Q320 324 356 315L357 325Q334 334 272 327Z"/>
+<path d="M311 302L318 308M322 298L328 304" stroke="#fffdf3" stroke-width="3"/>
 </g>
-<g transform="rotate(6 310 66)"><path d="M232 18H387Q409 18 409 43V73Q409 93 385 94H304L270 122L274 94H229Q207 94 207 73V43Q207 18 232 18Z" fill="#e6fa6c" stroke="#172240" stroke-width="4"/>
-<text x="231" y="69" fill="#172240" font-family="Arial,sans-serif" font-weight="bold" font-size="37" letter-spacing="-2">А если…</text></g>
-<path d="M56 19L65 50L99 59L66 68L56 101L48 68L15 59L47 50Z M368 216L377 249L413 258L377 268L368 300L358 268L325 258L358 249Z" fill="#193ed2"/>
+<!-- One hand points to the introduction, the other waves -->
+<path d="M154 207Q111 232 83 199M323 205Q386 229 398 163" stroke-width="12" fill="none"/>
+<g transform="translate(2 12) rotate(-14 63 187)">
+<path d="M77 170Q101 181 94 198L85 211Q66 226 55 215Q40 218 39 206Q28 202 33 189L15 187C2 185 5 168 19 169L51 169Q45 159 56 156Q65 154 77 170Z"/>
+<path d="M33 189L53 190Q62 192 56 201L42 206M56 201Q64 205 55 215M51 169Q54 176 70 179Q61 182 61 188" fill="none" stroke-width="3"/>
+<path d="M80 212L94 189Q100 182 105 190L86 221Q78 222 80 212Z"/>
+</g>
+<g transform="translate(8 0) rotate(12 393 125)">
+<path d="M372 162C356 150 360 141 345 125C337 116 348 106 357 112L369 122L359 89C355 76 370 71 376 83L387 109L386 75C385 61 403 61 404 74L405 109L416 86C422 75 436 81 432 94L422 126Q419 149 403 162Z"/>
+<path d="M369 122Q388 123 393 141M399 121L402 130" fill="none" stroke-width="3"/>
+<rect x="368" y="156" width="40" height="13" rx="6.5"/>
+</g>
+<path d="M373 65L362 52M391 54L389 37M438 63L450 52" stroke-width="4" stroke="#193ed2"/>
+<!-- Hebrew-bound book, page block and ribbon -->
+<g transform="rotate(7 232 172)">
+<path d="M134 97Q134 87 145 87H305Q322 87 322 103V256Q322 272 305 272H142Q131 272 131 261Z" fill="#ff6635"/>
+<path d="M138 97L158 76L318 80L322 249Q318 265 298 265H142Q138 265 138 259Z"/>
+<path d="M145 104V248M150 154V245M156 258H302" stroke-width="2" opacity=".46" fill="none"/>
+<path d="M217 259H241V291L229 283L217 291Z" fill="#e6fa6c" stroke-width="3.5"/>
+<path d="M302 76H321Q338 76 338 92V246Q338 264 313 271L305 272Q319 267 318 250L302 245Z" fill="#d94225"/>
+<path d="M156 84Q156 76 164 76H309Q320 76 320 88V244Q320 253 309 253H161Q156 253 156 247Z" fill="#ff6635"/>
+<path d="M305 84V245" stroke-width="3"/>
+<path d="M166 99V87H180M166 227V241H180M285 241H295V227" fill="none" stroke="#ffda91" stroke-width="3"/>
+<path d="M321 113H336M321 121H336M321 218H336M321 226H336" stroke-width="3"/>
+<!-- Cover face -->
+<path d="M183 127Q190 114 205 114M246 112Q264 107 274 119" fill="none" stroke-width="5.5"/>
+<ellipse cx="205" cy="160" rx="23" ry="32"/><ellipse cx="254" cy="156" rx="24" ry="33"/>
+<g stroke="none" fill="#172240">
+<ellipse cx="197" cy="159" rx="11" ry="19"/><ellipse cx="246" cy="156" rx="11" ry="19"/>
+<circle cx="201" cy="152" r="4" fill="white"/><circle cx="250" cy="149" r="4" fill="white"/>
+</g>
+<path d="M208 205Q239 212 261 193C262 234 221 239 208 205Z" fill="#172240"/>
+<path d="M222 219Q233 209 251 215Q239 231 222 219" fill="#ff9482" stroke="none"/>
+<path d="M204 209L210 201M256 191L265 195" stroke-width="3.5"/>
+<path d="M179 194L183 188M187 197L191 191M275 184L279 178M283 187L287 181" stroke-width="3.5" stroke="#bd2b1d"/>
+<!-- Kippah with a woven rim -->
+<g transform="rotate(-14 244 71)">
+<path d="M180 80C185 3 299 1 309 79Q248 101 180 80Z" fill="#193ed2"/>
+<path d="M242 24Q207 34 205 83M247 24Q279 34 285 83" stroke-width="2.6" fill="none"/>
+<path d="M185 73Q248 91 304 72" fill="none" stroke="#f8f6ec" stroke-width="3.3" stroke-dasharray="5 5"/>
+<path d="M244 35L261 65H227ZM244 75L227 45H261Z" stroke="#e6fa6c" stroke-width="3" fill="none"/>
+</g></g>
+<g transform="translate(-2 -2) scale(.93) rotate(-7 90 53)">
+<path d="M33 18H142Q164 18 164 42V65Q164 82 145 82H132L143 106L104 82H33Q12 82 12 60V40Q12 18 33 18Z" fill="#e6fa6c"/>
+<text x="88" y="61" stroke="none" text-anchor="middle" fill="#172240" font-family="Arial,sans-serif" font-weight="bold" font-size="31" letter-spacing="-1.7">А если…</text>
+</g></g>
+<path d="M399 218L406 244L431 251L406 257L399 283L392 257L366 251L392 244Z M65 247L70 263L86 268L70 273L65 289L60 273L44 268L60 263Z" fill="#193ed2"/>
 </svg></figure></section>
 <section class="setup"><h2>Подключите JES в ChatGPT</h2>
 <div class="steps"><div><span class="num">01</span><h3>Возьмите инструкцию</h3>
