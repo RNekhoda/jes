@@ -1,0 +1,34 @@
+Каталог JES 0.2.0
+
+Бриф — сбор задания и проверка условий
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/brief.txt
+Задачи — что можно проверить и как
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/goals.txt
+Разгон — замысел, неожиданный ход и эскиз
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/ideas.txt
+Текст — чтение первоисточника
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/text.txt
+Дискуссия — обсуждение с аргументами
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/discussion.txt
+Игра — правила, пробный ход и разбор
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/game.txt
+Мастерская — предмет, который помогает думать
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/workshop.txt
+Событие — Шаббат, праздник, лагерь, шаббатон
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/event.txt
+Адаптация — другая группа или условия
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/adapt.txt
+Повторение — самостоятельная попытка и перенос
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/recall.txt
+Экспертиза — аудит готового пособия
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/review.txt
+Редактура — три режима de-ai по мотивам Sepia
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/de-ai.txt
+Арт-дирекция — визуальная идея и стиль серии
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/visual.txt
+Презентация — драматургия, слайды и проверка файла
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/slides.txt
+Стикеры — серия реакций и печать
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/stickers.txt
+Изображения — иллюстрации, афиши и мемы
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.2.0/images.txt

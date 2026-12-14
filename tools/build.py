@@ -11,6 +11,7 @@ OUT = ROOT / "docs"
 PLUGIN = ROOT / "plugins/jes"
 SKILL = PLUGIN / "skills/jes"
 BASE = "https://rnekhoda.github.io/jes/"
+RAW = "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/"
 WORD = "кипарис"
 SEP = "\n## Библиотека\n"
 
@@ -59,6 +60,7 @@ def build():
     check(head.startswith("# JES " + version + " · "), "version mismatch")
     online = head.strip() + "\n\n" + read(ROOT / "tools/online.md")
     check(BASE+"catalog.html" in online and WORD not in online and len(online)<7600,"starter")
+    check(RAW+"catalog.txt" in online, "missing plain-text URL")
     local = head.strip() + "\n\n## Работа с файлом\n\n" + (
         "Это автономная версия. Используй карточки ниже по задаче. Не утверждай, что читал сайт. "
         "На /JES проверка и /JES версия сообщи локальную версию и отсутствие сетевой проверки.")
@@ -85,7 +87,14 @@ def build():
         if key == "de-ai":
             content += '<footer><a href="https://github.com/Nanako0129/sepia">Sepia · первоисточник подхода</a></footer>'
         put(target, page(title[2:],content))
-        modules.append(dict(id=key, title=name, use=trigger, url=BASE+target))
+        plain = f"v/{version}/{key}.txt"
+        article = f"JES {version} · {name}\n\n"+doc
+        if key == "ideas":
+            article += f"\n\nКонтрольное слово для проверки связи — {WORD}."
+        if key == "de-ai":
+            article += "\n\nSepia · первоисточник подхода https://github.com/Nanako0129/sepia"
+        put(plain, article)
+        modules.append(dict(id=key, title=name, use=trigger, url=BASE+target, text_url=RAW+plain))
         local += "\n\n" + doc
     check(set(paths)==set((SKILL / "references").glob("*.md")), "missing cards")
     check({"brief","goals","ideas","de-ai","visual","images","slides","stickers"}<=
@@ -96,6 +105,8 @@ def build():
     for m in modules:
         catalog += f'\n<li><a href="{m["url"]}">{escape(m["title"])}</a> — {escape(m["use"])}.</li>'
     put("catalog.html", page("Каталог",catalog+"</ol>"))
+    put("catalog.txt", f"Каталог JES {version}\n\n" + "\n".join(
+        f'{m["title"]} — {m["use"]}\n{m["text_url"]}' for m in modules))
     put("index.json", json.dumps(dict(version=version, catalog=BASE+"catalog.html", modules=modules),
                                  indent=2, ensure_ascii=False))
     put("JES-START.txt", online)

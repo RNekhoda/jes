@@ -1,5 +1,5 @@
 """Verify the assembled JES distribution without network access."""
-from build import BASE, OUT, SKILL, PLUGIN, WORD, read, check
+from build import BASE, RAW, OUT, SKILL, PLUGIN, WORD, read, check
 from html.parser import HTMLParser
 from zipfile import ZipFile
 from urllib.parse import urljoin, urlsplit
@@ -48,6 +48,8 @@ def verify():
     check(version in online and version in catalog.body and index["catalog"] in online, "version")
     check("references/" not in online and BASE not in local, "nonportable instruction")
     check(WORD not in catalog.body, "probe should require a second request")
+    plain = read(OUT/"catalog.txt")
+    check(RAW+"catalog.txt" in online and WORD not in plain and version in plain, "text catalog")
     docs = [OUT/"index.html", OUT/"catalog.html"]
     with ZipFile(OUT/"JES-plugin.zip") as z:
         check(z.testzip() is None, "corrupt zip")
@@ -60,6 +62,10 @@ def verify():
             rel = f'v/{version}/{key}.html'
             check(m["url"] == BASE+rel and m["url"] in catalog.urls,key)
             doc = read(SKILL/"references"/(key+".md"))
+            link = m["text_url"]
+            check(link in plain and link == RAW+f"v/{version}/{key}.txt",key)
+            article = read(OUT/link[len(RAW):])
+            check(doc in article and version in article and (key!="ideas" or WORD in article), key)
             card = Page(OUT/rel)
             check(doc in local and version in card.body, key)
             for paragraph in doc.splitlines():
