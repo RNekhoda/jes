@@ -82,6 +82,8 @@ def verify():
                 target=OUT/url[len(BASE):].split("#")[0]
                 check((target/"index.html" if target.is_dir() else target).is_file(),link)
         check(not re.search(r'(?:[A-Za-z]:[\\/]+Users[\\/]|%%\w+%%)',read(path)),str(path))
+    guide = read(OUT/"season/guide.txt")
+    check(all(k in guide for k in ("00–05", "48–60", "фотоохоту", "kit.zip")) and "<script" not in guide, "plain guide")
     with ZipFile(OUT/"season/kit.zip") as kit:
         check(kit.testzip() is None and len(kit.namelist()) == 2,"season archive")
         for f in ("index.html","guide.html"):

@@ -1,6 +1,7 @@
 """Build the JES starter, portable plugin and static GitHub Pages. Python 3.10+."""
 from pathlib import Path
 from html import escape
+from html.parser import HTMLParser
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 import json
 import re
@@ -35,8 +36,34 @@ def rich(text):
     return re.sub(r'https://[A-Za-z0-9._/#:-]+',lambda m:'<a href="'+m[0]+'">'+m[0]+'</a>',escape(text))
 
 
+class GuideText(HTMLParser):
+    """Keep the text read by web tools in sync with the printable guide."""
+    def __init__(self):
+        super().__init__()
+        self.active = False
+        self.lines = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in {"p", "h1", "h2", "time", "blockquote", "li"}:
+            self.active = True
+            self.lines.append("")
+
+    def handle_data(self, data):
+        if self.active:
+            self.lines[-1] += data
+
+    def handle_endtag(self, tag):
+        if tag in {"p", "h1", "h2", "time", "blockquote", "li"}:
+            self.active = False
+
+
 def season_kit():
     folder = OUT/"season"
+    guide = GuideText()
+    guide.feed(read(folder/"guide.html"))
+    guide.close()
+    put("season/guide.txt", f"JES · EnerJew\n{BASE}season/\n{BASE}season/guide.html\n{BASE}season/kit.zip\n\n"
+        + "\n".join(line.strip() for line in guide.lines))
     with ZipFile(folder/"kit.zip","w") as z:
         for name in ("index.html","guide.html"):
             info = ZipInfo(name, date_time=(2026,1,1,0,0,0))
