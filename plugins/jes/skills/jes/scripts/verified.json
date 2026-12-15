@@ -1,0 +1,390 @@
+[
+  {
+    "id": "friends",
+    "ref": "Pirkei Avot 1:6",
+    "url": "https://www.sefaria.org/Pirkei_Avot.1.6",
+    "edition": "Torat Emet 357",
+    "sha256": "47d45316fe9d061c25675e29388ad469e954f9086ae0fb8a49fc873de7a97aca",
+    "fragment": "וקנה לך חבר",
+    "match": "normalized",
+    "checked": "2026-12-15T01:53:59.674Z",
+    "license": "CC-BY-NC",
+    "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+    "translations": [
+      {
+        "lang": "en",
+        "edition": "Mishnah Yomit by Dr. Joshua Kulp"
+      }
+    ],
+    "comment": {
+      "ref": "Bartenura on Pirkei Avot 1:6:2",
+      "url": "https://www.sefaria.org/Bartenura_on_Pirkei_Avot.1.6.2",
+      "edition": "ToratEmet",
+      "sha256": "cda5dec610cc8968855dd46f59d0f95d48ac577e20581a232ab7289be5b38ac3"
+    },
+    "parallel": {
+      "ref": "Avot DeRabbi Natan 8:1",
+      "url": "https://www.sefaria.org/Avot_DeRabbi_Natan.8.1",
+      "edition": "Talmud Bavli, Vilna 1883 ed.",
+      "sha256": "7d6a68199407edc56bc5e15573c4647210cf33aac13ac12582e7ae81de612842"
+    }
+  },
+  {
+    "id": "shabbat",
+    "ref": "Exodus 20:8",
+    "url": "https://www.sefaria.org/Exodus.20.8",
+    "edition": "Miqra according to the Masorah",
+    "sha256": "adfb6cd4dd13dfff66beefaeea33c5c8adddc5d4512e56ac778b1ef8d516d5da",
+    "fragment": "זכור את יום השבת",
+    "match": "normalized",
+    "checked": "2026-12-15T01:54:22.454Z",
+    "license": "CC-BY-SA",
+    "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9:Dovi/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+    "translations": [
+      {
+        "lang": "ru",
+        "edition": "Russian Torah translation, by Dmitri Slivniak, Ph.D., edited by Dr. Itzhak Streshinsky. Da Project, 2011 [ru]"
+      },
+      {
+        "lang": "en",
+        "edition": "THE JPS TANAKH: Gender-Sensitive Edition"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Exodus 20:8:1",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.20.8.1",
+      "edition": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "sha256": "f61d5c243393033e8a39d08eccdbfdb47e7459b4a1d184f399591c2ad4e68c00"
+    },
+    "parallel": {
+      "ref": "Deuteronomy 5:12",
+      "url": "https://www.sefaria.org/Deuteronomy.5.12",
+      "edition": "Miqra according to the Masorah",
+      "sha256": "94c5f5deb5708d77db562c85909c95485f2e6a4d88ece3d314532a1c5c53d71d"
+    }
+  },
+  {
+    "id": "love",
+    "ref": "Leviticus 19:18",
+    "url": "https://www.sefaria.org/Leviticus.19.18",
+    "edition": "Miqra according to the Masorah",
+    "sha256": "372ed59c511603242a22c3bb8095402bb31fa790813c4e356c1fcf00c40b3aa3",
+    "fragment": "ואהבת לרעך כמוך",
+    "match": "normalized",
+    "checked": "2026-12-15T01:54:45.116Z",
+    "license": "CC-BY-SA",
+    "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9:Dovi/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+    "translations": [
+      {
+        "lang": "ru",
+        "edition": "Russian Torah translation, by Dmitri Slivniak, Ph.D., edited by Dr. Itzhak Streshinsky. Da Project, 2011 [ru]"
+      },
+      {
+        "lang": "en",
+        "edition": "THE JPS TANAKH: Gender-Sensitive Edition"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Leviticus 19:18:2",
+      "url": "https://www.sefaria.org/Rashi_on_Leviticus.19.18.2",
+      "edition": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "sha256": "ff235ab34d06e5e1e41a4c11003ddf27222f8b5a310e6fb8dd2f70b3ed28c8ad"
+    },
+    "parallel": {
+      "ref": "Shabbat 31a:6",
+      "url": "https://www.sefaria.org/Shabbat.31a.6",
+      "edition": "William Davidson Edition - Vocalized Aramaic",
+      "sha256": "e6ff21aac97240958823f9e77b1855e518c1117e8724c55e0359db65dd8ad29d"
+    }
+  },
+  {
+    "id": "guest",
+    "ref": "Genesis 18:2",
+    "url": "https://www.sefaria.org/Genesis.18.2",
+    "edition": "Miqra according to the Masorah",
+    "sha256": "62c5aa197825a98926b4b832b36a97505ffd2cea6db6e53c4149cde2bcd125d0",
+    "fragment": "וירץ לקראתם",
+    "match": "normalized",
+    "checked": "2026-12-15T01:55:07.908Z",
+    "license": "CC-BY-SA",
+    "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9:Dovi/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+    "translations": [
+      {
+        "lang": "ru",
+        "edition": "Russian Torah translation, by Dmitri Slivniak, Ph.D., edited by Dr. Itzhak Streshinsky. Da Project, 2011 [ru]"
+      },
+      {
+        "lang": "en",
+        "edition": "THE JPS TANAKH: Gender-Sensitive Edition"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Genesis 18:2:1",
+      "url": "https://www.sefaria.org/Rashi_on_Genesis.18.2.1",
+      "edition": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "sha256": "46be560729ea81313938f1eabe037eb3c34dd844c54f5ac9eeb09a972fb7761b"
+    },
+    "parallel": {
+      "ref": "Midrash Aggadah, Genesis 18:2:1",
+      "url": "https://www.sefaria.org/Midrash_Aggadah,_Genesis.18.2.1",
+      "edition": "Midrash Aggadah, ed. Buber, Vienna, 1894.",
+      "sha256": "a6f1cceed9f37adb1e22bf5b6904db115132326c38fcc6f3d13fd6c06d1e8f9a"
+    }
+  },
+  {
+    "id": "study",
+    "ref": "Pirkei Avot 4:1",
+    "url": "https://www.sefaria.org/Pirkei_Avot.4.1",
+    "edition": "Torat Emet 357",
+    "sha256": "b01f0faffe4415a902b090927d0699e1a1fd61d8b5580601bfd17c4a838dca44",
+    "fragment": "הלומד מכל אדם",
+    "match": "normalized",
+    "checked": "2026-12-15T01:55:30.602Z",
+    "license": "CC-BY-NC",
+    "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+    "translations": [
+      {
+        "lang": "en",
+        "edition": "Mishnah Yomit by Dr. Joshua Kulp"
+      }
+    ],
+    "comment": {
+      "ref": "Bartenura on Pirkei Avot 4:1:1",
+      "url": "https://www.sefaria.org/Bartenura_on_Pirkei_Avot.4.1.1",
+      "edition": "ToratEmet",
+      "sha256": "197369496e4ce9cc167ea189549af1091f138d467f55886e4eb6d2356652a5dc"
+    },
+    "parallel": {
+      "ref": "Psalms 119:99",
+      "url": "https://www.sefaria.org/Psalms.119.99",
+      "edition": "Miqra according to the Masorah",
+      "sha256": "f2b1a91c2aea038c2d02f19b6523946ed5aaf97bd78fe6fbf969f22549e004fe"
+    }
+  },
+  {
+    "id": "pesach",
+    "ref": "Exodus 13:8",
+    "url": "https://www.sefaria.org/Exodus.13.8",
+    "edition": "Miqra according to the Masorah",
+    "sha256": "75cf37219ac7c9a1b5ba3873e391ad4a08f251273903049b923c0a8d4f38915b",
+    "fragment": "והגדת לבנך",
+    "match": "normalized",
+    "checked": "2026-12-15T01:55:53.240Z",
+    "license": "CC-BY-SA",
+    "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9:Dovi/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+    "translations": [
+      {
+        "lang": "ru",
+        "edition": "Russian Torah translation, by Dmitri Slivniak, Ph.D., edited by Dr. Itzhak Streshinsky. Da Project, 2011 [ru]"
+      },
+      {
+        "lang": "en",
+        "edition": "THE JPS TANAKH: Gender-Sensitive Edition"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Exodus 13:8:1",
+      "url": "https://www.sefaria.org/Rashi_on_Exodus.13.8.1",
+      "edition": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "sha256": "0c48e0cd0ce2291dd166ea1b3628435a526acab12c09dcc574ec5fae1caefd6b"
+    },
+    "parallel": {
+      "ref": "Mishnah Pesachim 10:5",
+      "url": "https://www.sefaria.org/Mishnah_Pesachim.10.5",
+      "edition": "Kehati Mishna; Jerusalem, 2016",
+      "sha256": "70e67411bc47124ea922bd8038daa2ae33419a917c2475d6e9b9d9f2dfb9bb4c"
+    }
+  },
+  {
+    "id": "hanukkah",
+    "ref": "Shabbat 21b:5",
+    "url": "https://www.sefaria.org/Shabbat.21b.5",
+    "edition": "William Davidson Edition - Vocalized Aramaic",
+    "sha256": "fd4b2781495990c7c920a9b901bb907983534b560c3ea1a11e150608d1824fe6",
+    "fragment": "מוסיף והולך",
+    "match": "normalized",
+    "checked": "2026-12-15T01:56:15.654Z",
+    "license": "CC-BY-NC",
+    "versionSource": "https://www.sefaria.org",
+    "translations": [
+      {
+        "lang": "en",
+        "edition": "William Davidson Edition - English"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Shabbat 21b:5:1",
+      "url": "https://www.sefaria.org/Rashi_on_Shabbat.21b.5.1",
+      "edition": "Vilna Edition",
+      "sha256": "8f9c1cf819f2f9e484cde97e4f8265725cf3dc4d0a9a880f22808b3ba3dc258e"
+    },
+    "parallel": {
+      "ref": "Shulchan Arukh, Orach Chayim 671:2",
+      "url": "https://www.sefaria.org/Shulchan_Arukh,_Orach_Chayim.671.2",
+      "edition": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "sha256": "8c8bf82ccf9178fc5407c5027449faff9699bbff6127731f4aec82338a70284f"
+    }
+  },
+  {
+    "id": "purim",
+    "ref": "Esther 4:14",
+    "url": "https://www.sefaria.org/Esther.4.14",
+    "edition": "Miqra according to the Masorah",
+    "sha256": "f38bd45c48d60cc13e9d34295f0bc3a4b21406dcea14ff3f1aaf6fbe57818380",
+    "fragment": "ומי יודע אם לעת כזאת",
+    "match": "normalized",
+    "checked": "2026-12-15T01:56:38.166Z",
+    "license": "CC-BY-SA",
+    "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9:Dovi/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+    "translations": [
+      {
+        "lang": "ru",
+        "edition": "Russian Torah translation, by Dmitri Slivniak, Ph.D., edited by Dr. Itzhak Streshinsky. Da Project, 2011 [ru]"
+      },
+      {
+        "lang": "en",
+        "edition": "THE JPS TANAKH: Gender-Sensitive Edition"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Esther 4:14:2",
+      "url": "https://www.sefaria.org/Rashi_on_Esther.4.14.2",
+      "edition": "The Metsudah Five Megillot, Lakewood, N.J., 2001",
+      "sha256": "3b15e2a3099f024b140f52f35404f340a436305333fb435368b4c04bec469e4c"
+    },
+    "parallel": {
+      "ref": "Esther Rabbah 8:6",
+      "url": "https://www.sefaria.org/Esther_Rabbah.8.6",
+      "edition": "Midrash Rabbah -- TE",
+      "sha256": "82fb4ddebf47be2374a17f70ae81a214dc461008597359f319d32194a50d3a9e"
+    }
+  },
+  {
+    "id": "sukkot",
+    "ref": "Leviticus 23:42",
+    "url": "https://www.sefaria.org/Leviticus.23.42",
+    "edition": "Miqra according to the Masorah",
+    "sha256": "114f52ab4225549c42a95dd098944e0ed8aa7332b1dd36d9069145988a0389a3",
+    "fragment": "בסכת תשבו שבעת ימים",
+    "match": "normalized",
+    "checked": "2026-12-15T01:57:00.915Z",
+    "license": "CC-BY-SA",
+    "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9:Dovi/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+    "translations": [
+      {
+        "lang": "ru",
+        "edition": "Russian Torah translation, by Dmitri Slivniak, Ph.D., edited by Dr. Itzhak Streshinsky. Da Project, 2011 [ru]"
+      },
+      {
+        "lang": "en",
+        "edition": "THE JPS TANAKH: Gender-Sensitive Edition"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Leviticus 23:42:1",
+      "url": "https://www.sefaria.org/Rashi_on_Leviticus.23.42.1",
+      "edition": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "sha256": "9a9eb3b1f71b78877c191c81efd7b5cb8af14eb1bd4083dd0e0fadd9eb8984ab"
+    },
+    "parallel": {
+      "ref": "Sukkah 28b:9",
+      "url": "https://www.sefaria.org/Sukkah.28b.9",
+      "edition": "William Davidson Edition - Vocalized Aramaic",
+      "sha256": "e8e0f8c7006345a4e88e17764766e318cadd4154ae81a1b63aa7ecdd4ab5879c"
+    }
+  },
+  {
+    "id": "kindness",
+    "ref": "Deuteronomy 15:8",
+    "url": "https://www.sefaria.org/Deuteronomy.15.8",
+    "edition": "Miqra according to the Masorah",
+    "sha256": "583413397fa19b83990da985a96e95ef073be5477366f1156e2321ae02a2bc5a",
+    "fragment": "פתח תפתח את ידך",
+    "match": "normalized",
+    "checked": "2026-12-15T01:57:23.393Z",
+    "license": "CC-BY-SA",
+    "versionSource": "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9:Dovi/%D7%9E%D7%A7%D7%A8%D7%90_%D7%A2%D7%9C_%D7%A4%D7%99_%D7%94%D7%9E%D7%A1%D7%95%D7%A8%D7%94",
+    "translations": [
+      {
+        "lang": "ru",
+        "edition": "Russian Torah translation, by Dmitri Slivniak, Ph.D., edited by Dr. Itzhak Streshinsky. Da Project, 2011 [ru]"
+      },
+      {
+        "lang": "en",
+        "edition": "THE JPS TANAKH: Gender-Sensitive Edition"
+      }
+    ],
+    "comment": {
+      "ref": "Rashi on Deuteronomy 15:8:1",
+      "url": "https://www.sefaria.org/Rashi_on_Deuteronomy.15.8.1",
+      "edition": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "sha256": "8790cc5c3a47109fb76316cfafaea9e45110d8a8dce46e70f2068849f5a44db9"
+    },
+    "parallel": {
+      "ref": "Leviticus 25:35",
+      "url": "https://www.sefaria.org/Leviticus.25.35",
+      "edition": "Miqra according to the Masorah",
+      "sha256": "a81f6d92fa45424890582ae6d0d44c5234d26331c649be017234f1ecf041aa09"
+    }
+  },
+  {
+    "id": "responsibility",
+    "ref": "Pirkei Avot 2:16",
+    "url": "https://www.sefaria.org/Pirkei_Avot.2.16",
+    "edition": "Torat Emet 357",
+    "sha256": "b2caba38fd597970b6e22edb4878991aa2a3700e68821954870bc90c140ff24c",
+    "fragment": "לא עליך המלאכה לגמר",
+    "match": "normalized",
+    "checked": "2026-12-15T01:57:46.636Z",
+    "license": "CC-BY-NC",
+    "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+    "translations": [
+      {
+        "lang": "en",
+        "edition": "Mishnah Yomit by Dr. Joshua Kulp"
+      }
+    ],
+    "comment": {
+      "ref": "Bartenura on Pirkei Avot 2:16:1",
+      "url": "https://www.sefaria.org/Bartenura_on_Pirkei_Avot.2.16.1",
+      "edition": "ToratEmet",
+      "sha256": "2fdeea03b6db0d24d62a4a5c1e208f42c5855891567850ced56de2d818d86143"
+    },
+    "parallel": {
+      "ref": "Sukkah 26b:2",
+      "url": "https://www.sefaria.org/Sukkah.26b.2",
+      "edition": "William Davidson Edition - Vocalized Aramaic",
+      "sha256": "6169180c0ca0ec62b4eb54e26f1242ccb5df36da580602c2003ac353b94c1793"
+    }
+  },
+  {
+    "id": "return",
+    "ref": "Mishnah Yoma 8:9",
+    "url": "https://www.sefaria.org/Mishnah_Yoma.8.9",
+    "edition": "Kehati Mishna; Jerusalem, 2016",
+    "sha256": "36fe237f1ded067863d0c4bd2ec93ee5a244c312f57757b61e30fe3c3c7dad50",
+    "fragment": "עד שירצה את חברו",
+    "match": "normalized",
+    "checked": "2026-12-15T01:58:09.322Z",
+    "license": "Copyright",
+    "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH990040520480205171/NLI",
+    "translations": [
+      {
+        "lang": "en",
+        "edition": "William Davidson Edition - English"
+      }
+    ],
+    "comment": {
+      "ref": "Bartenura on Mishnah Yoma 8:9:2",
+      "url": "https://www.sefaria.org/Bartenura_on_Mishnah_Yoma.8.9.2",
+      "edition": "Torat-Emet",
+      "sha256": "d76591aa8e10637d41ad907bb193c5aedd75f25e929f8e7fabb13c790e2375bf"
+    },
+    "parallel": {
+      "ref": "Yoma 85b:7-8",
+      "url": "https://www.sefaria.org/Yoma.85b.7-8",
+      "edition": "William Davidson Edition - Vocalized Aramaic",
+      "sha256": "62faac1a81b1cc0ea7b0c5010cc4fb963c5a1c9ad3becf6e983f353e19f40dd1"
+    }
+  }
+]

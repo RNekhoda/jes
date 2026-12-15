@@ -8,7 +8,7 @@ button,input,select,.act{font:inherit;border:1px solid #162043;border-radius:8px
 article{background:white;border-radius:14px;padding:20px;display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
 article .bar{margin-top:auto}article a{font-size:15px}small{font-size:13px;font-weight:700;color:#4f5876}#msg{padding:10px 0 0;margin-top:8px}footer{margin-top:30px;font-size:15px}#more{margin-top:20px}
 </style></head>
-<body><nav><strong>JES. / Библиотека</strong><div class="bar"><a href="../">Подключить</a><a href="../catalog.html">Методики</a><a class="act" href="../studio/">Мастерская ↗</a></div></nav>
+<body><nav><strong>JES. / Библиотека</strong><div class="bar"><a href="../">Подключить</a><a href="../sources/">Поиск Sefaria</a><a href="../catalog.html">Методики</a><a class="act" href="../studio/">Мастерская ↗</a></div></nav>
 <h1>Из чего собрать занятие?</h1>
 <p>«Играть» открывает самостоятельную реализацию JES с редактором. «Источник» ведёт к материалам авторов. Внешние технологии могут требовать установки и своих разрешений.</p>
 <div id="tabs" class="bar"></div><div class="bar"><input id="q" type="search" aria-label="Поиск по названию" placeholder="Например, пары, meme, feedback, иврит"><select id="category" aria-label="Раздел"></select></div>
@@ -37,6 +37,7 @@ function refresh(){
   let item=document.createElement('article'),buttons=el('div','');buttons.className='bar';
   item.append(el('small',x.cat),el('h2',x.name),el('p',x.info));
   if(x.launch){let a=link('Играть',x.launch);a.className='act';buttons.append(a)}
+  if(x.name==='Sefaria/Sefaria-Project'){let a=link('Поиск и сверка','../sources/');a.className='act';buttons.append(a)}
   buttons.append(link('Источник ↗',x.url));
   if(x.extra)buttons.append(link(x.extraText||'Условия',x.extra));
   item.append(buttons);$('grid').append(item)

@@ -53,7 +53,12 @@ def verify():
     docs = [OUT/"index.html", OUT/"catalog.html"]
     with ZipFile(OUT/"JES-plugin.zip") as z:
         check(z.testzip() is None, "corrupt zip")
-        check(len(z.namelist()) == len(index["modules"])+3, "unexpected ZIP entry")
+        check(len(z.namelist()) == len(index["modules"])+8, "unexpected ZIP entry")
+        mcp=json.loads(z.read("mcp.json"))["mcpServers"]["sefaria_texts"]
+        check(mcp["url"]==index["sefaria"]["mcp"] and mcp["type"]=="streamable-http","MCP config")
+        for name in ("topics.mjs","sources.mjs","verified.json"):
+            check(read(OUT/"sources"/name)==read(SKILL/"scripts"/name),name)
+        check(read(OUT/"sources/index.txt") in local,"snapshot")
         for fname in z.namelist():
             check((PLUGIN/fname).resolve().is_relative_to(PLUGIN.resolve()), fname)
             check(z.read(fname).decode() == (PLUGIN/fname).read_text(encoding="utf-8"), fname)

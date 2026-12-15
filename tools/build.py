@@ -13,7 +13,7 @@ PLUGIN = ROOT / "plugins/jes"
 SKILL = PLUGIN / "skills/jes"
 BASE = "https://rnekhoda.github.io/jes/"
 RAW = "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/"
-WORD = "кинолента"
+WORD = "переплёт"
 SEP = "\n## Библиотека\n"
 
 
@@ -33,7 +33,28 @@ def check(ok, err):
 
 
 def rich(text):
-    return re.sub(r'https://[A-Za-z0-9._/#:-]+',lambda m:'<a href="'+m[0]+'">'+m[0]+'</a>',escape(text))
+    return re.sub(r'https://[A-Za-z0-9._/#:?=&;-]+',lambda m:'<a href="'+m[0]+'">'+m[0]+'</a>',escape(text))
+
+
+def sources():
+    scripts = SKILL / "scripts"
+    archive = [PLUGIN / "mcp.json"]
+    for name in ("sources.mjs","topics.mjs","lookup.mjs","verified.json"):
+        src = scripts/name
+        archive.append(src)
+        if name != "lookup.mjs":
+            put("sources/"+name,read(src))
+    data=json.loads(read(scripts/"verified.json"))
+    rows=[json.loads(line.strip().rstrip(",")) for line in read(scripts/"topics.mjs").splitlines()
+          if line.strip().startswith('["')]
+    check(len(data)==len(rows)==12,"topic count")
+    text=["JES Sources · Короткие фрагменты по сверке с Sefaria. Оригиналы даны без огласовок. Русский вопрос придуман JES. Комментарии и параллели указаны для чтения, их содержание не пересказано."]
+    for d, (key,title,_,ref,q,prompt,c,p) in zip(data,rows):
+        check((key,ref,q,c,p)==(d["id"],d["ref"],d["fragment"],d["comment"]["ref"],d["parallel"]["ref"]),"stale fragment "+key)
+        check(d["match"] in ("exact","normalized"),"fragment mismatch")
+        text.append(f'{title} · {key}\n{ref} · {d["url"]}\n{q}\n{d["edition"]} · {d["license"]} · {d["checked"][:10]}\nКомментарий · {c} · {d["comment"]["url"]}\nПараллель · {p} · {d["parallel"]["url"]}\nЗадание JES · {prompt}')
+    put("sources/index.txt","\n\n".join(text))
+    return archive
 
 
 class GuideText(HTMLParser):
@@ -108,6 +129,7 @@ def build():
         "На /JES проверка и /JES версия сообщи локальную версию и отсутствие сетевой проверки.")
     modules, paths = [], []
     files = [PLUGIN / "plugin.json", SKILL / "SKILL.md", SKILL / "agents/openai.yaml"]
+    files.extend(sources())
     for row in rest.splitlines():
         if not row.startswith("- "):
             continue
@@ -146,7 +168,7 @@ def build():
     catalog += '<p>Выберите нужные для текущего шага методики. Все ссылки ведут на карточки одного выпуска.</p><ol>'
     for m in modules:
         catalog += f'\n<li><a href="{m["url"]}">{escape(m["title"])}</a> — {escape(m["use"])}.</li>'
-    put("catalog.html", page("Каталог",catalog+f'</ol><footer><a href="{BASE}studio/">Собрать игру</a> · <a href="{BASE}season/">Вечеринка EnerJew</a> · <a href="{BASE}library/">Все источники</a></footer>' ))
+    put("catalog.html", page("Каталог",catalog+f'</ol><footer><a href="{BASE}sources/">Sefaria</a> · <a href="{BASE}studio/">Собрать игру</a> · <a href="{BASE}season/">Вечеринка EnerJew</a> · <a href="{BASE}library/">Библиотека</a></footer>' ))
     put("catalog.txt", f"Каталог JES {version}\n\n" + "\n".join(
         f'{m["title"]} — {m["use"]}\n{m["text_url"]}' for m in modules))
     put(f"v/{version}/catalog.txt", read(OUT/"catalog.txt"))
@@ -155,11 +177,12 @@ def build():
         "\n\n".join(f"{title} · {desc}\nhttps://raw.githubusercontent.com/{og['repo']}/templates/mechanics/{key}/SKILL.md"
                     for key, title, desc in og["mechanics"]))
     put("index.json", json.dumps(dict(version=version, catalog=BASE+"catalog.html", modules=modules,
-                                 products={k:BASE+k+"/" for k in ("season","studio","library")},
+                                 products={k:BASE+k+"/" for k in ("season","studio","library","sources")},
+                                 sefaria={"index":RAW+"sources/index.txt","verified":RAW+"sources/verified.json","mcp":"https://chat.sefaria.org/mcp"},
                                  registries={k:BASE+"library/"+k+".json" for k in ("components","opengame","education")}),
                                  indent=2, ensure_ascii=False))
     put("JES-START.txt", online)
-    put("JES-offline.txt", local)
+    put("JES-offline.txt", local+"\n\n## Сохранённые сверки\n\n"+read(OUT/"sources/index.txt"))
     put("index.html", render(read(ROOT/"tools/start.html"), {
         "VERSION":version, "INSTRUCTIONS":online, "COUNT":len(paths)}))
     put("paper.css",read(ROOT/"tools/paper.css"))

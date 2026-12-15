@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>JES Sources · Читаем вместе</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e2b;background:#faf7ed;font:17px/1.48 "Segoe UI",Arial,sans-serif}
+main{width:min(1100px,92%);margin:auto}nav,.bar,.chips,form,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{padding:21px 0;border-bottom:1px solid #c9cabc}nav strong{margin-right:auto;letter-spacing:-.03em;font-size:23px}
+a{color:inherit;text-underline-offset:4px}small,.overline{font:700 13px/1.45 Consolas,monospace;text-transform:uppercase;letter-spacing:.06em}
+header{margin:38px 0 24px}h1{font-size:clamp(39px,6.1vw,76px);letter-spacing:-.055em;line-height:1.04;margin:10px 0 16px}
+h1 i{font-family:Georgia,serif;color:#b54022}p,h2,h3{margin:0 0 12px}p{max-width:76ch}h2{font-size:30px;letter-spacing:-.03em}
+header p,.fine{color:#4b615c}.fine{font-size:14px}
+label{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1 1 270px;font-weight:600;font-size:15px}
+form{align-items:flex-end}button,input{font:inherit;padding:12px;border:1px solid #7a8a82;background:white;border-radius:8px;color:inherit}
+input{font-size:17px;width:100%;height:52px;font-weight:400}button{cursor:pointer;font-weight:600}button[type=submit]{color:white;background:#143d34;height:52px;padding:0 22px}
+button:hover,button:focus-visible,button[aria-pressed=true]{background:#e8f38a;color:#142e2b}
+.chips{margin:14px 0 18px;gap:7px}.chips button,.bar button{font-size:14px;border:1px solid #d5d6cd;padding:7px 12px;border-radius:24px}
+#status{font-size:15px;color:#7a331f;min-height:1.4em}
+.sheet{padding:clamp(16px,3vw,34px);border:1px solid #ddded4;border-radius:18px;background:white;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid article{background:#eceee4;border-radius:14px;padding:22px;overflow-wrap:anywhere}
+article a{font-weight:bold}blockquote{margin:18px 0 10px;padding-inline-start:18px;border-inline-start:5px solid #d0df60;font:clamp(24px,3.8vw,40px)/1.62 Georgia,"Times New Roman",serif}
+blockquote.translation{font:20px/1.55 Georgia,serif}
+.badge{display:inline-block;background:#e6eea7;padding:7px 11px;font-size:15px;border-radius:6px;font-weight:bold}
+.no{color:#962b02;background:#ffe4ce}#out{overflow-wrap:anywhere}details{margin:18px 0}summary{cursor:pointer;font-weight:600}footer{margin:36px 0;font-size:14px;border-top:1px solid #c9cabc;padding-top:16px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}nav{font-size:15px}header{margin-top:24px}form button{width:100%}}
+@media print{body{background:white}form,nav,.chips,header,#status,footer,.bar button{display:none}.grid{display:block}.grid article{break-inside:avoid}blockquote{font-size:22pt}}
+</style></head>
+<body><main><nav><strong>JES. / Источники</strong><a href="../">Подключить JES</a><a href="../library/">Библиотека</a></nav>
+<header><small>Jewish Education Studio &nbsp; / &nbsp; Sefaria</small>
+<h1>Что сказано <i>в тексте?</i></h1>
+<p>По теме JES подберёт отрывок, комментарий и связанный текст. Для поиска по всей Sefaria введите короткую фразу на иврите или английском.</p></header>
+<form><label>Тема, ссылка или фраза<input id="query" dir="auto" required maxlength="150" value="Дружба" autocomplete="off"></label>
+<label>Сверить цитату · по желанию<input id="quote" dir="auto" maxlength="750" placeholder="Например, וקנה לך חבר" autocomplete="off"></label>
+<button type="submit">Найти источник</button></form>
+<div id="chips" class="chips"></div>
+<p class="fine">В Sefaria уходит только ссылка или поисковая фраза. Цитата для сверки остаётся в браузере. Вводите только общедоступный текст.</p>
+<p role="status" id="status"></p><section id="out" aria-live="polite"></section>
+<footer>JES Sources · 0.4.0 <a href="https://developers.sefaria.org/reference/get-v3-texts">API Sefaria</a><a href="index.txt">Проверенные отрывки</a><a href="../catalog.html">Методики</a></footer>
+</main><script type="module" src="source-ui.mjs"></script></body></html>
