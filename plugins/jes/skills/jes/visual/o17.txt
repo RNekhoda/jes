@@ -1,5 +1,5 @@
 17 · Коробка для цдаки
 Вариант закрытой коробки с прорезью и подписью צדקה. Монета только для сюжета буднего дня.
-https://rnekhoda.github.io/jes/v/0.5.0/art/o17.svg
-Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o17.svg.txt
+https://rnekhoda.github.io/jes/v/0.6.0/art/o17.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/o17.svg.txt
 https://www.chabad.org/library/article_cdo/aid/2719201/jewish/Tzedakah-Basics.htm

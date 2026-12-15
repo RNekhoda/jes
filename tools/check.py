@@ -51,6 +51,9 @@ def verify():
     plain = read(OUT/"catalog.txt")
     check(RAW+"catalog.txt" in online and WORD not in plain and version in plain, "text catalog")
     docs = [OUT/"index.html", OUT/"catalog.html", OUT/"visual/index.html", OUT/"visual/evidence.html", OUT/"visual/chair.html"]
+    docs.append(OUT/"team/index.html")
+    from check_brief import verify_brief
+    verify_brief(OUT, SKILL, version, online, local)
     from check_art import verify_art
     verify_art(OUT, SKILL, version, online, local)
     with ZipFile(OUT/"JES-plugin.zip") as z:

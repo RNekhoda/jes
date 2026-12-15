@@ -1,5 +1,5 @@
 01 · Храмовая менора
 Схема осей по Рамбаму. Центральный ствол и по три прямые диагонали. Семь ламп на одной высоте. Дуги исключены. Украшения опущены. Декоративные чашечки при детализации обращены вниз.
-https://rnekhoda.github.io/jes/v/0.5.0/art/o01.svg
-Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o01.svg.txt
+https://rnekhoda.github.io/jes/v/0.6.0/art/o01.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/o01.svg.txt
 https://www.chabad.org/therebbe/article_cdo/aid/148170/jewish/The-Design-of-the-Menorah.htm

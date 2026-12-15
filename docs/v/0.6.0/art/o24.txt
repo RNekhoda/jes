@@ -1,0 +1,5 @@
+24 · Свеча для Авдалы
+Пример плетёной свечи. Фитили образуют общее пламя. Отличать от двух отдельных субботних свечей.
+https://rnekhoda.github.io/jes/v/0.6.0/art/o24.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/o24.svg.txt
+https://www.chabad.org/library/article_cdo/aid/253217/jewish/Havdalah-Blessings-and-Instructions.htm

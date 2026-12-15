@@ -7,4 +7,4 @@
 14–18 · 28 Arcane, 29 Cyberpunk, 30 Persona 5, 31 GTA, 04 Simpsons, 05 Futurama, 06 Ghibli, 02 комиксы США 70-х, 32 Y2K, 33 Streetwear / Hip-hop, 34 кинопостеры.
 Все · 03 реклама 50-х, 07 аппликация, 08 ризография, 09 документальная, 10 ясная линия, 11 детектив, 12 кукольная.
 
-Загрузи только выбранный номер вместо 01 в https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/s01.txt или локально visual/s01.txt. Не подгружай всю галерею. Если ссылка не открылась, используй индекс https://rnekhoda.github.io/jes/visual/ .
+Загрузи только выбранный номер вместо 01 в https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/s01.txt или локально visual/s01.txt. Не подгружай всю галерею. Если ссылка не открылась, используй индекс https://rnekhoda.github.io/jes/visual/ .

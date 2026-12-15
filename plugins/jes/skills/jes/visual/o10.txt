@@ -1,5 +1,5 @@
 10 · Кипа
 Покрывает макушку, повторяет форму головы. Крой, швы и цвет здесь вариант оформления.
-https://rnekhoda.github.io/jes/v/0.5.0/art/o10.svg
-Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o10.svg.txt
+https://rnekhoda.github.io/jes/v/0.6.0/art/o10.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/o10.svg.txt
 https://www.chabad.org/library/article_cdo/aid/607783/jewish/What-Is-a-Kippah-Yarmulke.htm

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эфир на двоих · JES</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f3e7;color:#182b30;font:17px/1.48 system-ui,sans-serif}
+main{width:min(1040px,93%);margin:auto;padding:20px 0 42px}header,.row,.band{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+a{color:inherit}header a{font-weight:800;text-decoration:none}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6.3vw,72px);line-height:1;letter-spacing:-.05em;margin:28px 0 14px}h2{font-size:clamp(23px,3vw,34px);line-height:1.16;letter-spacing:-.03em}h3{font-size:20px;margin-top:16px}
+button,select{font:inherit;color:inherit;cursor:pointer;background:transparent;border:1px solid #6c7d79;padding:9px 14px;border-radius:10px;font-weight:600;max-width:100%}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d96128;outline-offset:3px}
+button[aria-pressed=true],.solid{background:#19393d;border-color:#19393d;color:#fff}button[aria-pressed=true]::before{content:'✓ '}
+.stage{background:#173639;color:#fff8df;border-radius:19px;padding:clamp(16px,3vw,34px);margin:18px 0}
+.light{background:#dff384;border:none;color:#183337}.marker{display:flex;align-items:center;gap:9px;font-weight:750;letter-spacing:.08em;font-size:13px}.marker::before{content:"";width:11px;height:11px;background:#ff8959;border-radius:50%}
+.wave{display:flex;align-items:center;gap:4px;height:36px}.wave i{border-radius:8px;width:5px;height:18px;background:#dff384}.wave i:nth-child(3n){height:32px}.wave i:nth-child(even){height:9px}
+.stage h2{max-width:820px;margin:17px 0}.stage p{font-size:clamp(17px,2.1vw,22px)}
+nav,.choices{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.stage button{color:inherit;border-color:#96aea4}.stage button[aria-pressed=true]{background:#dff384;color:#132c30;border-color:#dff384}.stage .light{color:#132c30}
+#prompt{border-left:3px solid #ff8959;padding-left:16px;margin:18px 0 24px}#task{padding-top:10px;color:#dff384}
+details,.note{margin:18px 0;padding:17px 20px;background:#fffdf6;border:1px solid #d9d4c7;border-radius:14px}summary{cursor:pointer;font-weight:700}p+p,.note p,details p{margin-top:9px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
+label{display:grid;gap:6px;min-width:0}select{font-size:16px;font-weight:450;width:100%;padding:10px 6px}
+#takeaway{font-weight:650}small{font-size:14px}.choices{gap:10px}hr{border:none;border-top:1px solid #d9d4c7;margin:16px 0}article[hidden]{display:none}
+@media print{body{background:white;font-size:11pt}nav,button,header,.stage,.screen,.grid,#takeaway{display:none!important}article[hidden]{display:block}details>*,details::details-content{display:block!important;content-visibility:visible}main{width:100%;padding:0}details,.note{padding:10px;margin:8px 0;break-inside:avoid}h1,h2,h3{font-size:15pt;margin:6px 0}}
+</style></head>
+<body><main>
+<header><a href="../">JES / Пособие</a><small>12–17 лет · 15 минут · команды по 3–5 человек</small><button type="button" id="print">Печать всех вариантов</button></header>
+<h1>Эфир на двоих</h1>
+<p>Придумайте приглашение в молодёжный клуб, в котором слышны две разные идеи. Чей-то вклад может быть жестом или предложением, переданным через товарища.</p>
+<nav aria-label="Способ проведения">
+<button type="button" data-way="0" aria-pressed="true">Основной · Студия</button>
+<button type="button" data-way="1" aria-pressed="false">А · Живое радио</button>
+<button type="button" data-way="2" aria-pressed="false">Б · Немой трейлер</button>
+</nav>
+<article id="mainway">
+<p class="screen">Общий экран, без входа и телефонов. Ведущий вводит выбор зала. Обе попытки проходят в одном жанре.</p>
+<section class="stage">
+<div class="band"><div class="marker" id="round">ЭФИР 1 / 2</div><div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div aria-live="polite">
+<h2 id="line">«Хочу прийти в клуб. А если я никого там не знаю?»</h2>
+<p id="task">Анонс с загадкой. Что гость сможет разгадать вместе с кем-то в первые две минуты?</p>
+</div>
+<div class="choices" id="genre"><button type="button" data-genre="0" aria-pressed="true">Загадка</button><button type="button" data-genre="1" aria-pressed="false">Репортаж</button></div>
+<p id="prompt">Один человек предлагает начало, другой — действие гостя. Соберите приглашение из двух предложений. Поясните, как вторая идея меняет первую.</p>
+<div class="row"><button id="restart" type="button">Сначала</button><button class="light" id="next" type="button">Второй эфир →</button></div>
+</section>
+</article>
+<article class="note" id="radio" hidden>
+<h2>А · Живое радио</h2>
+<p>Без экрана, печати и реквизита. Удобно для работы в парах или небольших командах. Ведущий говорит «Я в прямом эфире. У меня вопрос к вашему клубу». Прочитайте первую реплику гостя из памятки.</p>
+<p>Первый участник предлагает, чем встретить гостя. Второй задаёт встречный вопрос от его лица и добавляет свою идею. Соберите обе в одну реплику. По выбору команды её озвучивает один человек или двое. Слушатель повторяет, что ему предлагают. Если часть потерялась, верните её в текст. Во втором эфире поменяйте роли и используйте новую реплику гостя. Завершите общей проверкой.</p>
+</article>
+<article class="note" id="silent" hidden>
+<h2>Б · Немой трейлер</h2>
+<p>Для разных языковых уровней. Сидя или стоя, без экрана и реквизита. «Звук пропал. Как пригласить гостя в двух кадрах?» Передайте первую реплику гостя из памятки.</p>
+<p>Один участник задаёт первый жест, другой добавляет второй. Можно режиссировать или выбрать из предложенных жестов. Команда показывает два стоп-кадра. Соседи называют увиденное. Если вторая идея непонятна, измените переход. Во второй попытке используйте новую реплику и поменяйте авторов кадров. Связь между жестами разрешено объяснить устно или через ведущего. Завершите общей проверкой.</p>
+</article>
+<details open id="guide">
+<summary>Памятка ведущему · одинаковая для всех трёх вариантов</summary>
+<p><b>Цель</b> — тренировать совместное принятие решений. К финалу в одном приглашении различимы два предложения от разных участников. Команда может объяснить, как они связаны. Выбирайте один вариант на все 15 минут. Не назначайте реального новичка на роль героя.</p>
+<p><b>0–2 мин.</b> Объедините участников в команды. «Что изменится в приглашении, если его придумают два автора?» Один участник наблюдает за процессом. Для пары наблюдает ведущий. Можно участвовать без выступления. В студии выберите жанр один раз для обеих попыток.</p>
+<p><b>2–6 мин. Первая попытка.</b> Гость говорит «Хочу прийти в клуб. А если я никого там не знаю?» За минуту соберите две идеи, за две объедините их, за последнюю минуту покажите результат внутри команды и объясните связь. Наблюдатель отмечает, что получилось до подсказки.</p>
+<p><b>6–8 мин. Обмен.</b> «Что потеряет ваш замысел, если убрать вторую идею?» Если слышно только одного автора, предложите добавить второй вклад. Пример для ведущего после первой попытки — один предлагает найти половину карты, второй приглашает собрать её с тем, у кого вторая часть. В результате гость знакомится с напарником, пока они ищут дорогу.</p>
+<p><b>8–12 мин. Вторая попытка.</b> Гость говорит «Хочу прийти в клуб. А если я не хочу выступать?» Дайте столько же времени и ту же задачу в новом случае. Сначала дайте возможность выполнить её без подсказки. Углубление по желанию заменяет минуту объяснения в обоих раундах — покажите, как выглядел бы замысел без одного из вкладов, затем объясните разницу.</p>
+<p><b>12–15 мин. Обратная связь.</b> «Какую идею товарища вы использовали и что изменили благодаря ей?» Пусть каждая команда назовёт пример. По желанию добавьте «Что захотелось бы повторить?». Впечатление участника и результат задания отмечайте отдельно.</p>
+<p><b>Основной вариант при печати.</b> Если показ невозможен, ведущий зачитывает обе ситуации по очереди. Жанр «Загадка» — одно приглашение с общей тайной и действием для гостя. Жанр «Репортаж» — две реплики с места события, в которых видно, как гость входит в историю. Во втором раунде сохраните жанр.</p>
+</details>
+<section class="note">
+<h2>Что получилось у команды?</h2>
+<p>Один лист на одну команду. Два разных автора внесли идеи в итоговый вариант, и команда объяснила связь между ними. Для успеха нужны оба признака.</p>
+<p class="screen"><small>Личные данные не нужны. Выбор остаётся на странице до сброса или перезагрузки. Перед сменой команды запишите итог. В устном варианте обсудите его без записей.</small></p>
+<div class="grid">
+<label>Первая попытка<select id="first"><option>Нет наблюдения</option><option>Пока не получилось</option><option>Получилось с помощью</option><option>Получилось самостоятельно</option></select></label>
+<label>Вторая попытка<select id="second"><option>Нет наблюдения</option><option>Пока не получилось</option><option>Получилось с помощью</option><option>Получилось самостоятельно</option></select></label>
+</div>
+<p id="takeaway" aria-live="polite"></p>
+<hr>
+<p>Две идеи и связь между ними ______________________</p>
+<p>Первая попытка __________ Вторая попытка __________</p>
+<p>Что изменим или повторим в следующий раз ______________________</p>
+<p><button id="clear" type="button">Очистить наблюдения</button></p>
+</section>
+<footer><small>JES · Пример для будничной встречи. Проверяем совместное действие в двух ситуациях. Данных о долгосрочной сплочённости эти две попытки не дают.</small></footer>
+</main>
+<script>
+const byId=id=>document.getElementById(id)
+const directions=[
+ ['Анонс с загадкой. Что гость сможет разгадать вместе с кем-то в первые две минуты?','Анонс с загадкой. Как гость сможет помочь раскрыть тайну, оставаясь за сценой?'],
+ ['Репортаж из клуба. Что увидит гость в первые две минуты и как познакомится с кем-то?','Репортаж из клуба. Какое дело за кулисами гость сможет выбрать сам?']
+]
+const titles=['«Хочу прийти в клуб. А если я никого там не знаю?»','«Хочу прийти в клуб. А если я не хочу выступать?»','Чьё предложение изменило ваш замысел?']
+let stage=0,genre=0
+const genres=document.querySelectorAll('[data-genre]'),ways=document.querySelectorAll('[data-way]')
+function draw(){
+ byId('round').textContent=stage===2?'РАЗБОР':'ЭФИР '+(stage+1)+' / 2'
+ byId('line').textContent=titles[stage]
+ byId('task').textContent=stage===2?'Назовите две идеи. Как одна помогла другой?':directions[genre][stage]
+ byId('prompt').textContent=stage===2?'Как бы изменилось приглашение, если убрать одну из этих идей?':'Один человек предлагает начало, другой — действие гостя. Соберите приглашение из двух предложений. Поясните, как вторая идея меняет первую.'
+ byId('genre').style.display=stage===0?'flex':'none'
+ genres.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.genre)===genre)))
+ byId('next').textContent=stage===0?'Второй эфир →':'К разбору →'
+ byId('next').hidden=stage===2
+}
+genres.forEach(b=>b.onclick=()=>{genre=Number(b.dataset.genre);draw()})
+byId('next').onclick=()=>{stage=Math.min(stage+1,2);draw()}
+byId('restart').onclick=()=>{stage=0;genre=0;draw()}
+ways.forEach(b=>b.onclick=()=>{
+ const index=Number(b.dataset.way)
+ ways.forEach((v,i)=>v.setAttribute('aria-pressed',String(i===index)))
+ ;['mainway','radio','silent'].forEach((name,i)=>byId(name).hidden=i!==index)
+})
+function results(){
+ const a=byId('first').selectedIndex,b=byId('second').selectedIndex
+ const labels=['Нет наблюдения','Пока не получилось','С помощью','Самостоятельно']
+ const advice=['Финальная попытка не наблюдалась. Вывод о ней сделать нельзя.','Дайте ещё одну пробу. Пусть вторая идея изменит первую.','Дайте новую ситуацию и попробуйте убрать подсказку.','В финале команда самостоятельно соединила две идеи и объяснила связь.']
+ byId('takeaway').textContent=labels[a]+' → '+labels[b]+'. '+advice[b]+(!a&&b?' Без первой попытки динамику оценить нельзя.':'')
+}
+byId('first').onchange=byId('second').onchange=results
+byId('clear').onclick=()=>{byId('first').selectedIndex=byId('second').selectedIndex=0;results()}
+byId('print').onclick=()=>{byId('guide').open=true;window.print()}
+draw();results()
+</script>
+</body></html>

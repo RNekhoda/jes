@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "styles": [
     {
       "id": "13",
@@ -766,5 +766,5 @@
       "url": "https://www.chabad.org/library/article_cdo/aid/253217/jewish/Havdalah-Blessings-and-Instructions.htm"
     }
   ],
-  "root": "https://rnekhoda.github.io/jes/v/0.5.0/art/"
+  "root": "https://rnekhoda.github.io/jes/v/0.6.0/art/"
 }
