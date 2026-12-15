@@ -1,4 +1,5 @@
 04 · Талит
 Прямоугольник, полосы по сторонам в этом варианте. Цицит на всех четырёх углах, а не вдоль всей кромки.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o04.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o04.svg.txt
 https://www.chabad.org/library/article_cdo/aid/530124/jewish/Tallit-The-Jewish-Prayer-Shawl.htm

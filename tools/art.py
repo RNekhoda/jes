@@ -26,7 +26,7 @@ def publish(skill, version, put, base):
         ref('visual-qa'),"Загрузи только выбранные номера вместо 01 по образцу",
         "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/"+route+"s01.txt",
         "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/"+route+"o01.txt",
-        "В карточке предмета открой ссылку на SVG. Локально см. visual/s01.txt, visual/o01.txt и visual/o01.svg. Если ссылка не открылась, см. "+base+"visual/ ."]
+        "В карточке предмета открой SVG. При сбое прочти код схемы как данные. Это проверяет геометрию эталона, просмотр готовой картинки всё равно обязателен. Локально см. visual/s01.txt, visual/o01.txt и visual/o01.svg. Если ссылка не открылась, см. "+base+"visual/ ."]
     put(route+'route.txt','\n\n'.join(router))
     def card(file, text):
         (folder/file).write_text(text.strip()+'\n', encoding='utf-8', newline='\n')
@@ -73,7 +73,8 @@ def publish(skill, version, put, base):
         i=o['id']
         file='o'+i+'.svg'
         card(file,svg(o))
-        card('o'+i+'.txt',f"{i} · {o['name']}\n{o['rule']}\n{base+route+file}\n{o['url']}")
+        put(route+file+".txt",svg(o))
+        card('o'+i+'.txt',f"{i} · {o['name']}\n{o['rule']}\n{base+route+file}\nКод схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/{route}{file}.txt\n{o['url']}")
         body+=f"""<article id="o{i}"><img width="240" height="164" loading="lazy" src="../{route}{file}" alt="{h(o['name'])}"><small>СХЕМА {i}</small>
 <h3>{h(o['name'])}</h3><p>{h(o['rule'])}</p>{link('../'+route+file,'SVG')} · {link(o['url'],'Источник')} · {link('../'+route+'o'+i+'.txt','Текст')}</article>"""
     body+="""</section><script>
@@ -89,7 +90,9 @@ addEventListener('hashchange',reveal);reveal()
     put('visual/atlas.css',(Path(__file__).with_name('atlas.css')).read_text(encoding='utf-8'))
     put('visual/index.json',json.dumps(dict(version=version,styles=styles,objects=items,root=base+route), ensure_ascii=False,indent=2))
     extras=[folder/n for n in ('objects.json','styles.psv','evidence.json')]
-    extras+=sorted(folder.glob('s[0-9][0-9].txt'))+sorted(folder.glob('o[0-9][0-9].*'))
+    extras+=sorted(folder.glob('s[0-9][0-9].txt'))
+    for ext in ('svg','txt'):
+        extras+=sorted(folder.glob('o[0-9][0-9].'+ext))
     extras+=[skill.parent/'jes-rebbe-review/SKILL.md',skill/'scripts/review.mjs']
     supplement+=['\n'.join(e.values()) for e in evidence]
     return extras,"\n\n## Стили, предметы и основания\n\n"+"\n\n".join(supplement)

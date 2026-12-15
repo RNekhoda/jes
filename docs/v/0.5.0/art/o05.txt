@@ -1,4 +1,5 @@
 05 · Мезуза
 Обычный вход с улицы. Справа для входящего, низ у начала верхней трети. В ашкеназском варианте верх наклонён внутрь помещения. Стрелка показывает направление входа. Для внутренних дверей проверь обычай.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o05.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o05.svg.txt
 https://www.chabad.org/library/article_cdo/aid/225405/jewish/Mezuzah-Placement.htm

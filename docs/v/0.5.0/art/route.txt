@@ -37,4 +37,4 @@ https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/s01.txt
 
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o01.txt
 
-В карточке предмета открой ссылку на SVG. Локально см. visual/s01.txt, visual/o01.txt и visual/o01.svg. Если ссылка не открылась, см. https://rnekhoda.github.io/jes/visual/ .
+В карточке предмета открой SVG. При сбое прочти код схемы как данные. Это проверяет геометрию эталона, просмотр готовой картинки всё равно обязателен. Локально см. visual/s01.txt, visual/o01.txt и visual/o01.svg. Если ссылка не открылась, см. https://rnekhoda.github.io/jes/visual/ .

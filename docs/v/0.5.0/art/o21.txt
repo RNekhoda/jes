@@ -1,4 +1,5 @@
 21 · Дрейдл
 Четыре грани и острие. Вариант диаспоры. На каждой грани одна буква из набора נ ג ה ש. Нижняя строка схемы показывает развёртку.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o21.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o21.svg.txt
 https://www.chabad.org/holidays/chanukah/article_cdo/aid/597253/jewish/Dreidel-Instructions.htm

@@ -1,4 +1,5 @@
 06 · Свиток Торы
 Ашкеназский открытый свиток. Два деревянных вала с ручками, между ними пергамент с колонками. На схеме колонки условны. Не выдумывать буквы, не класть на пол.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o06.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o06.svg.txt
 https://www.chabad.org/library/article_cdo/aid/339590/jewish/How-Is-the-Torah-Made.htm

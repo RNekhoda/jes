@@ -33,7 +33,8 @@ def verify_art(out, skill, version, online, local):
             continue
         assert item['url'].startswith('https://') and item['url'] in card
         drawing=read(folder/(name+'.svg'))
-        assert drawing==read(skill/'visual'/(name+'.svg'))
+        assert drawing==read(skill/'visual'/(name+'.svg'))==read(folder/(name+'.svg.txt'))
+        assert name+'.svg.txt' in card
         svg=ET.fromstring(drawing)
         assert not any(e.tag.endswith('script') for e in svg.iter())
         if name in ['o01','o02']:

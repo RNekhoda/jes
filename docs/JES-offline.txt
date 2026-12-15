@@ -58,7 +58,7 @@
 
 По роли и документам, без оценки праведности. Для Ребеим только проверенный оригинал с атрибуцией и правом использования, без дорисовки, оживления и придуманных слов. Иначе покажи место или свидетельство. Для Моше, праотцев, праматерей и пророков покажи событие глазами свидетеля, без портрета или актёра. Для танаев, амораев и иных цадиким неизвестного облика покажи действие со спины, при необходимости условный профиль с пометкой «Художественная иллюстрация». Современным героям оставь лица. Юмор в ситуации, без гротеска тела. Детям исключи некошерных животных как декор, сохрани необходимый пример для изучения Торы или обоснованный традиционный символ.
 
-После выпуска просмотри сам результат отдельно от Visual QA, включая фон, миниатюры, звук и финал. Исправь нарушение и повтори обе проверки после каждого изменения. Если недоступно, замени сомнительную сцену, назови непроверенное. Подробности и границы свидетельств при необходимости см. в реестре https://rnekhoda.github.io/jes/visual/evidence.html .
+После выпуска просмотри сам результат отдельно от Visual QA, включая фон, миниатюры, звук и финал. Исправь нарушение и повтори обе проверки после каждого изменения. Если недоступно, замени сомнительную сцену, назови непроверенное. Подробности и границы свидетельств при необходимости см. в реестре https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/evidence.json или https://rnekhoda.github.io/jes/visual/evidence.html .
 
 # Jewish Visual Identity · каждый носитель
 
@@ -803,126 +803,151 @@ JES использует собственную краткую памятку п
 01 · Храмовая менора
 Схема осей по Рамбаму. Центральный ствол и по три прямые диагонали. Семь ламп на одной высоте. Дуги исключены. Украшения опущены. Декоративные чашечки при детализации обращены вниз.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o01.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o01.svg.txt
 https://www.chabad.org/therebbe/article_cdo/aid/148170/jewish/The-Design-of-the-Menorah.htm
 
 02 · Ханукия
 Восемь отдельных мест для огней в прямом ряду на одной высоте, шамаш выделен и поднят. На схеме восьмой вечер. Уточни число зажжённых огней по дню.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o02.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o02.svg.txt
 https://www.chabad.org/holidays/chanukah/article_cdo/aid/591946/jewish/What-Is-a-Kosher-Menorah.htm
 
 03 · Тфилин
 Чёрные квадратные коробочки на основаниях. Головная по центру выше естественной линии волос, ручная на бицепсе к сердцу. Чёрные ремни. Схема двух зон, без инструкции по обмотке.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o03.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o03.svg.txt
 https://www.chabad.org/library/article_cdo/aid/102426/jewish/Laws-for-Donning-Tefillin.htm
 
 04 · Талит
 Прямоугольник, полосы по сторонам в этом варианте. Цицит на всех четырёх углах, а не вдоль всей кромки.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o04.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o04.svg.txt
 https://www.chabad.org/library/article_cdo/aid/530124/jewish/Tallit-The-Jewish-Prayer-Shawl.htm
 
 05 · Мезуза
 Обычный вход с улицы. Справа для входящего, низ у начала верхней трети. В ашкеназском варианте верх наклонён внутрь помещения. Стрелка показывает направление входа. Для внутренних дверей проверь обычай.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o05.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o05.svg.txt
 https://www.chabad.org/library/article_cdo/aid/225405/jewish/Mezuzah-Placement.htm
 
 06 · Свиток Торы
 Ашкеназский открытый свиток. Два деревянных вала с ручками, между ними пергамент с колонками. На схеме колонки условны. Не выдумывать буквы, не класть на пол.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o06.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o06.svg.txt
 https://www.chabad.org/library/article_cdo/aid/339590/jewish/How-Is-the-Torah-Made.htm
 
 07 · Четыре вида
 Счётная схема до связывания. Один лулав, три ветви мирта, две ивы, один этрог. Первые три вида образуют связку, этрог держат отдельно.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o07.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o07.svg.txt
 https://www.chabad.org/library/article_cdo/aid/609564/jewish/The-Lulav-and-Etrog-The-Four-Kinds.htm
 
 08 · Кеара
 Хабад, вид со стороны участника. Слева сверху яйцо, справа зроа. В центре марор. Ниже слева карпас, справа харосет. Внизу хазерет. Под покрытием три мацы.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o08.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o08.svg.txt
 https://www.chabad.org/holidays/passover/pesach_cdo/aid/2877653/jewish/The-Items-On-The-Seder-Plate.htm
 
 09 · Скрижали
 Две скрижали. Лицевая поверхность каждой квадратная, 6 × 6, толщина 3 тефаха. Никаких округлых верхушек. Текст в схему не включён.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o09.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o09.svg.txt
 https://www.chabad.org/therebbe/article_cdo/aid/2539420/jewish/Issues-in-Halachah-II.htm
 
 10 · Кипа
 Покрывает макушку, повторяет форму головы. Крой, швы и цвет здесь вариант оформления.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o10.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o10.svg.txt
 https://www.chabad.org/library/article_cdo/aid/607783/jewish/What-Is-a-Kippah-Yarmulke.htm
 
 11 · Цицит
 Талит катан с четырьмя углами и кистями. Здесь показана развёртка. У мальчика в обычной одежде оставь нити заметными сбоку.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o11.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o11.svg.txt
 https://www.chabad.org/library/article_cdo/aid/530124/jewish/Tallit-The-Jewish-Prayer-Shawl.htm
 
 12 · Сидур
 Молитвенник. Вариант обложки с проверяемым названием סידור. У ивритского издания корешок справа. Не заполнять страницы имитацией молитвы.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o12.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o12.svg.txt
 https://www.chabad.org/library/article_cdo/aid/5489978/jewish/19-Ritual-Items-Found-in-a-Jewish-Home.htm
 
 13 · Хумаш
 Пятикнижие. Здесь показан возможный комплект из пяти книг с общей подписью חומש. Бывают и однотомные издания.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o13.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o13.svg.txt
 https://www.chabad.org/library/article_cdo/aid/5489978/jewish/19-Ritual-Items-Found-in-a-Jewish-Home.htm
 
 14 · Субботние свечи
 Пример пары отдельных подсвечников с двумя свечами. Количество зависит от обычая семьи. Пламя уместно после зажигания.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o14.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o14.svg.txt
 https://www.chabad.org/library/article_cdo/aid/257569/jewish/Shabbat-A-to-Z.htm
 
 15 · Накрытые халы
 Две целые халы на подносе под общим покрытием перед кидушем. Пунктир показывает скрытые контуры только для сверки.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o15.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o15.svg.txt
 https://www.chabad.org/library/article_cdo/aid/257569/jewish/Shabbat-A-to-Z.htm
 
 16 · Бокал для кидуша
 Бокал с вином или виноградным соком. Здесь вариант на ножке с блюдцем. Не использовать как кубок победителя.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o16.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o16.svg.txt
 https://www.chabad.org/library/article_cdo/aid/257569/jewish/Shabbat-A-to-Z.htm
 
 17 · Коробка для цдаки
 Вариант закрытой коробки с прорезью и подписью צדקה. Монета только для сюжета буднего дня.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o17.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o17.svg.txt
 https://www.chabad.org/library/article_cdo/aid/2719201/jewish/Tzedakah-Basics.htm
 
 18 · Еврейский календарь
 Нисан, ияр, сиван в этом порядке. Пример трёх соседних листов. Для конкретного года сверь обе даты и наличие двух адаров.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o18.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o18.svg.txt
 https://www.chabad.org/library/article_cdo/aid/526874/jewish/Months.htm
 
 19 · Шофар
 Пример изогнутого бараньего рога с узким мундштуком и широким открытым концом.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o19.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o19.svg.txt
 https://www.chabad.org/library/article_cdo/aid/3376117/jewish/Shulchan-Aruc
 
 20 · Свиток Эстер
 Пример Мегилы на одном валике. Бывают и без валика. Отделяй от двухваликовой конструкции свитка Торы.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o20.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o20.svg.txt
 https://www.chabad.org/holidays/purim/article_cdo/aid/3689415/jewish/Why-Two-Rollers-for-a-Torah-and-One-for-a-Megillah.htm
 
 21 · Дрейдл
 Четыре грани и острие. Вариант диаспоры. На каждой грани одна буква из набора נ ג ה ש. Нижняя строка схемы показывает развёртку.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o21.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o21.svg.txt
 https://www.chabad.org/holidays/chanukah/article_cdo/aid/597253/jewish/Dreidel-Instructions.htm
 
 22 · Сукка
 Пример с тремя стенами и открытым входом. Схах из отделённого растительного материала сверху, тени больше, чем солнца. Схема не определяет кошерность постройки.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o22.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o22.svg.txt
 https://www.chabad.org/library/article_cdo/aid/609535/jewish/What-Is-a-Sukkah.htm
 
 23 · Маца
 Вариант ручной круглой шмуры. Тонкий неровный край, ряды проколов. Форма сама по себе не подтверждает статус шмуры.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o23.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o23.svg.txt
 https://www.chabad.org/holidays/passover/pesach_cdo/aid/664485/jewish/Shmurah-Matzah.htm
 
 24 · Свеча для Авдалы
 Пример плетёной свечи. Фитили образуют общее пламя. Отличать от двух отдельных субботних свечей.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o24.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o24.svg.txt
 https://www.chabad.org/library/article_cdo/aid/253217/jewish/Havdalah-Blessings-and-Instructions.htm
 
 25 · Благовония для Авдалы
 Пример ажурной коробочки с гвоздикой. Бесамим можно поместить и в другой подходящий сосуд.
 https://rnekhoda.github.io/jes/v/0.5.0/art/o25.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/art/o25.svg.txt
 https://www.chabad.org/library/article_cdo/aid/253217/jewish/Havdalah-Blessings-and-Instructions.htm
 
 Портреты Ребеим
