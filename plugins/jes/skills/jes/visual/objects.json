@@ -1,0 +1,152 @@
+[
+  {
+    "id": "01",
+    "name": "Храмовая менора",
+    "rule": "Схема осей по Рамбаму. Центральный ствол и по три прямые диагонали. Семь ламп на одной высоте. Дуги исключены. Украшения опущены. Декоративные чашечки при детализации обращены вниз.",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/148170/jewish/The-Design-of-the-Menorah.htm"
+  },
+  {
+    "id": "02",
+    "name": "Ханукия",
+    "rule": "Восемь отдельных мест для огней в прямом ряду на одной высоте, шамаш выделен и поднят. На схеме восьмой вечер. Уточни число зажжённых огней по дню.",
+    "url": "https://www.chabad.org/holidays/chanukah/article_cdo/aid/591946/jewish/What-Is-a-Kosher-Menorah.htm"
+  },
+  {
+    "id": "03",
+    "name": "Тфилин",
+    "rule": "Чёрные квадратные коробочки на основаниях. Головная по центру выше естественной линии волос, ручная на бицепсе к сердцу. Чёрные ремни. Схема двух зон, без инструкции по обмотке.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/102426/jewish/Laws-for-Donning-Tefillin.htm"
+  },
+  {
+    "id": "04",
+    "name": "Талит",
+    "rule": "Прямоугольник, полосы по сторонам в этом варианте. Цицит на всех четырёх углах, а не вдоль всей кромки.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/530124/jewish/Tallit-The-Jewish-Prayer-Shawl.htm"
+  },
+  {
+    "id": "05",
+    "name": "Мезуза",
+    "rule": "Обычный вход с улицы. Справа для входящего, низ у начала верхней трети. В ашкеназском варианте верх наклонён внутрь помещения. Стрелка показывает направление входа. Для внутренних дверей проверь обычай.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/225405/jewish/Mezuzah-Placement.htm"
+  },
+  {
+    "id": "06",
+    "name": "Свиток Торы",
+    "rule": "Ашкеназский открытый свиток. Два деревянных вала с ручками, между ними пергамент с колонками. На схеме колонки условны. Не выдумывать буквы, не класть на пол.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/339590/jewish/How-Is-the-Torah-Made.htm"
+  },
+  {
+    "id": "07",
+    "name": "Четыре вида",
+    "rule": "Счётная схема до связывания. Один лулав, три ветви мирта, две ивы, один этрог. Первые три вида образуют связку, этрог держат отдельно.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/609564/jewish/The-Lulav-and-Etrog-The-Four-Kinds.htm"
+  },
+  {
+    "id": "08",
+    "name": "Кеара",
+    "rule": "Хабад, вид со стороны участника. Слева сверху яйцо, справа зроа. В центре марор. Ниже слева карпас, справа харосет. Внизу хазерет. Под покрытием три мацы.",
+    "url": "https://www.chabad.org/holidays/passover/pesach_cdo/aid/2877653/jewish/The-Items-On-The-Seder-Plate.htm"
+  },
+  {
+    "id": "09",
+    "name": "Скрижали",
+    "rule": "Две скрижали. Лицевая поверхность каждой квадратная, 6 × 6, толщина 3 тефаха. Никаких округлых верхушек. Текст в схему не включён.",
+    "url": "https://www.chabad.org/therebbe/article_cdo/aid/2539420/jewish/Issues-in-Halachah-II.htm"
+  },
+  {
+    "id": "10",
+    "name": "Кипа",
+    "rule": "Покрывает макушку, повторяет форму головы. Крой, швы и цвет здесь вариант оформления.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/607783/jewish/What-Is-a-Kippah-Yarmulke.htm"
+  },
+  {
+    "id": "11",
+    "name": "Цицит",
+    "rule": "Талит катан с четырьмя углами и кистями. Здесь показана развёртка. У мальчика в обычной одежде оставь нити заметными сбоку.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/530124/jewish/Tallit-The-Jewish-Prayer-Shawl.htm"
+  },
+  {
+    "id": "12",
+    "name": "Сидур",
+    "rule": "Молитвенник. Вариант обложки с проверяемым названием סידור. У ивритского издания корешок справа. Не заполнять страницы имитацией молитвы.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/5489978/jewish/19-Ritual-Items-Found-in-a-Jewish-Home.htm"
+  },
+  {
+    "id": "13",
+    "name": "Хумаш",
+    "rule": "Пятикнижие. Здесь показан возможный комплект из пяти книг с общей подписью חומש. Бывают и однотомные издания.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/5489978/jewish/19-Ritual-Items-Found-in-a-Jewish-Home.htm"
+  },
+  {
+    "id": "14",
+    "name": "Субботние свечи",
+    "rule": "Пример пары отдельных подсвечников с двумя свечами. Количество зависит от обычая семьи. Пламя уместно после зажигания.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/257569/jewish/Shabbat-A-to-Z.htm"
+  },
+  {
+    "id": "15",
+    "name": "Накрытые халы",
+    "rule": "Две целые халы на подносе под общим покрытием перед кидушем. Пунктир показывает скрытые контуры только для сверки.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/257569/jewish/Shabbat-A-to-Z.htm"
+  },
+  {
+    "id": "16",
+    "name": "Бокал для кидуша",
+    "rule": "Бокал с вином или виноградным соком. Здесь вариант на ножке с блюдцем. Не использовать как кубок победителя.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/257569/jewish/Shabbat-A-to-Z.htm"
+  },
+  {
+    "id": "17",
+    "name": "Коробка для цдаки",
+    "rule": "Вариант закрытой коробки с прорезью и подписью צדקה. Монета только для сюжета буднего дня.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/2719201/jewish/Tzedakah-Basics.htm"
+  },
+  {
+    "id": "18",
+    "name": "Еврейский календарь",
+    "rule": "Нисан, ияр, сиван в этом порядке. Пример трёх соседних листов. Для конкретного года сверь обе даты и наличие двух адаров.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/526874/jewish/Months.htm"
+  },
+  {
+    "id": "19",
+    "name": "Шофар",
+    "rule": "Пример изогнутого бараньего рога с узким мундштуком и широким открытым концом.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/3376117/jewish/Shulchan-Aruc"
+  },
+  {
+    "id": "20",
+    "name": "Свиток Эстер",
+    "rule": "Пример Мегилы на одном валике. Бывают и без валика. Отделяй от двухваликовой конструкции свитка Торы.",
+    "url": "https://www.chabad.org/holidays/purim/article_cdo/aid/3689415/jewish/Why-Two-Rollers-for-a-Torah-and-One-for-a-Megillah.htm"
+  },
+  {
+    "id": "21",
+    "name": "Дрейдл",
+    "rule": "Четыре грани и острие. Вариант диаспоры. На каждой грани одна буква из набора נ ג ה ש. Нижняя строка схемы показывает развёртку.",
+    "url": "https://www.chabad.org/holidays/chanukah/article_cdo/aid/597253/jewish/Dreidel-Instructions.htm"
+  },
+  {
+    "id": "22",
+    "name": "Сукка",
+    "rule": "Пример с тремя стенами и открытым входом. Схах из отделённого растительного материала сверху, тени больше, чем солнца. Схема не определяет кошерность постройки.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/609535/jewish/What-Is-a-Sukkah.htm"
+  },
+  {
+    "id": "23",
+    "name": "Маца",
+    "rule": "Вариант ручной круглой шмуры. Тонкий неровный край, ряды проколов. Форма сама по себе не подтверждает статус шмуры.",
+    "url": "https://www.chabad.org/holidays/passover/pesach_cdo/aid/664485/jewish/Shmurah-Matzah.htm"
+  },
+  {
+    "id": "24",
+    "name": "Свеча для Авдалы",
+    "rule": "Пример плетёной свечи. Фитили образуют общее пламя. Отличать от двух отдельных субботних свечей.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/253217/jewish/Havdalah-Blessings-and-Instructions.htm"
+  },
+  {
+    "id": "25",
+    "name": "Благовония для Авдалы",
+    "rule": "Пример ажурной коробочки с гвоздикой. Бесамим можно поместить и в другой подходящий сосуд.",
+    "url": "https://www.chabad.org/library/article_cdo/aid/253217/jewish/Havdalah-Blessings-and-Instructions.htm"
+  }
+]

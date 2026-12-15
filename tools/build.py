@@ -13,7 +13,7 @@ PLUGIN = ROOT / "plugins/jes"
 SKILL = PLUGIN / "skills/jes"
 BASE = "https://rnekhoda.github.io/jes/"
 RAW = "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/"
-WORD = "переплёт"
+WORD = "витраж"
 SEP = "\n## Библиотека\n"
 
 
@@ -33,7 +33,7 @@ def check(ok, err):
 
 
 def rich(text):
-    return re.sub(r'https://[A-Za-z0-9._/#:?=&;-]+',lambda m:'<a href="'+m[0]+'">'+m[0]+'</a>',escape(text))
+    return re.sub(r'https://[A-Za-z0-9._/#:?=%&;-]+',lambda m:'<a href="'+m[0]+'">'+m[0]+'</a>',escape(text))
 
 
 def sources():
@@ -146,6 +146,9 @@ def build():
         content = f'<header><a href="{BASE}catalog.html">JES · Каталог</a> / {version}</header>'
         content += f'<h1>{escape(title[2:])}</h1>'
         content += "\n".join(f"<p>{rich(p).replace(chr(10),'<br>')}</p>" for p in body.split("\n\n"))
+        if key in ("styles","objects","rebbe-review","visual"):
+            dest = "evidence.html" if key=="rebbe-review" else ("#objects" if key=="objects" else "")
+            content += f'<footer><a href="{BASE}visual/{dest}">Открыть атлас и источники JES</a></footer>'
         if key == "ideas":
             content += f'<footer>Контрольное слово для проверки связи — {WORD}.</footer>'
         if key == "de-ai":
@@ -164,11 +167,15 @@ def build():
     check({"brief","goals","ideas","de-ai","visual","images","slides","stickers"}<=
           {m["id"] for m in modules}, "required card missing")
     files.extend(paths)
+    from art import publish
+    extras, supplement = publish(SKILL, version, put, BASE)
+    files.extend(extras)
+    local += supplement
     catalog = f'<header><a href="{BASE}">JES</a> / {version}</header><h1>Каталог JES {version}</h1>'
     catalog += '<p>Выберите нужные для текущего шага методики. Все ссылки ведут на карточки одного выпуска.</p><ol>'
     for m in modules:
         catalog += f'\n<li><a href="{m["url"]}">{escape(m["title"])}</a> — {escape(m["use"])}.</li>'
-    put("catalog.html", page("Каталог",catalog+f'</ol><footer><a href="{BASE}sources/">Sefaria</a> · <a href="{BASE}studio/">Собрать игру</a> · <a href="{BASE}season/">Вечеринка EnerJew</a> · <a href="{BASE}library/">Библиотека</a></footer>' ))
+    put("catalog.html", page("Каталог",catalog+f'</ol><footer><a href="{BASE}visual/">Атлас</a> · <a href="{BASE}visual/evidence.html">Основания</a> · <a href="{BASE}sources/">Sefaria</a> · <a href="{BASE}studio/">Собрать игру</a> · <a href="{BASE}season/">Вечеринка EnerJew</a> · <a href="{BASE}library/">Библиотека</a></footer>' ))
     put("catalog.txt", f"Каталог JES {version}\n\n" + "\n".join(
         f'{m["title"]} — {m["use"]}\n{m["text_url"]}' for m in modules))
     put(f"v/{version}/catalog.txt", read(OUT/"catalog.txt"))
@@ -177,7 +184,7 @@ def build():
         "\n\n".join(f"{title} · {desc}\nhttps://raw.githubusercontent.com/{og['repo']}/templates/mechanics/{key}/SKILL.md"
                     for key, title, desc in og["mechanics"]))
     put("index.json", json.dumps(dict(version=version, catalog=BASE+"catalog.html", modules=modules,
-                                 products={k:BASE+k+"/" for k in ("season","studio","library","sources")},
+                                 products={k:BASE+k+"/" for k in ("season","studio","library","sources","visual")},
                                  sefaria={"index":RAW+"sources/index.txt","verified":RAW+"sources/verified.json","mcp":"https://chat.sefaria.org/mcp"},
                                  registries={k:BASE+"library/"+k+".json" for k in ("components","opengame","education")}),
                                  indent=2, ensure_ascii=False))

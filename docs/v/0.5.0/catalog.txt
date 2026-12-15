@@ -1,0 +1,62 @@
+Каталог JES 0.5.0
+
+JES Sources — Sefaria, поиск, цитаты, комментарии и параллели
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/sources.txt
+JES Rebbe Review — обязательная проверка замысла и результата
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/rebbe-review.txt
+Jewish Visual Identity — еврейская среда и одежда во всех форматах
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/identity.txt
+Character Bible — постоянство героев
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/characters.txt
+Jewish Objects — выбор из 25 предметных схем
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/objects.txt
+Visual QA — просмотр и исправление экспорта
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/visual-qa.txt
+Визуальный стиль — выбор из 34 направлений по задаче и возрасту
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/styles.txt
+Комикс — покадровая история, реплики и выпуск страницы
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/comic.txt
+Видео — движение, монтаж, показ и проверка формата
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/video.txt
+Цифровая студия — выбор реально запускаемого модуля и сборка
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/studio.txt
+OpenGame — механики, данные и рабочие адаптации
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/opengame.txt
+Методы — 165 педагогических навыков и подбор задания
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/methods.txt
+История и медиа — сцены, карта, голос, анимация и экспорт
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/media.txt
+Иврит — слоги, пары, тренировка и подсказки
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/hebrew.txt
+Бриф — сбор задания и проверка условий
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/brief.txt
+Задачи — что можно проверить и как
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/goals.txt
+Разгон — замысел, неожиданный ход и эскиз
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/ideas.txt
+Текст — чтение первоисточника
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/text.txt
+Дискуссия — обсуждение с аргументами
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/discussion.txt
+Игра — правила, пробный ход и разбор
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/game.txt
+Мастерская — предмет с учебным смыслом
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/workshop.txt
+Событие — Шаббат, праздник, лагерь, шаббатон
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/event.txt
+Адаптация — другая группа или условия
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/adapt.txt
+Повторение — самостоятельная попытка и перенос
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/recall.txt
+Экспертиза — готовность к запуску и аудит пособия
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/review.txt
+Редактура — три режима de-ai и Sepia
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/de-ai.txt
+Арт-дирекция — визуальная идея и стиль серии
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/visual.txt
+Презентация — драматургия, слайды и проверка файла
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/slides.txt
+Стикеры — серия реакций и печать
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/stickers.txt
+Изображения — иллюстрации, афиши и мемы
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.5.0/images.txt

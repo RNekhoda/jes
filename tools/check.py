@@ -50,10 +50,12 @@ def verify():
     check(WORD not in catalog.body, "probe should require a second request")
     plain = read(OUT/"catalog.txt")
     check(RAW+"catalog.txt" in online and WORD not in plain and version in plain, "text catalog")
-    docs = [OUT/"index.html", OUT/"catalog.html"]
+    docs = [OUT/"index.html", OUT/"catalog.html", OUT/"visual/index.html", OUT/"visual/evidence.html", OUT/"visual/chair.html"]
+    from check_art import verify_art
+    verify_art(OUT, SKILL, version, online, local)
     with ZipFile(OUT/"JES-plugin.zip") as z:
         check(z.testzip() is None, "corrupt zip")
-        check(len(z.namelist()) == len(index["modules"])+8, "unexpected ZIP entry")
+        check(len(z.namelist()) == len(index["modules"])+8+len(list((SKILL/"visual").glob("*")))+2, "unexpected ZIP entry")
         mcp=json.loads(z.read("mcp.json"))["mcpServers"]["sefaria_texts"]
         check(mcp["url"]==index["sefaria"]["mcp"] and mcp["type"]=="streamable-http","MCP config")
         for name in ("topics.mjs","sources.mjs","verified.json"):

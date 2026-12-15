@@ -1,0 +1,33 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Третий стул · JES</title>
+<style>
+*{box-sizing:border-box}body{max-width:1070px;margin:auto;padding:3vw;background:#fcf1d8;color:#193b47;font:18px/1.35 system-ui,sans-serif}
+nav,section{display:flex;flex-wrap:wrap;gap:15px}nav{justify-content:space-between;font-size:15px}a{color:inherit}h1{font-size:clamp(44px,9vw,100px);line-height:1;letter-spacing:-.06em;margin:.4em 0}figure,aside{width:calc(50% - 8px);border:3px solid;margin:0;background:#fffdf6;box-shadow:4px 4px #193b47}svg{display:block;width:100%;border-bottom:3px solid}figcaption,aside,details{padding:18px}b{font-size:1.16em}p{margin:.5em 0 0}small{padding:3px 6px;background:#fad875;margin-right:10px;font-weight:bold}aside{background:#193b47;color:#fff4d8;border-color:#193b47;align-self:stretch}button{border:none;background:#fad875;color:#193b47;padding:10px 14px;text-align:left;font:inherit;font-weight:bold;cursor:pointer;margin:8px 0 0}button:hover,button[aria-pressed=true]{background:white}button:focus-visible{outline:3px solid #e77943}#ending{display:contents}#ending[hidden]{display:none}details{margin-top:24px;padding-left:0}summary{cursor:pointer}h2{margin:0}footer{margin-top:24px}
+@media(max-width:670px){figure,aside{width:100%}}
+@media print{body{padding:0;font:10pt/1.2 Arial}nav,aside,footer,details{display:none}h1{font-size:24pt;margin:0 0 10pt}section{display:grid;grid-template-columns:1fr 1fr;gap:5pt}figure{width:auto;box-shadow:none;break-inside:avoid;border-width:1pt}svg{height:142pt;border-width:1pt;background:#193b47;print-color-adjust:exact}figcaption{padding:5pt}#ending[hidden]{display:contents}p{margin-top:3pt}}
+</style>
+<nav><a href="./">← Атлас JES</a><span>9–10 лет · Гостеприимство · Перед Шаббатом</span></nav>
+<h1>Третий стул</h1>
+<section>@START@
+<aside><h2>Что сказать Ноаму?</h2><p>Попробуйте оба варианта. Что изменится для гостя?</p>
+<button data-choice="0">«Ноам, вот стул у окна»</button>
+<button data-choice="1">«Ноам, с кем тебе хочется сесть?»</button>
+<p aria-live="polite" id="answer"></p>
+<button id="show">Читать дальше ↓</button></aside>
+<div id="ending">@END@</div></section>
+<details><summary>Для ведущего · 4 минуты</summary>
+<p>До Шаббата покажите первые пять кадров или заранее распечатайте лист и закройте нижние три панели. Пусть каждый предложит фразу, на которую гость сможет ответить по-своему. Поменяйтесь ролями и попробуйте ещё раз.</p>
+<p>Откройте финал. Почему Ноам сам заметил, чего не хватает в городе? Как понять, хочет ли человек сидеть со всеми или немного в стороне? Проверьте, прозвучали ли приглашение и возможность выбора. Принимаются разные ответы.</p></details>
+<footer><button id="restart">К началу ↑</button> <button onclick="window.print()">Печать восьми кадров</button></footer>
+<script>
+const ending=document.getElementById('ending'),answer=document.getElementById('answer'),show=document.getElementById('show');
+const options=document.querySelectorAll('[data-choice]');
+function pick(b){
+ for(const el of options)el.setAttribute('aria-pressed',String(el===b));
+ answer.textContent=b?['Ноам сел у окна. Он хорошо видит город, но почти не слышит разговор. Как узнать, удобно ли ему?','Ноам сам выбрал место. А что вы ответите, если он захочет побыть у окна?'][b.dataset.choice]:'';
+}
+for(const b of options)b.onclick=()=>pick(b);
+ending.hidden=true;
+show.onclick=()=>{ending.hidden=false;show.hidden=true;document.getElementById('p6').scrollIntoView()};
+document.getElementById('restart').onclick=()=>{ending.hidden=true;show.hidden=false;pick(null);window.scrollTo(0,0)};
+</script></html>
