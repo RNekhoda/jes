@@ -1,0 +1,28 @@
+JES 0.7.0 · Гостеприимство, новичок и выбор роли.
+
+У гостя два варианта и возможность отказаться. Пусть ответ меняет следующее предложение. Затем участник сам предлагает роль в изменённых обстоятельствах.
+
+Метод · perspective-taking-designer · Gareth Manning, CC BY-SA 4.0
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/questioning-discussion/perspective-taking-designer/SKILL.md
+
+Перенеси приём в шаг пособия и в проверку. Сопоставь со второй методикой, если задача смешанная.
+
+Для цифровой игры выбери применимые режимы. Свяжи данные и переходы. Для устного варианта перенеси действие без экрана.
+
+https://rnekhoda.github.io/jes/studio/#story · Сценарный движок JES
+
+Покадровый пример · https://rnekhoda.github.io/jes/visual/chair.html
+
+Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+
+Кубическая мастерская · 7–11 · Ячейки ресурсов, собери из блоков место для гостя
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s13.txt
+
+Тёплые комнаты · 7–11 · Комнаты, перенеси нужную вещь соседу
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s19.txt
+
+Лето у окна · 14–18 · Карта воспоминаний, заметить перемену в доме
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s06.txt
+
+Карта улиц · Все · Карта квартала, сопоставить виды
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s10.txt

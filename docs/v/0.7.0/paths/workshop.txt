@@ -1,0 +1,23 @@
+JES 0.7.0 · Практический навык или мастерская.
+
+Показ одного приёма, проба с поддержкой и самостоятельное действие с новым материалом. Результат виден на изделии, викторина его не заменяет.
+
+Метод · practice-problem-sequence-designer · Gareth Manning, CC BY-SA 4.0
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/explicit-instruction/practice-problem-sequence-designer/SKILL.md
+
+Перенеси приём в шаг пособия и в проверку. Сопоставь со второй методикой, если задача смешанная.
+
+Для цифровой игры выбери применимые режимы. Свяжи данные и переходы. Для устного варианта перенеси действие без экрана.
+
+https://rnekhoda.github.io/jes/studio/#memory-cards-2pg · https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/games/memory-cards-2pg
+
+Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+
+Войлок и дерево · Все · Лоток материалов, восстановить этапы
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s12.txt
+
+Мастерская деталей · 7–11 · Лоток деталей, достроить объект по очереди
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s18.txt
+
+Слои бумаги · Все · Листы, собрать события слоями
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s07.txt

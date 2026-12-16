@@ -13,7 +13,7 @@ PLUGIN = ROOT / "plugins/jes"
 SKILL = PLUGIN / "skills/jes"
 BASE = "https://rnekhoda.github.io/jes/"
 RAW = "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/"
-WORD = "камертон"
+WORD = "переплёт"
 SEP = "\n## Библиотека\n"
 
 
@@ -173,12 +173,16 @@ def build():
     extras, supplement = publish(SKILL, version, put, BASE)
     files.extend(extras)
     local += supplement
+    from workflow import publish as build_paths
+    runtime,packs = build_paths(SKILL,OUT,version,BASE,RAW,put)
+    files.extend(runtime)
+    local += packs
     catalog = f'<header><a href="{BASE}">JES</a> / {version}</header><h1>Каталог JES {version}</h1>'
-    catalog += '<p>Выберите нужные для текущего шага методики. Все ссылки ведут на карточки одного выпуска.</p><ol>'
+    catalog += '<p><a href="'+BASE+'screen/">За рамкой · игра и пособие</a> · <a href="'+BASE+'v/'+version+'/use.txt">Подбор по действию</a>. Все ссылки ведут на карточки одного выпуска.</p><ol>'
     for m in modules:
         catalog += f'\n<li><a href="{m["url"]}">{escape(m["title"])}</a> — {escape(m["use"])}.</li>'
     put("catalog.html", page("Каталог",catalog+f'</ol><footer><a href="{BASE}team/">Пример 1 + 2</a> · <a href="{BASE}visual/">Атлас</a> · <a href="{BASE}visual/evidence.html">Основания</a> · <a href="{BASE}sources/">Sefaria</a> · <a href="{BASE}studio/">Собрать игру</a> · <a href="{BASE}season/">Вечеринка EnerJew</a> · <a href="{BASE}library/">Библиотека</a></footer>' ))
-    put("catalog.txt", f"Каталог JES {version}\n\n" + "\n".join(
+    put("catalog.txt", f"Каталог JES {version}\n\nПодбор по действию {RAW}v/{version}/use.txt\nГотовый модуль о скриншоте {BASE}screen/\n\n" + "\n".join(
         f'{m["title"]} — {m["use"]}\n{m["text_url"]}' for m in modules))
     put(f"v/{version}/catalog.txt", read(OUT/"catalog.txt"))
     og = json.loads(read(OUT/"library/opengame.json"))
@@ -186,7 +190,8 @@ def build():
         "\n\n".join(f"{title} · {desc}\nhttps://raw.githubusercontent.com/{og['repo']}/templates/mechanics/{key}/SKILL.md"
                     for key, title, desc in og["mechanics"]))
     put("index.json", json.dumps(dict(version=version, catalog=BASE+"catalog.html", modules=modules,
-                                 products={k:BASE+k+"/" for k in ("season","studio","library","sources","visual","team")},
+                                 workflow={"router":RAW+f"v/{version}/use.txt","manifest":RAW+f"v/{version}/manifest.json"},
+                                 products={k:BASE+k+"/" for k in ("screen","season","studio","library","sources","visual","team")},
                                  sefaria={"index":RAW+"sources/index.txt","verified":RAW+"sources/verified.json","mcp":"https://chat.sefaria.org/mcp"},
                                  registries={k:BASE+"library/"+k+".json" for k in ("components","opengame","education")}),
                                  indent=2, ensure_ascii=False))

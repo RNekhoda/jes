@@ -52,9 +52,9 @@ async function load(){
   return {id,name,cat,info,url:root+'/tree/'+path,extra:extra?root+'/blob/'+path+'/'+(isMechanic?'RIGHTS.md':'provenance.json'):null,extraText:isMechanic?'Права':'Файлы',launch:playable?'../studio/#'+id:null}
  }
  const rank=(a,b)=>Number(!!b.launch)-Number(!!a.launch);
- all={games:o.games.map(([id,n,cat,html,prov,desc])=>entry(id,n,cat,desc||(html?'У автора есть HTML-версия.':'Справочная карточка.')+' '+id,false,prov)).sort(rank),
+ all={games:o.games.map(([id,n,cat,html,prov,desc,ru,summary])=>({...entry(id,n,cat,desc||summary||id,false,prov),tags:[ru,summary]})).sort(rank),
  mechanics:o.mechanics.map(([id,n,desc])=>entry(id,n,'Принцип игры',desc,true,true)).sort(rank),
- edu:e.skills.map(([domain,id,name,path,desc,tags])=>({id,name,cat:e.domains[domain],info:desc||tags.slice(0,4).join(' · '),tags,url:'https://raw.githubusercontent.com/'+e.repo+'/'+path,extra:'ed-license.txt'})),
+ edu:e.skills.map(([domain,id,name,path,desc,tags,summary,related])=>({id,name,cat:e.domains[domain],info:desc||summary||tags.slice(0,4).join(' · '),tags:[...tags,summary,...(related||[])],url:'https://raw.githubusercontent.com/'+e.repo+'/'+path,extra:'ed-license.txt'})),
  components:c.map(([id,name,url,extra,kind,lic,cat,desc])=>({id,name,url,extra,cat,info:desc+' · '+lic,extraText:'Сведения',launch:id==='og'?'../season/':null}))};
  for(const k of Object.keys(tabs)){let b=el('button',tabs[k]+' · '+all[k].length);b.value=k;b.onclick=()=>{location.hash=k;select(k)};$('tabs').append(b)}
  select(location.hash.slice(1));onhashchange=()=>select(location.hash.slice(1));

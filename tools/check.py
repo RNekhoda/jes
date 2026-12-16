@@ -5,6 +5,7 @@ from zipfile import ZipFile
 from urllib.parse import urljoin, urlsplit
 import json
 import re
+import subprocess
 
 
 class Page(HTMLParser):
@@ -58,7 +59,8 @@ def verify():
     verify_art(OUT, SKILL, version, online, local)
     with ZipFile(OUT/"JES-plugin.zip") as z:
         check(z.testzip() is None, "corrupt zip")
-        check(len(z.namelist()) == len(index["modules"])+8+len(list((SKILL/"visual").glob("*")))+2, "unexpected ZIP entry")
+        expected={f.relative_to(PLUGIN).as_posix() for f in PLUGIN.rglob("*") if f.is_file() and f.suffix in (".mjs",".md",".txt",".json",".svg",".psv",".html",".yaml")}
+        check(set(z.namelist())==expected, str(expected.symmetric_difference(z.namelist())))
         mcp=json.loads(z.read("mcp.json"))["mcpServers"]["sefaria_texts"]
         check(mcp["url"]==index["sefaria"]["mcp"] and mcp["type"]=="streamable-http","MCP config")
         for name in ("topics.mjs","sources.mjs","verified.json"):
@@ -111,6 +113,12 @@ def verify():
     ids = {x[0] for x in og["games"] + og["mechanics"]}
     for key in re.findall("studio/#([a-z0-9-]+)",read(OUT/"library/play.txt")):
         check(key in read(OUT/"studio/index.html") and (key=="story" or key in ids),key)
+    with ZipFile(OUT/"screen/kit.zip") as kit:
+        check(set(kit.namelist())=={"index.html","guide.txt"},"screen archive")
+        for fname in kit.namelist():
+            check(kit.read(fname).decode()==(OUT/"screen"/fname).read_text(encoding="utf-8"),fname)
+    subprocess.run(["node","tools/test-workflow.mjs"],cwd=OUT.parent,check=True)
+    subprocess.run(["node","tools/check-export.mjs"],cwd=OUT.parent,check=True)
     print("OK",version,len(docs),"pages + local fallback, routes, probe, copy actions and plugin")
 
 

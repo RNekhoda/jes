@@ -1,0 +1,20 @@
+JES 0.7.0 · Иврит, буквы и различение похожих форм.
+
+Покажи две близкие формы с одним изменением, адресно объясни ошибку и дай новое слово без подсказки. Проверь набор справа налево.
+
+Метод · variation-theory-task-designer · Gareth Manning, CC BY-SA 4.0
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/global-cross-cultural-pedagogies/variation-theory-task-designer/SKILL.md
+
+Перенеси приём в шаг пособия и в проверку. Сопоставь со второй методикой, если задача смешанная.
+
+Для цифровой игры выбери применимые режимы. Свяжи данные и переходы. Для устного варианта перенеси действие без экрана.
+
+https://rnekhoda.github.io/jes/studio/#fix-the-typo · https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/games/fix-the-typo
+
+Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+
+Карта улиц · Все · Карта квартала, сопоставить виды
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s10.txt
+
+Объёмные награды · 7–11 · Лента достижений, отметь действие товарища
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s20.txt

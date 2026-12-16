@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>За рамкой · EnerJew</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f8f6f0;font:18px/1.38 Arial,Helvetica,sans-serif;--ink:#242438;--lime:#D5F16E;--pink:#F6A4D7}
+button{color:inherit;font:inherit;cursor:pointer;border:none;background:none;min-height:44px;font-weight:650}button:focus-visible,summary:focus-visible{outline:4px solid #2e73ed;outline-offset:3px}
+nav,main,footer{width:min(92%,1320px);margin:auto}nav,footer,.status,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{height:11svh;min-height:65px;border-bottom:1px solid #c9c7cd}
+.brand{font-weight:900;font-size:1.35em;letter-spacing:-.06em}.brand:before{content:"";display:inline-block;background:var(--pink);border:2px solid;border-radius:4px;width:.7em;height:.7em;transform:rotate(-12deg);margin-right:.45em}
+nav button{font-size:.87em}#guide{border:1.6px solid;border-radius:30px;padding:4px 18px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,86px);align-items:center;padding:4svh 0;min-height:78svh}
+#shot{position:relative;display:grid;place-items:center;overflow:hidden;border-radius:28px;height:68svh;min-height:370px;background-color:var(--ink);background-image:radial-gradient(#44435e 1.2px,transparent 1.3px);background-size:18px 18px}
+#chat{width:78%;transform:rotate(-3deg);display:grid;gap:9px;animation:open .26s ease-out}
+.bubble{font-size:clamp(19px,2.1vw,36px);padding:.8em .9em;line-height:1.14;border-radius:20px 20px 20px 2px;background:var(--pink);font-weight:bold;box-shadow:0 6px 0 #111120}
+.bubble b,.bubble span,.eyebrow,footer,.label{font-size:14px;letter-spacing:.04em;font-weight:700}
+.bubble b{display:block;margin-bottom:.6em}.bubble span{float:right;padding-top:.45em;margin-left:.45em}
+.before{background:var(--lime);font-size:clamp(17px,1.52vw,25px);border-radius:20px 20px 2px 20px;margin-left:8%}
+.cut{border-top:2px dashed #eeedff;margin-bottom:.65em}.cut:before,.cut:after{content:"";float:left;border:solid var(--lime);border-width:0 3px 3px 0;width:18px;height:18px;transform:translate(6px,-16px)}.cut:after{float:right;transform:scaleX(-1) translate(6px,-16px)}
+.label{position:absolute;background:var(--lime);top:7%;left:6%;transform:rotate(-6deg);padding:6px 11px;text-transform:uppercase}
+#shot .num{position:absolute;bottom:5%;right:6%;color:#eeedff;font-size:14px}
+.eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase}progress{width:120px;height:10px;accent-color:var(--ink)}
+h1{font-size:clamp(30px,min(4.4vw,7.3svh),72px);line-height:1.01;margin:.42em 0;letter-spacing:-.05em;text-wrap:balance}
+p{margin:.75em 0}#note{font-size:clamp(17px,1.55vw,24px);color:#4b485d;text-wrap:pretty}
+#options{display:grid;gap:10px;margin-top:24px}#options button{border:2px solid;border-radius:15px;text-align:left;display:flex;align-items:center;gap:.8em;padding:.7em .85em;background:white;line-height:1.2;font-size:clamp(17px,1.55vw,24px)}
+#options button:before{content:attr(data-key);background:var(--ink);color:#fff;border-radius:50%;font-size:16px;flex-shrink:0;width:30px;line-height:30px;text-align:center}
+#options button:hover,#options button:focus-visible,#options button:only-child,#guide:hover{background:var(--lime)}#options button:disabled{background:#e5e3df;cursor:default}
+footer{border-top:1px solid #c9c7cd;min-height:9svh;color:#57556a}a{color:inherit}
+dialog{background:#fffdfa;color:inherit;width:min(920px,96%);max-height:92svh;padding:0 5%;border:none;border-radius:20px}
+dialog::backdrop{background:#171525ad}dialog .row{background:#fffdfa;position:sticky;top:0;padding:10px 0;border-bottom:1px solid #ccc}
+article{overflow-wrap:anywhere;padding:10px 0 42px}article h2{margin-top:1.45em}article h3{margin:1.6em 0 .4em;border-bottom:2px solid}
+article bdi{font-size:1.36em}article section{border:2px dashed;border-radius:12px;padding:1.5em;margin:1em 0}
+@keyframes open{from{transform:translateY(-15px) rotate(-5deg);opacity:.5}}
+@media(prefers-reduced-motion:reduce){#chat{animation:none}}
+@media(max-height:740px){.label{top:4%}.bubble{font-size:23px}.before{font-size:17px}#options{margin-top:15px}#options button{padding:.58em .72em}}
+@media(max-width:770px){nav,main,footer{width:92%}nav{height:62px;font-size:15px}.row{gap:4px}#guide{padding:3px 10px}main{display:block;padding:18px 0}.brand{font-size:18px}#shot{height:auto;min-height:235px;padding:56px 0 38px;margin-bottom:20px;border-radius:18px}.bubble{font-size:21px}.before{font-size:16px}.label,.bubble b,.bubble span,#shot .num{font-size:12px}#chat{width:86%}h1{font-size:32px}footer{font-size:12px}.eyebrow{font-size:12px}dialog .row{font-size:14px}article{font-size:16px}}
+@media print{body{font-size:11pt}nav,main,footer,dialog .row{display:none}dialog,dialog:not([open]){display:block;position:static;max-height:none;overflow:visible;padding:0;width:auto}article section,article p{break-inside:avoid}h2,h3{break-after:avoid}.printcards{break-before:page}}
+</style>
+<nav><div class="brand">За рамкой</div><div class="row"><button id="restart">↺ Сначала</button><button id="guide">Ведущему</button></div></nav>
+<main><div id="shot"><div class="label" id="tag"></div><div id="chat"></div><div class="num">ENERJEW &nbsp; / &nbsp; ЧАТ КЛУБА</div></div>
+<div aria-live="polite"><div class="eyebrow"><progress id="bar" max="6"></progress><span id="step"></span></div>
+<h1 id="q" tabindex="-1"></h1><p id="note"></p><div id="options"></div></div></main>
+<footer><span>JES &nbsp; / &nbsp; EnerJew</span><span>Все сообщения вымышлены</span></footer>
+<dialog id="manual"><div class="row"><button onclick="window.print()">Печать пособия</button><button onclick="document.getElementById('manual').close()">К игре ×</button></div><article><h2>За рамкой · 45 мин</h2>
+<p>13–16 лет, знакомство с темой не требуется. Будний день. Все истории вымышлены. Не открывайте реальные чаты.</p>
+<p>Ответить на неполное сообщение так, чтобы сохранить достоинство человека и выяснить, что случилось.</p>
+<p>Первую фразу каждого и его ответ в новом деле слушает один и тот же партнёр. Отмечаем, что прозвучало до подсказки. Угаданная развязка и решение большинства в зачёт не идут.</p>
+<p>Выберите один из трёх путей. Время вариантов не складывается.</p>
+<h3>Один экран · 45 мин</h3>
+<p>Есть общий экран. Заранее откройте index.html, при необходимости распакуйте архив. Интернет и телефоны участников не нужны. Экран и один браузер. Сверните пособие перед запуском.</p>
+<p>Первая реплика · «Лёва спрашивает, что происходит. Что бы вы написали в первые десять секунд? Сначала скажите по одному ответу в паре.»</p>
+<p>Выберите точную цитату. Затем решите, переслать снимок в чат или спросить лично. Пересылка оставляет публичный след. В личной ветке только вы знаете объяснение. Сравните, кому в каждом случае нужен ответ.</p>
+<p>00–05 · Покажите обрезанный скрин. Произнесите стартовую реплику. В парах запомните первые ответы.</p>
+<p>05–13 · Разделите цитату и догадку. При ошибке перечитайте скрин, дайте вторую попытку.</p>
+<p>13–24 · Группа выбирает канал и следующий поступок. Дойдите до последствия. Через «Сначала» сравните второй путь. Остановитесь перед новым случаем.</p>
+<p>24–33 · Прочитайте Авот и перепишите реплику. Чем отличается защита Лёвы от обвинения Мики?</p>
+<p>33–41 · Откройте дело о ключе. В парах поменяйтесь ролями. Покажите варианты только после самостоятельных ответов.</p>
+<p>41–45 · Сверьте два признака. По кругу назовите один вопрос, который пригодится завтра.</p>
+<h3>А · Редакция · 45 мин</h3>
+<p>Можно заранее подготовить бумажные полоски. Подходит для параллельной работы. Распечатайте блок «Карточки» по одному на пару. Разрежьте по границам, спрячьте карточки 2 и 3.</p>
+<p>Первая реплика · «У редактора пять слов на заголовок. Какое слово вам придётся доказать?»</p>
+<p>Составьте два заголовка к первой полоске. Подчеркните слова, которых нет в сообщении. Передайте соседям один заголовок. Получив вторую полоску, соседи возвращают заголовок с подчёркнутой догадкой либо подписывают его без изменений. Авторы решают, требуется ли исправление.</p>
+<p>00–05 · Покажите карточку 1. Каждый произносит соседу первый ответ.</p>
+<p>05–13 · Составьте заголовки и обменяйтесь одним из них.</p>
+<p>13–24 · Выдайте карточку 2. Проверьте чужой заголовок. Получив свой, озвучьте исправление и решите, кому его показать.</p>
+<p>24–33 · Прочтите Авот. Придумайте заголовок, который оставляет место ещё одной версии.</p>
+<p>33–41 · Выдайте карточку 3. Каждый сам предлагает вопрос и версию. Напарник отмечает признаки.</p>
+<p>41–45 · Сравните первые и последние ответы. Что вы убрали из заголовка?</p>
+<h3>Б · Живая пауза · 45 мин</h3>
+<p>Нет ни техники, ни печати. Реплики произносит ведущий по памяти. Заранее запомните три коротких сообщения и перевод фразы из Авот.</p>
+<p>Первая реплика · «Послушайте. Мика пишет «Давайте без него. Лёве пока ни слова». Стоит ли мне пересказать это Лёве?»</p>
+<p>В тройках один пересказывает фразу, второй останавливает его словом «пауза» на первой добавленной детали, третий задаёт один вопрос. На вопрос о предыдущем сообщении сразу дайте карточку 2 устно. На вопрос о мотивах скажите «Этого в сообщении нет». Дайте переформулировать и раскройте пропущенную строку всем.</p>
+<p>00–05 · Произнесите первую фразу. В парах каждый говорит, что ответит.</p>
+<p>05–13 · Проведите первый пересказ с правом остановки. Смените роли.</p>
+<p>13–24 · Выслушайте вопросы. Ответьте по правилу, верните пропущенную реплику. Повторите пересказ.</p>
+<p>24–33 · Произнесите перевод Авот. Каждый делает паузу в своём первом ответе и меняет продолжение.</p>
+<p>33–41 · Расскажите случай с ключом. По очереди назовите факт сообщения, версию и вопрос.</p>
+<p>41–45 · Попросите партнёров сравнить попытки. Какой вопрос вернул нас к словам сообщения?</p>
+<h3>Работа с источником</h3>
+<p>Pirkei Avot 1:6 · Torat Emet 357 · 2026-12-16 · <a href="https://www.sefaria.org/Pirkei_Avot.1.6">https://www.sefaria.org/Pirkei_Avot.1.6</a></p>
+<bdi>וֶהֱוֵי דָן אֶת כָּל הָאָדָם לְכַף זְכוּת</bdi>
+<p>Рабочий перевод JES. И суди каждого человека в его пользу.</p>
+<p>Бартенура на Авот 1:6:3, ToratEmet. Когда о человеке мало известно и объяснения равновероятны, есть место благоприятному суждению. Пересказ. <a href="https://www.sefaria.org/Bartenura_on_Pirkei_Avot.1.6.3">https://www.sefaria.org/Bartenura_on_Pirkei_Avot.1.6.3</a></p>
+<p>Шаббат 127б, §2, William Davidson. Работник просит оплату и слышит несколько отказов. Какие причины он мог бы предположить? <a href="https://www.sefaria.org/Shabbat.127b.2">https://www.sefaria.org/Shabbat.127b.2</a></p>
+<p>Torat Emet · CC BY-NC · toratemetfreeware.com</p>
+<p>После второго хода прочтите фразу из Авот на русском. Спросите, какую ещё версию допускает снимок и какой вопрос поможет её проверить. Предложите переписать первую реплику. Если есть реальная угроза, обращайтесь за помощью к доверенному взрослому.</p>
+<p>Для более знающих замените обсуждение внутри отведённых девяти минут параллелью из Шаббата. Где заканчивается терпение и появляется необходимость проверить факт? Сохраните время на самостоятельную пробу.</p>
+<h3>Проверка без подсказки</h3>
+<p>Новый случай. В чате написали «Рома забрал ключ от клуба». Кто-то отвечает «Опять решил всех подставить». Что известно? Назови ещё одну версию. Кому и что ты напишешь? Ответьте друг другу до показа подсказок.</p>
+<p>Ключ для ведущего. «Рома забрал ключ» — содержание сообщения, мотив нам неизвестен. Возможно, его просили открыть зал. «Рома, подскажи, у кого сейчас ключ и как нам попасть в зал?» Возможны другие ответы. Не требуйте поверить в приятную версию.</p>
+<p>Отделить фразу от догадки Называет точные слова и хотя бы один вывод, которого в них нет. В новом деле спросите, где кончается сообщение и начинается вывод. Какие слова ты добавил в уме?</p>
+<p>Первая попытка ____   Финал ____   Самостоятельно / с помощью / пока не получилось / вне наблюдения.</p>
+<p>Проверить версию без обвинения Предлагает возможное другое объяснение и обращается с конкретным нейтральным вопросом к тому, кто может ответить. Выслушайте личную реплику до показа примера. Предложите назвать адресата. Что ты теперь спросишь первым?</p>
+<p>Первая попытка ____   Финал ____   Самостоятельно / с помощью / пока не получилось / вне наблюдения.</p>
+<div class="printcards">
+<h2>Карточки</h2>
+<section>Мика · Давайте без него. Лёве пока ни слова.</section>
+<section>За минуту до этого · Ребята, Лёва будет в кадре, когда снимаем для него сюрприз к шаббатону?</section>
+<section>В чат написали «Рома забрал ключ от клуба». Кто-то ответил «Опять решил всех подставить».</section>
+</div>
+<h3>Как собран материал</h3>
+<p>JES 0.7.0 · assessment-validity-checker · https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/curriculum-assessment/assessment-validity-checker/SKILL.md</p>
+<p>№27 · Пауза в чате · Над розовым сообщением виден край снимка. Возвращаем пропущенную строку над теми же словами. Во втором случае просим найти, где собеседник добавил догадку.</p>
+<p>Режимы JES · word-card-sort + story · https://rnekhoda.github.io/jes/library/play.txt</p></article></dialog>
+<script>
+const modes={'daily-meme-quiz':'Выбор ответа','memory-cards-2pg':'Парные карточки','word-card-sort':'Сортировка','gate-legion':'Развилки с бюджетом','fix-the-typo':'Иврит · различение','story':'Ветвящаяся история'};
+const text=v=>typeof v==='string'&&v.trim().length>0&&v.length<=350;
+function validate(d){
+ if(!d||!Object.hasOwn(modes,d.mode)||!text(d.title)||!Array.isArray(d.items)||!d.items.length||d.items.length>30)throw Error('Проверьте режим, название и число заданий (1–30).');
+ let gate=d.mode==='gate-legion',mem=d.mode==='memory-cards-2pg',story=d.mode==='story';
+ if(mem&&(d.items.length<2||d.items.length>8||new Set(d.items.flat()).size!==d.items.length*2))throw Error('Нужно от двух до восьми пар с разными подписями.');
+ if(gate&&(!Number.isSafeInteger(d.budget)||d.budget<1||d.budget>10000))throw Error('Проверьте начальный бюджет.');
+ d.items.forEach((v,j)=>{
+  let ok=Array.isArray(v)&&text(v[0]);
+  if(mem)ok=ok&&v.length===2&&text(v[1]);
+  else{
+   ok=ok&&v.length===4&&Array.isArray(v[1])&&v[1].length>=2&&v[1].length<=5&&v[1].every(text)&&new Set(v[1]).size===v[1].length&&text(v[3]);
+   if(gate||story)ok=ok&&Array.isArray(v[2])&&v[1].length===v[2].length&&v[2].every(n=>Number.isSafeInteger(n)&&(gate?n>=0&&n<=10000:n===-1||n>j&&n<d.items.length));
+   else ok=ok&&Number.isInteger(v[2])&&v[2]>=0&&v[2]<v[1].length
+  }
+  if(!ok)throw Error('Задание '+(j+1)+' не соответствует образцу. Проверьте варианты и ключ.')
+ });return d
+}
+function attempt(item,choice,assisted=false){
+ const ok=choice===item[2]
+ return {ok,first:ok&&!assisted,message:(ok?assisted?'После подсказки. ':'Верно. ':'Попробуйте ещё. ')+item[3]}
+}
+function nextStep(item,choice){return item[2][choice]}
+// Use Studio's validator, category retry and next-scene logic. Never execute submitted game code.
+
+const flow=[['share','ask'],['correct','delete'],['consent','spoil']]
+function inspectGame(game) {
+  const issues=[]
+  try{
+    validate(game.sort);validate(game.story)
+    const s=game.story.items
+    if(game.sort.mode!=='word-card-sort'||game.story.mode!=='story'||game.sort.items.length!==1||s.length!==3)issues.push('режим')
+    if(JSON.stringify(flow)!==JSON.stringify(game.actions))issues.push('последствия')
+    if(s.some((item,i)=>item[1].length!==2||item[2].some((to,j)=>to!==(i===0?j+1:-1))))issues.push('переходы')
+    if(new Set(s.flatMap(x=>x[1]).map(x=>x.toLowerCase().trim())).size!==6)issues.push('повтор кнопок')
+    const answers=flow.slice(1).flat().map(x=>game.results[x])
+    if(answers.some(s=>!s?.trim())||new Set(answers).size!==4)issues.push('одинаковый итог')
+    if(!Array.isArray(game.final)||game.final.length<2||game.final.some(r=>r.length!==2||r.some(t=>!t.trim()))||
+      [0,1].some(i=>new Set(game.final.map(r=>r[i].trim())).size!==game.final.length))issues.push('обратная связь')
+  }catch(e){issues.push(e.message)}
+  return issues
+}
+function repairGraph(game) {
+  // Restore only the known transitions. Never invent content, evidence or an action label.
+  const g=structuredClone(game)
+  if(JSON.stringify(flow)===JSON.stringify(g.actions)&&Array.isArray(g.story?.items)&&g.story.items.length===3&&
+     g.story.items.every(x=>Array.isArray(x)&&x[1]?.length===2)){
+    g.story.items.forEach((v,i)=>{v[2]=i===0?[1,2]:[-1,-1]})
+  }
+  return g
+}
+function turn(g,state,index){
+  if(index==='reset')return {at:'sort'}
+  const {at}=state
+  if(at==='sort'){
+    const a=attempt(g.sort.items[0],index,state.retry)
+    return a.ok?{at:'channel',first:a.first}:{at:'sort',retry:true}
+  }
+  if(at==='channel'){
+    const scene=nextStep(g.story.items[0],index)
+    return {...state,at:'context',scene,route:g.actions[0][index]}
+  }
+  if(at==='context'){
+    if(nextStep(g.story.items[state.scene],index)!==-1)throw Error('Незавершённое дело')
+    return {...state,at:'impact',result:g.actions[state.scene][index]}
+  }
+  if(at==='impact')return {...state,at:'transfer'}
+  if(at==='transfer')return {...state,at:'choose'}
+  if(at==='choose')return {...state,at:'end',note:g.final[index][1]}
+  throw Error('Начните заново')
+}
+function playThrough(g){
+  const paths=new Set(), views=new Set()
+  for(let wrong of [false,true])for(let i of [0,1])for(let j of [0,1])for(let k=0;k<g.final.length;k++){
+    let s=turn(g,{},'reset')
+    views.add('sort')
+    const key=g.sort.items[0][2]
+    if(wrong){s=turn(g,s,key?0:1);if(!s.retry)throw Error('нет повтора');views.add('retry')}
+    s=turn(g,s,key)
+    if(s.first===wrong)throw Error('попытка')
+    views.add('channel')
+    s=turn(g,s,i);views.add(s.route)
+    s=turn(g,s,j);views.add(s.result)
+    if(flow[i+1][j]!==s.result)throw Error('недоступное действие')
+    s=turn(g,s,0);views.add(s.at)
+    s=turn(g,s,0);views.add(s.at)
+    s=turn(g,s,k);views.add('end'+k)
+    if(s.note!==g.final[k][1]||turn(g,s,'reset').at!=='sort')throw Error('финал')
+    paths.add([wrong,i,j,k].join('/'))
+  }
+  return {runs:paths.size,views:[...views,'guide']}
+}
+const {lesson:L,game:g}={"lesson":{"title":"За рамкой","level":"13–16 лет, знакомство с темой не требуется. Будний день. Все истории вымышлены. Не открывайте реальные чаты.","method":"assessment-validity-checker","methodUse":"Первую фразу каждого и его ответ в новом деле слушает один и тот же партнёр. Отмечаем, что прозвучало до подсказки. Угаданная развязка и решение большинства в зачёт не идут.","style":"27","visualUse":"Над розовым сообщением виден край снимка. Возвращаем пропущенную строку над теми же словами. Во втором случае просим найти, где собеседник добавил догадку.","modes":["word-card-sort","story"],"goal":"Ответить на неполное сообщение так, чтобы сохранить достоинство человека и выяснить, что случилось.","sourceAction":"После второго хода прочтите фразу из Авот на русском. Спросите, какую ещё версию допускает снимок и какой вопрос поможет её проверить. Предложите переписать первую реплику. Если есть реальная угроза, обращайтесь за помощью к доверенному взрослому.","source":{"edition":"Torat Emet 357","ref":"Pirkei Avot 1:6","quote":"וֶהֱוֵי דָן אֶת כָּל הָאָדָם לְכַף זְכוּת","translation":"Рабочий перевод JES. И суди каждого человека в его пользу.","comment":"Бартенура на Авот 1:6:3, ToratEmet. Когда о человеке мало известно и объяснения равновероятны, есть место благоприятному суждению. Пересказ. https://www.sefaria.org/Bartenura_on_Pirkei_Avot.1.6.3","parallel":"Шаббат 127б, §2, William Davidson. Работник просит оплату и слышит несколько отказов. Какие причины он мог бы предположить? https://www.sefaria.org/Shabbat.127b.2","date":"2026-12-16","url":"https://www.sefaria.org/Pirkei_Avot.1.6"},"goals":[{"action":"Отделить фразу от догадки","sign":"Называет точные слова и хотя бы один вывод, которого в них нет.","probe":"В новом деле спросите, где кончается сообщение и начинается вывод.","question":"Какие слова ты добавил в уме?"},{"action":"Проверить версию без обвинения","sign":"Предлагает возможное другое объяснение и обращается с конкретным нейтральным вопросом к тому, кто может ответить.","probe":"Выслушайте личную реплику до показа примера. Предложите назвать адресата.","question":"Что ты теперь спросишь первым?"}],"transfer":"Новый случай. В чате написали «Рома забрал ключ от клуба». Кто-то отвечает «Опять решил всех подставить». Что известно? Назови ещё одну версию. Кому и что ты напишешь? Ответьте друг другу до показа подсказок.","key":"Ключ для ведущего. «Рома забрал ключ» — содержание сообщения, мотив нам неизвестен. Возможно, его просили открыть зал. «Рома, подскажи, у кого сейчас ключ и как нам попасть в зал?» Возможны другие ответы. Не требуйте поверить в приятную версию.","extension":"Для более знающих замените обсуждение внутри отведённых девяти минут параллелью из Шаббата. Где заканчивается терпение и появляется необходимость проверить факт? Сохраните время на самостоятельную пробу.","paths":[{"kind":"Один экран","when":"Есть общий экран. Заранее откройте index.html, при необходимости распакуйте архив. Интернет и телефоны участников не нужны.","equipment":"screen","materials":"Экран и один браузер. Сверните пособие перед запуском.","line":"Лёва спрашивает, что происходит. Что бы вы написали в первые десять секунд? Сначала скажите по одному ответу в паре.","action":"Выберите точную цитату. Затем решите, переслать снимок в чат или спросить лично.","consequence":"Пересылка оставляет публичный след. В личной ветке только вы знаете объяснение. Сравните, кому в каждом случае нужен ответ.","steps":[{"min":5,"text":"Покажите обрезанный скрин. Произнесите стартовую реплику. В парах запомните первые ответы."},{"min":8,"text":"Разделите цитату и догадку. При ошибке перечитайте скрин, дайте вторую попытку."},{"min":11,"text":"Группа выбирает канал и следующий поступок. Дойдите до последствия. Через «Сначала» сравните второй путь. Остановитесь перед новым случаем."},{"min":9,"text":"Прочитайте Авот и перепишите реплику. Чем отличается защита Лёвы от обвинения Мики?"},{"min":8,"text":"Откройте дело о ключе. В парах поменяйтесь ролями. Покажите варианты только после самостоятельных ответов."},{"min":4,"text":"Сверьте два признака. По кругу назовите один вопрос, который пригодится завтра."}]},{"kind":"А · Редакция","when":"Можно заранее подготовить бумажные полоски. Подходит для параллельной работы.","equipment":"paper","materials":"Распечатайте блок «Карточки» по одному на пару. Разрежьте по границам, спрячьте карточки 2 и 3.","line":"У редактора пять слов на заголовок. Какое слово вам придётся доказать?","action":"Составьте два заголовка к первой полоске. Подчеркните слова, которых нет в сообщении. Передайте соседям один заголовок.","consequence":"Получив вторую полоску, соседи возвращают заголовок с подчёркнутой догадкой либо подписывают его без изменений. Авторы решают, требуется ли исправление.","steps":[{"min":5,"text":"Покажите карточку 1. Каждый произносит соседу первый ответ."},{"min":8,"text":"Составьте заголовки и обменяйтесь одним из них."},{"min":11,"text":"Выдайте карточку 2. Проверьте чужой заголовок. Получив свой, озвучьте исправление и решите, кому его показать."},{"min":9,"text":"Прочтите Авот. Придумайте заголовок, который оставляет место ещё одной версии."},{"min":8,"text":"Выдайте карточку 3. Каждый сам предлагает вопрос и версию. Напарник отмечает признаки."},{"min":4,"text":"Сравните первые и последние ответы. Что вы убрали из заголовка?"}]},{"kind":"Б · Живая пауза","when":"Нет ни техники, ни печати. Реплики произносит ведущий по памяти.","equipment":"none","materials":"Заранее запомните три коротких сообщения и перевод фразы из Авот.","line":"Послушайте. Мика пишет «Давайте без него. Лёве пока ни слова». Стоит ли мне пересказать это Лёве?","action":"В тройках один пересказывает фразу, второй останавливает его словом «пауза» на первой добавленной детали, третий задаёт один вопрос.","consequence":"На вопрос о предыдущем сообщении сразу дайте карточку 2 устно. На вопрос о мотивах скажите «Этого в сообщении нет». Дайте переформулировать и раскройте пропущенную строку всем.","steps":[{"min":5,"text":"Произнесите первую фразу. В парах каждый говорит, что ответит."},{"min":8,"text":"Проведите первый пересказ с правом остановки. Смените роли."},{"min":11,"text":"Выслушайте вопросы. Ответьте по правилу, верните пропущенную реплику. Повторите пересказ."},{"min":9,"text":"Произнесите перевод Авот. Каждый делает паузу в своём первом ответе и меняет продолжение."},{"min":8,"text":"Расскажите случай с ключом. По очереди назовите факт сообщения, версию и вопрос."},{"min":4,"text":"Попросите партнёров сравнить попытки. Какой вопрос вернул нас к словам сообщения?"}]}],"cards":["Мика · Давайте без него. Лёве пока ни слова.","За минуту до этого · Ребята, Лёва будет в кадре, когда снимаем для него сюрприз к шаббатону?","В чат написали «Рома забрал ключ от клуба». Кто-то ответил «Опять решил всех подставить»."]},"game":{"sort":{"mode":"word-card-sort","title":"Где цитата?","items":[["Что здесь написано дословно?",["Лёву не зовут на шаббатон.","Лёве пока ни слова."],1,"Сверь каждое слово с розовым фрагментом."]]},"story":{"mode":"story","title":"Кому ответить?","items":[["Что делаем со скрином?",["Перешлю в общий чат. Почему Лёву исключили?","Спрошу Мику лично. Что было строкой выше?"],[1,2],"Выбран адресат."],["Чат уже спорит. Что теперь?",["Исправлю в чате. Про исключение додумал я.","Тихо удалю свой пост."],[-1,-1],"Снимок переслали ещё двоим."],["Что можно сказать другим?",["Спрошу, можно ли сказать, что Лёву ждут.","Сразу расскажу всем про съёмку."],[-1,-1],"Мика ответила лично. Сюрприз ещё в секрете."]]},"actions":[["share","ask"],["correct","delete"],["consent","spoil"]],"results":{"correct":"Двое уже переслали скрин. Как доставить поправку и им?","delete":"Пост исчез. В чужих чатах остались две копии. Что напишешь их получателям?","consent":"Мика согласна подтвердить, что Лёву ждут. Как сказать это, сохранив сюрприз?","spoil":"Лёва прочитал сообщение о съёмке. Как теперь поговорить с Микой?"},"final":[["Рома опять всех подвёл. Зачем забрал ключ?","Слово «опять» добавляет историю. О чём можно спросить, пока ты её не знаешь?"],["Рома, у кого сейчас ключ и как попасть в зал?","Вопрос помогает попасть в зал. Назови ещё одну версию, почему ключ у Ромы."],["Я уверен, его попросили. Всё в порядке.","Добрая версия пока остаётся догадкой. Кто может её подтвердить?"]]}}
+const $=id=>document.getElementById(id)
+let state
+function bubble(person,line,stamp,kind=''){
+ const e=document.createElement('div'),b=document.createElement('b'),t=document.createElement('span')
+ e.className='bubble '+kind;b.textContent=person;t.textContent=stamp;e.append(b,line,t);$('chat').append(e)
+}
+function move(index){
+ let start=!state
+ state=turn(g,state,index)
+ let {at,route,scene,result,retry}=state
+ const key=['sort','channel','context','impact','transfer','choose','end'].indexOf(at)
+ $('bar').value=Math.min(6,key+1)
+ $('step').textContent=key===6?'Финал':'Ход '+(key+1)+' / 6'
+ $('chat').replaceChildren()
+ $('tag').textContent=key<2?'Обрезанный скрин':key<4?'Весь разговор':'Дело № 02'
+ if(key<4){
+  if(key<2){let edge=document.createElement('div');edge.className='cut';$('chat').append(edge)}
+  else bubble('Даня',L.cards[1].split(' · ')[1],'18:41','before')
+  bubble('Мика',L.cards[0].split(' · ')[1],'18:42')
+ }else{
+  bubble('Нина','Рома забрал ключ от клуба.','16:01','before')
+  bubble('Даня','Опять решил всех подставить.','16:02')
+ }
+ let title,body,options
+ if(at==='sort'){
+  const card=g.sort.items[0]
+  title=card[0];body=retry?card[3]:'В чате спорят, кого позвали на шаббатон. У нас только кусок переписки.';options=card[1]
+ }else if(at==='channel'){
+  title=g.story.items[0][0];body=(state.first?'Точно. ':'Теперь точно. ')+'Лёва спрашивает, что происходит. Кто должен увидеть твой ответ?';options=g.story.items[0][1]
+ }else if(at==='context'){
+  const row=g.story.items[scene];title=row[0];body=row[3];options=row[1]
+ }else if(at==='impact'){
+  title=route==='share'?'По ту сторону пересылки':'В личной переписке'
+  body=g.results[result]+' «И суди каждого человека в его пользу» (Авот 1:6). Как изменится твой первый ответ?';options=['Другое дело →']
+ }else if(at==='transfer'){
+  title='Как ответишь теперь?';body='Сначала каждый сам. Что здесь известно? Что ещё могло произойти? Скажи напарнику, кому и что ты напишешь.';options=['Ответили. Сравнить версии →']
+ }else if(at==='choose'){
+  title='Что ближе к твоей фразе?';body='Сравните со своим ответом. Можно обсудить любой пример.';options=g.final.map(r=>r[0])
+ }else{
+  title='За пределами кадра';body=state.note+' Что ты теперь спросишь первым?';options=['Начать заново']
+ }
+ $('q').textContent=title;$('note').textContent=body
+ const area=$('options');area.replaceChildren()
+ options.forEach((v,i)=>{
+  const b=document.createElement('button');b.textContent=v;b.dataset.key=options.length===1?'→':String(i+1)
+  b.disabled=at==='sort'&&retry&&i!==g.sort.items[0][2]
+  b.onclick=()=>move(at==='end'?'reset':i);area.append(b)
+ })
+ if(!start)$('q').focus({preventScroll:true})
+}
+$('restart').onclick=()=>move('reset')
+$('guide').onclick=()=>$('manual').showModal()
+move('reset')
+</script></html>

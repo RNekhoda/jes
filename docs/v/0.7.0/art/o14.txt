@@ -1,0 +1,5 @@
+14 · Субботние свечи
+Пример пары отдельных подсвечников с двумя свечами. Количество зависит от обычая семьи. Пламя уместно после зажигания.
+https://rnekhoda.github.io/jes/v/0.7.0/art/o14.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/o14.svg.txt
+https://www.chabad.org/library/article_cdo/aid/257569/jewish/Shabbat-A-to-Z.htm

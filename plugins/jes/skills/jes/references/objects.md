@@ -6,4 +6,4 @@
 
 Храмовая менора строго по Рамбаму. Центральный ствол и три прямые диагонали с каждой стороны, семь ламп в ряд. Дуги исправляй. Ханукия отдельно. Обе скрижали с квадратной лицевой поверхностью и прямым верхом.
 
-Открой текст и схему по номеру вместо 01 в https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/o01.txt и https://rnekhoda.github.io/jes/v/0.6.0/art/o01.svg . В комплекте см. visual/o01.txt и visual/o01.svg.
+Открой текст и схему по номеру вместо 01 в https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/o01.txt и https://rnekhoda.github.io/jes/v/0.7.0/art/o01.svg . В комплекте см. visual/o01.txt и visual/o01.svg.

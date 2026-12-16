@@ -38,6 +38,13 @@
     "adaptive",
     "tutoring",
     "cognitive-tutor"
+   ],
+   "Generate a cascading hint sequence for a problem type, revealing progressively without giving answers. Use when designing tutoring dialogues or scaffolded worksheets.",
+   [
+    "intelligent-tutoring-dialogue-designer",
+    "productive-failure-desirable-difficulty-designer",
+    "worked-example-fading-designer",
+    "formative-assessment-loop-designer"
    ]
   ],
   [
@@ -56,6 +63,12 @@
     "group-work",
     "AI-facilitation",
     "regulation"
+   ],
+   "Design AI-supported collaborative tasks that structure group interaction and address participation problems. Use when students struggle to collaborate effectively on group tasks.",
+   [
+    "intelligent-tutoring-dialogue-designer",
+    "ai-feedback-design-principles",
+    "metacognitive-monitoring-ai-contexts"
    ]
   ],
   [
@@ -73,6 +86,14 @@
     "Hattie",
     "LLM",
     "automated-feedback"
+   ],
+   "Audit and redesign AI-generated feedback for pedagogical quality, timing, and learning impact. Use when building or reviewing automated feedback in digital learning tools.",
+   [
+    "adaptive-hint-sequence-designer",
+    "formative-assessment-loop-designer",
+    "intelligent-tutoring-dialogue-designer",
+    "self-explanation-prompt-designer",
+    "technological-pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -90,6 +111,14 @@
     "mastery",
     "ITS",
     "adaptive"
+   ],
+   "Map knowledge components and skill hierarchies for a cognitive tutoring system or adaptive learning platform. Use when designing intelligent tutoring software or skill-based mastery systems.",
+   [
+    "adaptive-hint-sequence-designer",
+    "intelligent-tutoring-dialogue-designer",
+    "formative-assessment-loop-designer",
+    "worked-example-to-problem-solving-transition-designer",
+    "technological-pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -107,6 +136,13 @@
     "Renkl",
     "self-explanation",
     "multimedia"
+   ],
+   "Create an interactive digital worked example sequence with fading for online or blended delivery. Use when building e-learning modules, LMS content, or app-based instruction.",
+   [
+    "adaptive-hint-sequence-designer",
+    "erroneous-example-designer",
+    "worked-example-to-problem-solving-transition-designer",
+    "cognitive-load-analyser"
    ]
   ],
   [
@@ -122,6 +158,13 @@
     "worked-examples",
     "misconceptions",
     "self-explanation"
+   ],
+   "Design deliberately flawed examples that develop error-detection skills and deepen understanding. Use when students make characteristic errors and need practice spotting mistakes.",
+   [
+    "adaptive-hint-sequence-designer",
+    "worked-example-fading-designer",
+    "self-explanation-prompt-designer",
+    "diagnostic-question-generator"
    ]
   ],
   [
@@ -139,6 +182,13 @@
     "VanLehn",
     "inner-loop",
     "outer-loop"
+   ],
+   "Design an adaptive assessment loop where each student response triggers the next instructional move. Use when building technology-enhanced formative assessment cycles.",
+   [
+    "adaptive-hint-sequence-designer",
+    "ai-feedback-design-principles",
+    "learning-analytics-interpretation-guide",
+    "cognitive-tutoring-architecture-designer"
    ]
   ],
   [
@@ -157,6 +207,12 @@
     "retention",
     "memory",
     "algorithm"
+   ],
+   "Explain and configure individual spacing algorithms using student performance data and forgetting curves. Use when personalising retention schedules in adaptive learning platforms.",
+   [
+    "adaptive-hint-sequence-designer",
+    "formative-assessment-loop-designer",
+    "retrieval-practice-designer"
    ]
   ],
   [
@@ -175,6 +231,13 @@
     "Chi",
     "ICAP",
     "mixed-initiative"
+   ],
+   "Script a multi-turn tutoring dialogue with branching responses for anticipated student difficulties. Use when designing AI tutors, chatbot interactions, or structured one-to-one support scripts.",
+   [
+    "adaptive-hint-sequence-designer",
+    "self-explanation-prompt-designer",
+    "ai-feedback-design-principles",
+    "cognitive-tutoring-architecture-designer"
    ]
   ],
   [
@@ -192,6 +255,13 @@
     "data-literacy",
     "assessment",
     "interpretation"
+   ],
+   "Interpret learning analytics data and translate dashboard findings into actionable teaching decisions. Use when reviewing LMS data, quiz patterns, or engagement metrics.",
+   [
+    "formative-assessment-loop-designer",
+    "ai-feedback-design-principles",
+    "retrieval-practice-designer",
+    "diagnostic-question-designer"
    ]
   ],
   [
@@ -209,6 +279,15 @@
     "Winne",
     "Thiede",
     "calibration"
+   ],
+   "Design metacognitive checkpoints that prevent AI-assisted learning from bypassing genuine understanding. Use when students use AI tools and may overestimate their own comprehension.",
+   [
+    "self-explanation-prompt-designer",
+    "ai-feedback-design-principles",
+    "productive-failure-desirable-difficulty-designer",
+    "formative-assessment-loop-designer",
+    "ai-learning-boundary-mapper",
+    "ai-output-critical-audit-designer"
    ]
   ],
   [
@@ -226,6 +305,13 @@
     "generation",
     "consolidation",
     "cognitive-offloading"
+   ],
+   "Redesign a direct instruction sequence to include productive struggle before the explanation phase. Use when teaching concepts that benefit from failure-first approaches.",
+   [
+    "adaptive-hint-sequence-designer",
+    "worked-example-to-problem-solving-transition-designer",
+    "self-explanation-prompt-designer",
+    "intelligent-tutoring-dialogue-designer"
    ]
   ],
   [
@@ -242,6 +328,13 @@
     "comprehension",
     "deep-learning",
     "generation"
+   ],
+   "Create self-explanation prompts that deepen understanding of worked examples, texts, or diagrams. Use when students read material passively without engaging with underlying principles.",
+   [
+    "digital-worked-example-sequence",
+    "adaptive-hint-sequence-designer",
+    "intelligent-tutoring-dialogue-designer",
+    "metacognitive-monitoring-ai-contexts"
    ]
   ],
   [
@@ -259,6 +352,13 @@
     "transition",
     "scaffolding",
     "cognitive-load"
+   ],
+   "Design the transition from worked examples to independent problem-solving using expertise-reversal principles. Use when students follow examples but cannot solve problems alone.",
+   [
+    "digital-worked-example-sequence",
+    "adaptive-hint-sequence-designer",
+    "cognitive-tutoring-architecture-designer",
+    "productive-failure-desirable-difficulty-designer"
    ]
   ],
   [
@@ -275,6 +375,12 @@
     "metacognition",
     "Dunning-Kruger",
     "domain-knowledge"
+   ],
+   "Design a Funhouse Mirror activity where students use their own domain expertise to detect AI distortions, omissions, and overconfidence. Use when students know a subject well enough to evaluate AI claims about it.",
+   [
+    "metacognitive-monitoring-ai-contexts",
+    "ai-output-critical-audit-designer",
+    "pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -291,6 +397,12 @@
     "lateral-reading",
     "AI-citations",
     "verification"
+   ],
+   "Design a fact-checking protocol for AI-generated text, extending SIFT with AI-specific adaptations for hallucination detection. Use when students need to verify AI claims and citations.",
+   [
+    "source-credibility-evaluation-protocol",
+    "ai-output-critical-audit-designer",
+    "media-literacy-deconstruction-protocol"
    ]
   ],
   [
@@ -307,6 +419,12 @@
     "tool-selection",
     "learning-objectives",
     "AI-boundaries"
+   ],
+   "Map which elements of an assignment benefit from AI assistance vs. which AI use undermines. Use when redesigning tasks for AI-age classrooms or setting defensible AI use policies for specific assignments.",
+   [
+    "metacognitive-monitoring-ai-contexts",
+    "backwards-design-unit-planner",
+    "assessment-validity-checker"
    ]
   ],
   [
@@ -324,6 +442,13 @@
     "AI-output",
     "hallucination",
     "epistemic"
+   ],
+   "Design a structured protocol for auditing AI-generated text against Ennis's six CT standards. Use when students need to critically evaluate AI output in any subject.",
+   [
+    "critical-thinking-task-designer",
+    "source-credibility-evaluation-protocol",
+    "elaborative-interrogation-generator",
+    "ai-hallucination-fact-check-protocol"
    ]
   ],
   [
@@ -340,6 +465,12 @@
     "critical-thinking",
     "multi-round",
     "capitulation"
+   ],
+   "Design a multi-round questioning sequence for interrogating AI chatbot answers, tracking how responses shift and distinguishing genuine updates from sycophantic capitulation. Use when teaching students to probe AI critically.",
+   [
+    "socratic-questioning-sequence-generator",
+    "ai-output-critical-audit-designer",
+    "critical-thinking-task-designer"
    ]
   ],
   [
@@ -356,6 +487,12 @@
     "Willingham",
     "domain-specificity",
     "AI-reliability"
+   ],
+   "Design a sequence where students compare AI's handling of the same question across disciplines, developing a mental model of where AI is reliable vs. distorting based on knowledge type.",
+   [
+    "kud-knowledge-type-mapper",
+    "curriculum-knowledge-architecture-designer",
+    "ai-output-critical-audit-designer"
    ]
   ],
   [
@@ -372,6 +509,12 @@
     "AI-use",
     "context",
     "constraints"
+   ],
+   "Design a learning sequence teaching prompt quality — comparing vague vs. refined prompts to show why specificity and context transform AI output. Use when students use AI without understanding why output quality varies.",
+   [
+    "ai-output-critical-audit-designer",
+    "metacognitive-monitoring-ai-contexts",
+    "explicit-instruction-sequence-builder"
    ]
   ],
   [
@@ -386,6 +529,12 @@
     "statutory-compliance",
     "curriculum-alignment",
     "gap-analysis"
+   ],
+   "Takes a curriculum framework and a statutory or accreditation requirement list; produces a coverage table, gap summary, and CSV showing which framework content covers each requirement and where gaps exist.",
+   [
+    "curriculum-crosswalk",
+    "developmental-band-translator",
+    "scope-and-sequence-designer"
    ]
   ],
   [
@@ -402,6 +551,14 @@
     "Porter-content-analysis",
     "PLC",
     "source-voice-preservation"
+   ],
+   "Compares two or more band-tagged frameworks and produces a framework-neutral topic matrix showing coverage and gaps across all inputs, plus an optional reference-centric PLC crosswalk document when a reference framework is supplied.",
+   [
+    "developmental-band-translator",
+    "learning-progression-builder",
+    "scope-and-sequence-designer",
+    "curriculum-knowledge-architecture-designer",
+    "gap-analysis-from-student-work"
    ]
   ],
   [
@@ -419,6 +576,14 @@
     "Vygotsky",
     "ZPD",
     "framework-translation"
+   ],
+   "Tags harness-decomposed curriculum items (KUDs, LTs, criteria) with a school's developmental band metadata while preserving source voice and labels. Supply the band schema; the skill derives mapping rules from it.",
+   [
+    "curriculum-crosswalk",
+    "kud-knowledge-type-mapper",
+    "learning-progression-builder",
+    "competency-framework-translator",
+    "scope-and-sequence-designer"
    ]
   ],
   [
@@ -436,6 +601,16 @@
     "progression",
     "assessment-design",
     "competency-based"
+   ],
+   "Authors or reviews Know/Understand/Do charts for competency-based learning targets across developmental bands. Handles seven input types from raw curriculum documents to existing LT sets. Routes to upstream skills when stronger inputs are available.",
+   [
+    "learning-target-authoring-guide",
+    "developmental-band-translator",
+    "curriculum-crosswalk",
+    "coherent-rubric-logic-builder",
+    "criterion-referenced-rubric-generator",
+    "learning-progression-builder",
+    "competency-unpacker"
    ]
   ],
   [
@@ -450,6 +625,15 @@
     "assessment-design",
     "quality-assurance",
     "measurement"
+   ],
+   "Audit a proposed assessment for construct validity, reliability, and alignment to learning objectives. Use when reviewing or quality-assuring assessments before deployment.",
+   [
+    "criterion-referenced-rubric-generator",
+    "formative-assessment-technique-selector",
+    "competency-unpacker",
+    "backwards-design-unit-planner",
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper"
    ]
   ],
   [
@@ -464,6 +648,17 @@
     "unit-planning",
     "curriculum",
     "alignment"
+   ],
+   "Plan a unit using backwards design from desired outcomes through assessment evidence to learning activities. Use when starting a new unit or redesigning an existing one from standards.",
+   [
+    "competency-unpacker",
+    "criterion-referenced-rubric-generator",
+    "formative-assessment-technique-selector",
+    "explicit-instruction-sequence-builder",
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper",
+    "critical-thinking-task-designer",
+    "scope-and-sequence-designer"
    ]
   ],
   [
@@ -478,6 +673,16 @@
     "success-criteria",
     "unpacking",
     "curriculum"
+   ],
+   "Unpack a broad standard or competency descriptor into specific, assessable success criteria and sub-skills. Use when interpreting curriculum standards or writing learning objectives.",
+   [
+    "backwards-design-unit-planner",
+    "criterion-referenced-rubric-generator",
+    "learning-progression-builder",
+    "formative-assessment-technique-selector",
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper",
+    "scope-and-sequence-designer"
    ]
   ],
   [
@@ -492,6 +697,14 @@
     "criteria",
     "descriptive-language",
     "formative-assessment"
+   ],
+   "Generate a criterion-referenced rubric with descriptive performance levels for a task or objective. Use for marking guides and general curriculum contexts. For Manning programmes where Competent = success, use coherent-rubric-logic-builder instead.",
+   [
+    "competency-unpacker",
+    "backwards-design-unit-planner",
+    "gap-analysis-from-student-work",
+    "feedback-quality-analyser",
+    "kud-knowledge-type-mapper"
    ]
   ],
   [
@@ -510,6 +723,13 @@
     "dispositional",
     "mixed-architecture",
     "AI-tutoring"
+   ],
+   "Map the epistemic structure of a subject to determine knowledge types and inform curriculum sequencing. Use when designing courses, restructuring programmes, or analysing knowledge architecture.",
+   [
+    "learning-target-authoring-guide",
+    "competency-framework-mapper",
+    "scope-and-sequence-designer",
+    "d2r-project-cycle-designer"
    ]
   ],
   [
@@ -524,6 +744,13 @@
     "inclusion",
     "SEND",
     "adaptation"
+   ],
+   "Adapt a classroom task for specific learner needs while preserving the core learning objective intact. Use when differentiating for SEND, EAL, gifted, ADHD, dyslexia, or anxiety.",
+   [
+    "scaffolded-task-modifier",
+    "cognitive-load-analyser",
+    "formative-assessment-technique-selector",
+    "practice-problem-sequence-designer"
    ]
   ],
   [
@@ -542,6 +769,14 @@
     "Bailin",
     "Willingham",
     "domain-specific"
+   ],
+   "Design discipline-specific critical thinking tasks grounded in knowledge-contingent reasoning rather than generic skills. Use when embedding higher-order thinking into subject content.",
+   [
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper",
+    "coherent-rubric-logic-builder",
+    "learning-target-authoring-guide",
+    "ai-output-critical-audit-designer"
    ]
   ],
   [
@@ -556,6 +791,14 @@
     "AfL",
     "feedback",
     "responsive-teaching"
+   ],
+   "Select the right formative assessment technique for a specific learning moment, purpose, and age group. Use when choosing how to check understanding during, between, or after lessons.",
+   [
+    "hinge-question-designer",
+    "checking-for-understanding-protocol-designer",
+    "exit-ticket-designer",
+    "explicit-instruction-sequence-builder",
+    "kud-knowledge-type-mapper"
    ]
   ],
   [
@@ -570,6 +813,14 @@
     "formative-assessment",
     "feedback",
     "diagnostic"
+   ],
+   "Analyse student work against criteria to identify specific gaps between current performance and learning objectives. Use when reviewing submissions, planning feedback, or diagnosing learning needs.",
+   [
+    "feedback-quality-analyser",
+    "criterion-referenced-rubric-generator",
+    "error-analysis-protocol",
+    "practice-problem-sequence-designer",
+    "kud-knowledge-type-mapper"
    ]
   ],
   [
@@ -589,6 +840,14 @@
     "horizontal",
     "dispositional",
     "backwards-design"
+   ],
+   "Classify curriculum content into Know, Understand, and Do categories to align teaching and assessment approaches. Use when planning units, writing objectives, or selecting assessment methods.",
+   [
+    "curriculum-knowledge-architecture-designer",
+    "learning-target-authoring-guide",
+    "coherent-rubric-logic-builder",
+    "dispositional-knowledge-assessment-designer",
+    "developmental-band-system-designer"
    ]
   ],
   [
@@ -603,6 +862,15 @@
     "prerequisites",
     "diagnostic",
     "curriculum-mapping"
+   ],
+   "Build a learning progression showing prerequisite-to-mastery steps for a target skill or understanding. Use when sequencing content, designing diagnostics, or mapping prerequisite gaps.",
+   [
+    "competency-unpacker",
+    "formative-assessment-technique-selector",
+    "practice-problem-sequence-designer",
+    "backwards-design-unit-planner",
+    "curriculum-knowledge-architecture-designer",
+    "scope-and-sequence-designer"
    ]
   ],
   [
@@ -618,6 +886,16 @@
     "driving-question",
     "authentic-assessment",
     "milestones"
+   ],
+   "Design a project-based learning brief with a driving question, milestones, and assessment criteria. Use when planning PBL units, inquiry projects, or extended investigations.",
+   [
+    "backwards-design-unit-planner",
+    "competency-unpacker",
+    "criterion-referenced-rubric-generator",
+    "differentiation-adapter",
+    "scaffolded-task-modifier",
+    "curriculum-knowledge-architecture-designer",
+    "critical-thinking-task-designer"
    ]
   ],
   [
@@ -637,6 +915,18 @@
     "knowledge-types",
     "prerequisite-sequencing",
     "KUD-charts"
+   ],
+   "Design a scope and sequence showing vertical and horizontal curriculum coherence across a programme or year. Use when building new programmes, restructuring subjects, or ensuring progression.",
+   [
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper",
+    "kud-chart-author",
+    "learning-target-authoring-guide",
+    "developmental-band-system-designer",
+    "backwards-design-unit-planner",
+    "competency-unpacker",
+    "learning-progression-builder",
+    "gap-analysis-from-student-work"
    ]
   ],
   [
@@ -651,6 +941,13 @@
     "EAL",
     "discourse-markers",
     "scaffolding"
+   ],
+   "Generate tiered sentence frames for academic tasks that scaffold language production across proficiency levels. Use when EAL students need structured language support for classroom discourse.",
+   [
+    "language-demand-analyser",
+    "scaffolded-task-modifier",
+    "vocabulary-tiering-tool",
+    "disciplinary-writing-scaffold"
    ]
   ],
   [
@@ -665,6 +962,13 @@
     "BICS-CALP",
     "scaffolding",
     "academic-language"
+   ],
+   "Analyse the language demands of a classroom task to identify barriers for EAL and multilingual learners. Use when adapting tasks, planning support, or assessing linguistic accessibility.",
+   [
+    "vocabulary-tiering-tool",
+    "scaffolded-task-modifier",
+    "academic-language-sentence-frame-generator",
+    "cognitive-load-analyser"
    ]
   ],
   [
@@ -679,6 +983,13 @@
     "differentiation",
     "cognitive-demand",
     "task-modification"
+   ],
+   "Modify a classroom task with language scaffolds that preserve cognitive demand for EAL learners. Use when adapting existing tasks for students at different English proficiency levels.",
+   [
+    "language-demand-analyser",
+    "vocabulary-tiering-tool",
+    "academic-language-sentence-frame-generator",
+    "cognitive-load-analyser"
    ]
   ],
   [
@@ -693,6 +1004,13 @@
     "EAL",
     "lesson-planning",
     "content-language-integration"
+   ],
+   "Modify a lesson plan using SIOP sheltered instruction principles to support language learners across all four skills. Use when planning lessons for classes that include EAL students.",
+   [
+    "language-demand-analyser",
+    "vocabulary-tiering-tool",
+    "scaffolded-task-modifier",
+    "academic-language-sentence-frame-generator"
    ]
   ],
   [
@@ -708,6 +1026,13 @@
     "academic-language",
     "EAL",
     "word-teaching"
+   ],
+   "Tier vocabulary from a text or topic into everyday, academic, and technical categories with teaching priorities. Use when pre-teaching vocabulary or identifying language barriers in a text.",
+   [
+    "language-demand-analyser",
+    "scaffolded-task-modifier",
+    "text-complexity-analyser",
+    "academic-language-sentence-frame-generator"
    ]
   ],
   [
@@ -724,6 +1049,13 @@
     "classroom-environment",
     "nature",
     "wellbeing"
+   ],
+   "Redesign a learning space using biophilic design principles to improve focus, calm, and wellbeing. Use when classroom environment contributes to restlessness, poor attention, or stress.",
+   [
+    "outdoor-learning-sequence-designer",
+    "flow-state-condition-designer",
+    "belonging-classroom-culture-designer",
+    "ecological-inquiry-anchor-designer"
    ]
   ],
   [
@@ -740,6 +1072,14 @@
     "environmental-education",
     "inquiry",
     "stewardship"
+   ],
+   "Design an inquiry sequence anchored in a local ecosystem that embeds science or geography curriculum content. Use when teaching through local living systems like gardens, ponds, or hedgerows.",
+   [
+    "outdoor-learning-sequence-designer",
+    "place-based-inquiry-anchor",
+    "phenomenon-based-unit-anchor",
+    "biophilic-learning-environment-designer",
+    "critical-thinking-task-designer"
    ]
   ],
   [
@@ -755,6 +1095,13 @@
     "Dewey",
     "reflection",
     "direct-experience"
+   ],
+   "Structure a direct experience into a full learning cycle with concrete experience, reflection, and conceptual transfer. Use when planning field trips, simulations, or practical tasks.",
+   [
+    "service-learning-project-designer",
+    "outdoor-learning-sequence-designer",
+    "reflective-practice-prompt-generator",
+    "agency-scaffold-generator"
    ]
   ],
   [
@@ -771,6 +1118,13 @@
     "integrated-curriculum",
     "real-world",
     "PBL"
+   ],
+   "Map curriculum connections across multiple subjects for a real-world problem or authentic context. Use when planning cross-curricular projects or connecting content to real issues.",
+   [
+    "phenomenon-based-unit-anchor",
+    "project-brief-designer",
+    "service-learning-project-designer",
+    "ecological-inquiry-anchor-designer"
    ]
   ],
   [
@@ -787,6 +1141,13 @@
     "fieldwork",
     "nature",
     "experiential"
+   ],
+   "Design a structured outdoor learning sequence embedding curriculum objectives in an available outdoor space. Use when planning lessons in school grounds, parks, or local natural environments.",
+   [
+    "ecological-inquiry-anchor-designer",
+    "place-based-inquiry-anchor",
+    "biophilic-learning-environment-designer",
+    "awe-wonder-experience-designer"
    ]
   ],
   [
@@ -803,6 +1164,13 @@
     "experiential",
     "reflection",
     "social-responsibility"
+   ],
+   "Design a service-learning project connecting genuine community need with embedded curriculum learning. Use when planning community projects, civic engagement, or social action units.",
+   [
+    "experiential-learning-cycle-designer",
+    "interdisciplinary-real-world-connection-mapper",
+    "ubuntu-collective-knowledge-task-designer",
+    "agency-scaffold-generator"
    ]
   ],
   [
@@ -817,6 +1185,13 @@
     "questioning",
     "cold-calling",
     "feedback"
+   ],
+   "Design a checking-for-understanding protocol with specific techniques for each lesson stage. Use when planning systematic comprehension checks during explicit or direct instruction.",
+   [
+    "explicit-instruction-sequence-builder",
+    "hinge-question-designer",
+    "formative-assessment-technique-selector",
+    "retrieval-practice-generator"
    ]
   ],
   [
@@ -831,6 +1206,14 @@
     "modelling",
     "direct-instruction",
     "scaffolding"
+   ],
+   "Build a complete explicit instruction sequence from teacher modelling through guided practice to independent work. Use when teaching new skills, procedures, or concepts through direct instruction.",
+   [
+    "checking-for-understanding-protocol-designer",
+    "worked-example-fading-designer",
+    "think-aloud-script-generator",
+    "practice-problem-sequence-designer",
+    "pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -845,6 +1228,13 @@
     "prior-knowledge",
     "advance-organiser",
     "lesson-planning"
+   ],
+   "Design a lesson opening that activates prior knowledge and connects previous learning to today's content. Use when planning lesson starters, retrieval openers, or advance organisers.",
+   [
+    "retrieval-practice-generator",
+    "explicit-instruction-sequence-builder",
+    "spaced-practice-scheduler",
+    "checking-for-understanding-protocol-designer"
    ]
   ],
   [
@@ -859,6 +1249,13 @@
     "scaffolding",
     "variability",
     "desirable-difficulty"
+   ],
+   "Generate a scaffolded sequence of practice problems with graduated difficulty and strategic variability. Use when creating worksheets, homework sets, or independent practice materials.",
+   [
+    "explicit-instruction-sequence-builder",
+    "worked-example-fading-designer",
+    "interleaving-unit-planner",
+    "cognitive-load-analyser"
    ]
   ],
   [
@@ -873,6 +1270,15 @@
     "expert-thinking",
     "cognitive-apprenticeship",
     "comprehension"
+   ],
+   "Script a teacher think-aloud demonstrating expert reasoning processes for a specific task. Use when modelling problem-solving, writing, reading comprehension, or analytical processes.",
+   [
+    "explicit-instruction-sequence-builder",
+    "worked-example-fading-designer",
+    "metacognitive-prompt-library",
+    "reading-comprehension-strategy-selector",
+    "pedagogical-content-knowledge-developer",
+    "critical-thinking-task-designer"
    ]
   ],
   [
@@ -889,6 +1295,14 @@
     "bar-model",
     "concreteness-fading",
     "mathematics"
+   ],
+   "Design a Concrete-Pictorial-Abstract learning sequence for a mathematical concept using manipulatives. Use when teaching maths through Singapore method or when students struggle with abstraction.",
+   [
+    "variation-theory-task-designer",
+    "worked-example-fading-designer",
+    "explicit-instruction-sequence-builder",
+    "diagnostic-question-generator",
+    "pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -905,6 +1319,13 @@
     "validity",
     "decolonising",
     "global-pedagogy"
+   ],
+   "Check an educational practice or task for cultural bias, WEIRD assumptions, and cross-cultural validity. Use when adapting resources for diverse contexts or questioning universal claims.",
+   [
+    "culturally-responsive-teaching-designer",
+    "ubuntu-collective-knowledge-task-designer",
+    "belonging-classroom-culture-designer",
+    "phenomenon-based-unit-anchor"
    ]
   ],
   [
@@ -921,6 +1342,13 @@
     "culturally-sustaining",
     "Hammond",
     "inclusion"
+   ],
+   "Redesign a lesson to centre students' cultural backgrounds, community knowledge, and lived experience. Use when making curriculum relevant and inclusive for diverse student populations.",
+   [
+    "ubuntu-collective-knowledge-task-designer",
+    "place-based-inquiry-anchor",
+    "belonging-classroom-culture-designer",
+    "phenomenon-based-unit-anchor"
    ]
   ],
   [
@@ -938,6 +1366,13 @@
     "provocations",
     "early-years",
     "primary"
+   ],
+   "Scaffold an emergent project from observed children's interests using Reggio-inspired approaches. Use when following children's fascinations into deeper inquiry in early years or primary settings.",
+   [
+    "reggio-documentation-protocol",
+    "awe-wonder-experience-designer",
+    "agency-scaffold-generator",
+    "place-based-inquiry-anchor"
    ]
   ],
   [
@@ -954,6 +1389,14 @@
     "cross-curricular",
     "interdisciplinary",
     "transversal-competences"
+   ],
+   "Anchor a multidisciplinary unit in a real-world phenomenon that requires multiple subject lenses to understand. Use when designing integrated or phenomenon-based units across disciplines.",
+   [
+    "project-brief-designer",
+    "culturally-responsive-teaching-designer",
+    "place-based-inquiry-anchor",
+    "agency-scaffold-generator",
+    "curriculum-knowledge-architecture-designer"
    ]
   ],
   [
@@ -971,6 +1414,13 @@
     "land",
     "stewardship",
     "decolonising"
+   ],
+   "Anchor curriculum learning in a specific local place with connections to community, culture, and identity. Use when connecting academic content to students' local environment and heritage.",
+   [
+    "culturally-responsive-teaching-designer",
+    "ubuntu-collective-knowledge-task-designer",
+    "phenomenon-based-unit-anchor",
+    "awe-wonder-experience-designer"
    ]
   ],
   [
@@ -988,6 +1438,13 @@
     "early-years",
     "primary",
     "observation"
+   ],
+   "Design a pedagogical documentation protocol for making children's learning processes visible and shareable. Use when documenting learning, communicating with families, or planning next steps.",
+   [
+    "emergent-project-design-scaffold",
+    "awe-wonder-experience-designer",
+    "reflective-practice-prompt-generator",
+    "lesson-observation-protocol-designer"
    ]
   ],
   [
@@ -1004,6 +1461,13 @@
     "communalism",
     "community",
     "collaboration"
+   ],
+   "Design learning tasks built on Ubuntu philosophy emphasising collective knowledge-building and mutual responsibility. Use when fostering collaboration that values community over individual competition.",
+   [
+    "culturally-responsive-teaching-designer",
+    "belonging-classroom-culture-designer",
+    "place-based-inquiry-anchor",
+    "agency-scaffold-generator"
    ]
   ],
   [
@@ -1021,6 +1485,14 @@
     "Hong-Kong",
     "Sweden",
     "mathematics-education"
+   ],
+   "Design a variation theory task using contrast, separation, and fusion to teach critical features of a concept. Use when students confuse similar concepts or fail to discern key distinctions.",
+   [
+    "explicit-instruction-sequence-builder",
+    "worked-example-fading-designer",
+    "cpa-sequence-designer",
+    "diagnostic-question-generator",
+    "curriculum-knowledge-architecture-designer"
    ]
   ],
   [
@@ -1036,6 +1508,16 @@
     "historical-thinking",
     "lesson-design",
     "DIG"
+   ],
+   "Evaluate a teacher-drafted central historical question for its capacity to drive genuine historical inquiry. Use when assessing whether a question will generate real evidence-weighing or produce shallow responses.",
+   [
+    "document-based-lesson-designer",
+    "historical-document-set-curator",
+    "historical-source-adapter",
+    "sourcing-skill-builder",
+    "corroboration-skill-builder",
+    "backwards-design-unit-planner",
+    "hinge-question-designer"
    ]
   ],
   [
@@ -1052,6 +1534,18 @@
     "document-analysis",
     "rhetoric",
     "DIG"
+   ],
+   "Build students' capacity to read historical documents closely — attending to word choice, tone, and rhetoric as evidence of perspective. Use when students summarise sources without analysing language.",
+   [
+    "sourcing-skill-builder",
+    "contextualisation-skill-builder",
+    "corroboration-skill-builder",
+    "historical-thinking-strategy-modelling-guide",
+    "document-based-lesson-designer",
+    "historical-source-adapter",
+    "historical-thinking-assessment-designer",
+    "disciplinary-writing-scaffold",
+    "text-complexity-analyser"
    ]
   ],
   [
@@ -1067,6 +1561,16 @@
     "document-analysis",
     "chronological-reasoning",
     "DIG"
+   ],
+   "Build students' capacity to place historical documents in their temporal and social context. Use when students read sources without considering what was happening at the time, or know the context but don't deploy it.",
+   [
+    "sourcing-skill-builder",
+    "close-reading-skill-builder",
+    "corroboration-skill-builder",
+    "historical-thinking-strategy-modelling-guide",
+    "document-based-lesson-designer",
+    "historical-thinking-assessment-designer",
+    "lesson-opening-designer"
    ]
   ],
   [
@@ -1083,6 +1587,17 @@
     "evidence-weighing",
     "document-analysis",
     "DIG"
+   ],
+   "Build students' capacity to compare accounts across multiple historical sources — identifying agreements, contradictions, and gaps. Use when students treat individual documents as complete answers rather than partial perspectives.",
+   [
+    "sourcing-skill-builder",
+    "close-reading-skill-builder",
+    "contextualisation-skill-builder",
+    "historical-thinking-strategy-modelling-guide",
+    "document-based-lesson-designer",
+    "historical-document-set-curator",
+    "historical-thinking-assessment-designer",
+    "argument-structure-scaffold-generator"
    ]
   ],
   [
@@ -1100,6 +1615,20 @@
     "activity-structure",
     "RLH",
     "DIG"
+   ],
+   "Design a complete document-based history lesson using the Reading Like a Historian four-part structure. Use when planning a primary source inquiry lesson or converting a textbook lesson into document-based investigation.",
+   [
+    "central-historical-question-evaluator",
+    "historical-document-set-curator",
+    "historical-source-adapter",
+    "historical-thinking-strategy-modelling-guide",
+    "sourcing-skill-builder",
+    "close-reading-skill-builder",
+    "contextualisation-skill-builder",
+    "corroboration-skill-builder",
+    "historical-thinking-assessment-designer",
+    "backwards-design-unit-planner",
+    "discussion-protocol-selector"
    ]
   ],
   [
@@ -1117,6 +1646,16 @@
     "corroboration",
     "representation",
     "DIG"
+   ],
+   "Design a document set for a document-based lesson — selecting and sequencing sources for analytical tension around a central question. Use when assembling sources for a new lesson or when an existing set produces flat responses.",
+   [
+    "central-historical-question-evaluator",
+    "historical-source-adapter",
+    "document-based-lesson-designer",
+    "historical-thinking-strategy-modelling-guide",
+    "sourcing-skill-builder",
+    "corroboration-skill-builder",
+    "historical-thinking-assessment-designer"
    ]
   ],
   [
@@ -1133,6 +1672,18 @@
     "disciplinary-literacy",
     "differentiation",
     "DIG"
+   ],
+   "Adapt a historical primary source for classroom use — modifying complexity and length while preserving features for sourcing, close reading, and corroboration. Use when a primary source is too complex for the target age group.",
+   [
+    "document-based-lesson-designer",
+    "historical-document-set-curator",
+    "central-historical-question-evaluator",
+    "sourcing-skill-builder",
+    "close-reading-skill-builder",
+    "text-complexity-analyser",
+    "vocabulary-tiering-tool",
+    "language-demand-analyser",
+    "scaffolded-task-modifier"
    ]
   ],
   [
@@ -1152,6 +1703,19 @@
     "contextualisation",
     "corroboration",
     "DIG"
+   ],
+   "Design formative assessments that make students' historical thinking visible — revealing whether they source, close-read, contextualise, and corroborate. Use when assessing historical thinking skills or planning a diagnostic.",
+   [
+    "document-based-lesson-designer",
+    "sourcing-skill-builder",
+    "close-reading-skill-builder",
+    "contextualisation-skill-builder",
+    "corroboration-skill-builder",
+    "assessment-validity-checker",
+    "formative-assessment-technique-selector",
+    "criterion-referenced-rubric-generator",
+    "gap-analysis-from-student-work",
+    "historical-source-adapter"
    ]
   ],
   [
@@ -1168,6 +1732,17 @@
     "worked-example",
     "strategy-instruction",
     "DIG"
+   ],
+   "Design a teacher think-aloud that models historical thinking strategies with a specific document. Use when planning explicit strategy instruction or when students follow a protocol without understanding the underlying reasoning.",
+   [
+    "sourcing-skill-builder",
+    "close-reading-skill-builder",
+    "contextualisation-skill-builder",
+    "corroboration-skill-builder",
+    "document-based-lesson-designer",
+    "historical-source-adapter",
+    "think-aloud-script-generator",
+    "explicit-instruction-sequence-builder"
    ]
   ],
   [
@@ -1184,6 +1759,17 @@
     "document-analysis",
     "Wineburg",
     "DIG"
+   ],
+   "Build students' capacity to interrogate a historical source before reading — asking who authored it, when, why, and what this means for reliability. Use when students read documents without attending to authorship.",
+   [
+    "close-reading-skill-builder",
+    "contextualisation-skill-builder",
+    "corroboration-skill-builder",
+    "historical-thinking-strategy-modelling-guide",
+    "document-based-lesson-designer",
+    "historical-source-adapter",
+    "historical-thinking-assessment-designer",
+    "source-credibility-evaluation-protocol"
    ]
   ],
   [
@@ -1200,6 +1786,14 @@
     "access",
     "learner-variability",
     "CAST"
+   ],
+   "Predicts access barriers in a learning task before delivery, given a learner variability profile. Distinguishes between barriers addressable through design and those requiring specialist support.",
+   [
+    "inclusive-design/udl-lesson-auditor",
+    "inclusive-design/udl-options-designer",
+    "curriculum-assessment/differentiation-adapter",
+    "curriculum-assessment/formative-assessment-technique-selector",
+    "self-regulated-learning/self-regulation-scaffold-generator"
    ]
   ],
   [
@@ -1216,6 +1810,14 @@
     "lesson-audit",
     "differentiation",
     "CAST"
+   ],
+   "Audits an existing lesson against UDL's three principles — engagement, representation, and action/expression. Identifies specific access barriers and suggests concrete modifications ranked by impact.",
+   [
+    "inclusive-design/udl-options-designer",
+    "inclusive-design/udl-barrier-anticipator",
+    "curriculum-assessment/differentiation-adapter",
+    "curriculum-assessment/formative-assessment-technique-selector",
+    "self-regulated-learning/self-regulation-scaffold-generator"
    ]
   ],
   [
@@ -1232,6 +1834,14 @@
     "access",
     "differentiation",
     "CAST"
+   ],
+   "Generates multiple means of engagement, representation, and action/expression for a given learning goal. Produces specific, practical alternatives — not generic options — and recommends the highest-impact single change.",
+   [
+    "inclusive-design/udl-lesson-auditor",
+    "inclusive-design/udl-barrier-anticipator",
+    "curriculum-assessment/differentiation-adapter",
+    "curriculum-assessment/formative-assessment-technique-selector",
+    "self-regulated-learning/self-regulation-scaffold-generator"
    ]
   ],
   [
@@ -1247,6 +1857,13 @@
     "PEEL",
     "scaffold",
     "critical-thinking"
+   ],
+   "Generate argument structure scaffolds using Toulmin, PEEL, or CER frameworks for a specific claim or question. Use when teaching argumentative or analytical writing across any subject.",
+   [
+    "disciplinary-writing-scaffold",
+    "critical-thinking-task-designer",
+    "feedback-quality-analyser",
+    "worked-example-fading-designer"
    ]
   ],
   [
@@ -1261,6 +1878,14 @@
     "evaluation",
     "domain-specific",
     "higher-order-thinking"
+   ],
+   "Design a critical thinking task targeting specific skills like evaluating evidence, identifying bias, or analysing arguments. Use when embedding critical analysis into subject lessons.",
+   [
+    "socratic-questioning-sequence-generator",
+    "argument-structure-scaffold-generator",
+    "source-credibility-evaluation-protocol",
+    "discussion-protocol-selector",
+    "ai-output-critical-audit-designer"
    ]
   ],
   [
@@ -1275,6 +1900,15 @@
     "genre-pedagogy",
     "scaffold",
     "academic-language"
+   ],
+   "Create a writing scaffold teaching the genre conventions specific to an academic discipline. Use when students write lab reports, historical essays, or other discipline-specific text types.",
+   [
+    "argument-structure-scaffold-generator",
+    "vocabulary-tiering-tool",
+    "academic-language-sentence-frame-generator",
+    "text-complexity-analyser",
+    "pedagogical-content-knowledge-developer",
+    "critical-thinking-task-designer"
    ]
   ],
   [
@@ -1289,6 +1923,13 @@
     "representation",
     "persuasion",
     "deconstruction"
+   ],
+   "Design a media deconstruction protocol analysing persuasion, bias, or representation in media texts. Use when teaching students to critically read advertisements, news, or social media content.",
+   [
+    "source-credibility-evaluation-protocol",
+    "critical-thinking-task-designer",
+    "argument-structure-scaffold-generator",
+    "socratic-questioning-sequence-generator"
    ]
   ],
   [
@@ -1303,6 +1944,13 @@
     "strategy-instruction",
     "reciprocal-teaching",
     "metacognition"
+   ],
+   "Select and sequence reading comprehension strategies matched to a specific text's challenges and demands. Use when students struggle with a text or need targeted reading support.",
+   [
+    "text-complexity-analyser",
+    "think-aloud-script-generator",
+    "vocabulary-tiering-tool",
+    "scaffolded-task-modifier"
    ]
   ],
   [
@@ -1317,6 +1965,14 @@
     "SIFT",
     "digital-literacy",
     "critical-thinking"
+   ],
+   "Design a source evaluation protocol using lateral reading and credibility checks for digital information. Use when students need to evaluate websites, online sources, or social media claims.",
+   [
+    "critical-thinking-task-designer",
+    "media-literacy-deconstruction-protocol",
+    "reading-comprehension-strategy-selector",
+    "socratic-questioning-sequence-generator",
+    "ai-hallucination-fact-check-protocol"
    ]
   ],
   [
@@ -1331,6 +1987,13 @@
     "scaffolding",
     "vocabulary",
     "differentiation"
+   ],
+   "Analyse text complexity across quantitative, qualitative, and reader-task dimensions with scaffolding recommendations. Use when selecting texts, assessing readability, or planning reading support.",
+   [
+    "reading-comprehension-strategy-selector",
+    "vocabulary-tiering-tool",
+    "scaffolded-task-modifier",
+    "cognitive-load-analyser"
    ]
   ],
   [
@@ -1345,6 +2008,13 @@
     "scaffolding",
     "instructional-design",
     "working-memory"
+   ],
+   "Analyse a learning task for cognitive load problems and recommend specific design improvements. Use when tasks overwhelm students, instructions feel complex, or materials need simplifying.",
+   [
+    "worked-example-fading-designer",
+    "explicit-instruction-sequence-builder",
+    "scaffolded-task-modifier",
+    "text-complexity-analyser"
    ]
   ],
   [
@@ -1359,6 +2029,13 @@
     "multimedia",
     "cognitive-load",
     "diagrams"
+   ],
+   "Design a visual complement to verbal content using dual coding principles for stronger encoding. Use when creating slides, diagrams, posters, or visual explanations of complex concepts.",
+   [
+    "cognitive-load-analyser",
+    "worked-example-fading-designer",
+    "text-complexity-analyser",
+    "explicit-instruction-sequence-builder"
    ]
   ],
   [
@@ -1373,6 +2050,13 @@
     "comprehension",
     "deep-processing",
     "questioning"
+   ],
+   "Generate elaborative interrogation prompts that deepen encoding through targeted why and how questions. Use when students memorise without understanding or need deeper processing of content.",
+   [
+    "retrieval-practice-generator",
+    "self-regulation-scaffold-generator",
+    "metacognitive-prompt-library",
+    "reading-comprehension-strategy-selector"
    ]
   ],
   [
@@ -1387,6 +2071,14 @@
     "metacognition",
     "writing",
     "assessment"
+   ],
+   "Analyse existing written feedback for quality, specificity, actionability, and impact on student learning. Use when reviewing teacher or peer feedback to improve feedback practices.",
+   [
+    "gap-analysis-from-student-work",
+    "criterion-referenced-rubric-generator",
+    "self-regulation-scaffold-generator",
+    "metacognitive-prompt-library",
+    "kud-knowledge-type-mapper"
    ]
   ],
   [
@@ -1401,6 +2093,13 @@
     "planning",
     "memory",
     "practice"
+   ],
+   "Redesign a blocked topic sequence into an interleaved plan with mixed practice across related topics. Use when planning units, homework schedules, or revision programmes.",
+   [
+    "spaced-practice-scheduler",
+    "retrieval-practice-generator",
+    "practice-problem-sequence-designer",
+    "cognitive-load-analyser"
    ]
   ],
   [
@@ -1415,6 +2114,13 @@
     "assessment",
     "spaced-practice",
     "testing-effect"
+   ],
+   "Generate retrieval practice questions at varied difficulty levels for a topic or concept. Use when creating quiz starters, revision activities, or low-stakes testing materials.",
+   [
+    "spaced-practice-scheduler",
+    "formative-assessment-technique-selector",
+    "gap-analysis-from-student-work",
+    "cognitive-load-analyser"
    ]
   ],
   [
@@ -1429,6 +2135,13 @@
     "planning",
     "forgetting-curve",
     "distributed-practice"
+   ],
+   "Design a spaced retrieval schedule for any topic list and timeline. Use when planning units, term sequences, or revision programmes.",
+   [
+    "retrieval-practice-generator",
+    "interleaving-unit-planner",
+    "formative-assessment-technique-selector",
+    "lesson-opening-designer"
    ]
   ],
   [
@@ -1443,6 +2156,13 @@
     "fading",
     "cognitive-load",
     "novice-learning"
+   ],
+   "Design a worked example fading sequence from fully worked examples through to independent practice. Use when teaching procedures, algorithms, or multi-step processes to novice learners.",
+   [
+    "cognitive-load-analyser",
+    "explicit-instruction-sequence-builder",
+    "practice-problem-sequence-designer",
+    "checking-for-understanding-protocol-designer"
    ]
   ],
   [
@@ -1461,6 +2181,13 @@
     "Lillard",
     "cross-age",
     "interdependence"
+   ],
+   "Design a learning task where mixed-age students work together with mutual benefit for all age groups. Use when planning cross-age tutoring, vertical grouping, or multi-year group activities.",
+   [
+    "three-part-lesson-designer",
+    "prepared-environment-designer",
+    "uninterrupted-work-cycle-designer",
+    "peer-tutoring-protocol-designer"
    ]
   ],
   [
@@ -1479,6 +2206,13 @@
     "order",
     "beauty",
     "materials"
+   ],
+   "Redesign a classroom as a prepared environment optimised for independent learning, calm transitions, and material access. Use when classroom layout hinders independence or self-directed work.",
+   [
+    "three-part-lesson-designer",
+    "uninterrupted-work-cycle-designer",
+    "mixed-age-learning-task-designer",
+    "biophilic-learning-environment-designer"
    ]
   ],
   [
@@ -1497,6 +2231,13 @@
     "vocabulary",
     "classification",
     "concrete"
+   ],
+   "Design a Montessori three-period lesson for introducing concepts through concrete materials and naming. Use when teaching vocabulary, classifications, or concepts through hands-on materials.",
+   [
+    "prepared-environment-designer",
+    "mixed-age-learning-task-designer",
+    "uninterrupted-work-cycle-designer",
+    "retrieval-practice-designer"
    ]
   ],
   [
@@ -1515,6 +2256,13 @@
     "Rosenshine",
     "executive-function",
     "choice"
+   ],
+   "Design an uninterrupted work cycle with choice-based activities structured within a realistic time block. Use when planning Montessori-style independent work periods or extended choice time.",
+   [
+    "prepared-environment-designer",
+    "three-part-lesson-designer",
+    "mixed-age-learning-task-designer",
+    "self-regulated-learning-designer"
    ]
   ],
   [
@@ -1536,6 +2284,16 @@
     "diagnostic",
     "validity",
     "equity"
+   ],
+   "Routes between five assessment pathways — formative, rubric/criteria, authentic/performance, peer/self, and diagnostic — with validity and equity checks. Use when a teacher needs help choosing how to assess.",
+   [
+    "formative-assessment-technique-selector",
+    "assessment-validity-checker",
+    "gap-analysis-from-student-work",
+    "differentiation-adapter",
+    "self-regulation-scaffold-generator",
+    "inclusive-design-orchestrator",
+    "udl-barrier-anticipator"
    ]
   ],
   [
@@ -1554,6 +2312,15 @@
     "formative",
     "Competent",
     "assessment"
+   ],
+   "Build a five-level rubric with coherent logic for a learning target within a developmental band. Use for Manning methodology programmes where Competent = success. For general curriculum rubrics, use criterion-referenced-rubric-generator instead.",
+   [
+    "learning-target-authoring-guide",
+    "developmental-band-system-designer",
+    "self-determined-project-design-protocol",
+    "ai-feedback-design-principles",
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper"
    ]
   ],
   [
@@ -1572,6 +2339,16 @@
     "student-agency",
     "regenerative",
     "workflow"
+   ],
+   "Orchestrate compassionate systems tools from issue or aspiration to wise action. Use when a class needs a complete inquiry workflow.",
+   [
+    "systems-awareness-iceberg",
+    "aspirational-systems-iceberg",
+    "mental-model-mapper",
+    "agency-circles-for-systems-action",
+    "ladder-of-inference-reflection",
+    "place-based-inquiry-anchor",
+    "project-brief-designer"
    ]
   ],
   [
@@ -1589,6 +2366,15 @@
     "backwards-design",
     "mixed-age",
     "band-system"
+   ],
+   "Design a developmental band system mapping student growth from early childhood through upper secondary. Use when building competency-based curriculum architecture for a school or programme.",
+   [
+    "learning-target-authoring-guide",
+    "coherent-rubric-logic-builder",
+    "self-determined-project-design-protocol",
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper",
+    "scope-and-sequence-designer"
    ]
   ],
   [
@@ -1607,6 +2393,14 @@
     "bands",
     "synthesis",
     "curriculum-design"
+   ],
+   "Synthesise completed KUD charts into a developmental progression matrix and per-competency narrative sections. Use when you need a programme-level view of how knowledge, understanding, and performance develop across bands.",
+   [
+    "kud-chart-author",
+    "learning-target-authoring-guide",
+    "scope-and-sequence-designer",
+    "coherent-rubric-logic-builder",
+    "dispositional-knowledge-assessment-designer"
    ]
   ],
   [
@@ -1624,6 +2418,14 @@
     "emerging-evidence",
     "curriculum-design",
     "ethics"
+   ],
+   "Identify and navigate genuine dilemmas in curriculum, school, or community contexts — tensions between competing goods that cannot be solved, only navigated. Produces a structured dilemma map with both poles named and both/and possibilities.",
+   [
+    "three-horizons-learning-transition-mapper",
+    "multi-perspective-decision-wheel",
+    "systems-awareness-iceberg",
+    "assessment-validity-checker",
+    "hexagon-complexity-mapper"
    ]
   ],
   [
@@ -1643,6 +2445,14 @@
     "self-regulation",
     "observation",
     "self-reflection"
+   ],
+   "Design multi-informant assessment approaches for dispositional competencies like curiosity or resilience. Use when assessing character strengths or competencies that written tests cannot capture.",
+   [
+    "learning-target-authoring-guide",
+    "coherent-rubric-logic-builder",
+    "developmental-band-system-designer",
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper"
    ]
   ],
   [
@@ -1663,6 +2473,16 @@
     "equity",
     "barrier-removal",
     "universal-design"
+   ],
+   "Coordinates UDL and differentiation tools through a universal-first hierarchy: barrier removal before targeted differentiation before individualised accommodation. Use when planning accessible learning.",
+   [
+    "udl-lesson-auditor",
+    "udl-options-designer",
+    "udl-barrier-anticipator",
+    "differentiation-adapter",
+    "assessment-design-orchestrator",
+    "language-demand-analyser",
+    "scaffolded-task-modifier"
    ]
   ],
   [
@@ -1684,6 +2504,16 @@
     "observation-indicators",
     "Type-3",
     "multi-informant"
+   ],
+   "Author learning targets for a competency across developmental bands with precise, observable progression language. Use when writing 'I can' statements for competency-based programmes.",
+   [
+    "developmental-band-system-designer",
+    "coherent-rubric-logic-builder",
+    "self-determined-project-design-protocol",
+    "curriculum-knowledge-architecture-designer",
+    "kud-knowledge-type-mapper",
+    "critical-thinking-task-designer",
+    "dispositional-knowledge-assessment-designer"
    ]
   ],
   [
@@ -1701,6 +2531,16 @@
     "emerging-evidence",
     "programme-planning",
     "boundary-critique"
+   ],
+   "Structure a decision or design challenge through multiple perspectives before committing to action. Use as a synthesis step after scoping, mapping, and dilemma navigation when a group needs a wiser next step.",
+   [
+    "dilemma-navigation-for-education-design",
+    "three-horizons-learning-transition-mapper",
+    "agency-circles-for-systems-action",
+    "project-brief-designer",
+    "regenerative-project-design-orchestrator",
+    "assessment-validity-checker",
+    "seeds-regenerative-inquiry-cycle"
    ]
   ],
   [
@@ -1720,6 +2560,18 @@
     "local",
     "community",
     "critical-pedagogy-of-place"
+   ],
+   "Present pathway options and orchestrate place-based curriculum design from a local place, curriculum requirement, or community issue. Use when place should become a primary text for learning.",
+   [
+    "place-based-inquiry-anchor",
+    "ecological-inquiry-anchor-designer",
+    "phenomenon-based-unit-anchor",
+    "culturally-responsive-teaching-designer",
+    "curriculum-knowledge-architecture-designer",
+    "learning-target-authoring-guide",
+    "assessment-validity-checker",
+    "systems-awareness-iceberg",
+    "mental-model-mapper"
    ]
   ],
   [
@@ -1740,6 +2592,19 @@
     "SEEDS",
     "service-learning",
     "student-agency"
+   ],
+   "Present project-design pathway options and orchestrate regenerative projects using backwards design, PBL, SEEDS, compassionate systems action, or civic/service pathways.",
+   [
+    "backwards-design-unit-planner",
+    "project-brief-designer",
+    "self-determined-project-design-protocol",
+    "seeds-regenerative-inquiry-cycle",
+    "agency-scaffold-generator",
+    "service-learning-project-designer",
+    "systems-awareness-iceberg",
+    "aspirational-systems-iceberg",
+    "agency-circles-for-systems-action",
+    "assessment-validity-checker"
    ]
   ],
   [
@@ -1756,6 +2621,15 @@
     "original-framework",
     "emerging-evidence",
     "programme-planning"
+   ],
+   "Define the scope and purpose of a complex inquiry before mapping or futures work begins. Use when a class or group needs to agree what they are investigating, who it matters to, and at what scale.",
+   [
+    "hexagon-complexity-mapper",
+    "three-horizons-learning-transition-mapper",
+    "place-based-inquiry-anchor",
+    "project-brief-designer",
+    "seeds-regenerative-inquiry-cycle",
+    "regenerative-project-design-orchestrator"
    ]
   ],
   [
@@ -1774,6 +2648,14 @@
     "stewardship",
     "cyclical",
     "documentation"
+   ],
+   "Design a SEEDS regenerative inquiry cycle connecting place-based learning to ecological awareness for young learners. Use when building early childhood or primary inquiry around ecosystems and community.",
+   [
+    "place-based-inquiry-anchor",
+    "reggio-documentation-protocol",
+    "ecological-inquiry-anchor-designer",
+    "ubuntu-collective-knowledge-task-designer",
+    "critical-thinking-task-designer"
    ]
   ],
   [
@@ -1793,6 +2675,14 @@
     "feasibility",
     "deliberate-practice",
     "tracking"
+   ],
+   "Structure a student's self-determined project with mentoring checkpoints, competency alignment, and reflection. Use when guiding student-led projects within a competency-based framework.",
+   [
+    "learning-target-authoring-guide",
+    "coherent-rubric-logic-builder",
+    "developmental-band-system-designer",
+    "self-regulated-learning-designer",
+    "curriculum-knowledge-architecture-designer"
    ]
   ],
   [
@@ -1811,6 +2701,14 @@
     "Manning",
     "Sadler",
     "Fluckiger"
+   ],
+   "Design a single-point rubric with one criterion and open columns for evidence. Use for student self-assessment, peer feedback, teacher formative feedback, or pre-task planning. Works with any learning target, with or without a band system.",
+   [
+    "learning-target-authoring-guide",
+    "coherent-rubric-logic-builder",
+    "criterion-referenced-rubric-generator",
+    "dispositional-knowledge-assessment-designer",
+    "kud-chart-author"
    ]
   ],
   [
@@ -1830,6 +2728,16 @@
     "emerging-evidence",
     "systems-change",
     "programme-planning"
+   ],
+   "Map a scoped topic across three coexisting horizons — current system under strain (H1), preferred future (H3), and transition innovations sorted as H2+ or H2- — to understand change dynamics and identify responsible next actions.",
+   [
+    "scoping-for-transformative-learning-inquiry",
+    "hexagon-complexity-mapper",
+    "dilemma-navigation-for-education-design",
+    "systems-awareness-iceberg",
+    "agency-circles-for-systems-action",
+    "place-based-inquiry-anchor",
+    "regenerative-project-design-orchestrator"
    ]
   ],
   [
@@ -1846,6 +2754,15 @@
     "UNESCO-AI",
     "translation",
     "observable-indicators"
+   ],
+   "Translate an external competency framework like DigComp, GreenComp, or ISTE into classroom-ready activities. Use when implementing framework standards in specific teaching contexts.",
+   [
+    "competency-unpacker",
+    "criterion-referenced-rubric-generator",
+    "backwards-design-unit-planner",
+    "project-brief-designer",
+    "curriculum-knowledge-architecture-designer",
+    "scope-and-sequence-designer"
    ]
   ],
   [
@@ -1861,6 +2778,14 @@
     "professional-learning",
     "feedback",
     "dialogue"
+   ],
+   "Generate a coaching conversation guide with questions, protocols, and follow-up actions for a teaching focus. Use when preparing for coaching sessions, mentoring, or peer feedback conversations.",
+   [
+    "lesson-study-cycle-designer",
+    "lesson-observation-protocol-designer",
+    "reflective-practice-prompt-generator",
+    "teacher-inquiry-cycle-designer",
+    "pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -1875,6 +2800,15 @@
     "feedback",
     "professional-development",
     "evidence-based"
+   ],
+   "Design a focused lesson observation protocol with specific look-fors and evidence collection methods. Use when planning peer observations, coaching visits, or developmental classroom visits.",
+   [
+    "instructional-coaching-conversation-guide",
+    "lesson-study-cycle-designer",
+    "reflective-practice-prompt-generator",
+    "explicit-instruction-sequence-builder",
+    "pedagogical-content-knowledge-developer",
+    "technological-pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -1889,6 +2823,14 @@
     "collaborative-planning",
     "research-lesson",
     "professional-learning"
+   ],
+   "Design a complete lesson study cycle from research question through collaborative planning to research lesson. Use when planning jugyou kenkyuu or collaborative teacher inquiry into practice.",
+   [
+    "instructional-coaching-conversation-guide",
+    "lesson-observation-protocol-designer",
+    "reflective-practice-prompt-generator",
+    "teacher-inquiry-cycle-designer",
+    "pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -1903,6 +2845,17 @@
     "framework-validation",
     "professional-learning",
     "curriculum-review"
+   ],
+   "Seven-role curriculum artefact review calibrated for wellbeing/SEL. Uses simulated perspectives in one session; mean>=88 and no role<70 are practitioner heuristics, not validated gates.",
+   [
+    "kud-chart-author",
+    "learning-target-authoring-guide",
+    "curriculum-crosswalk",
+    "coverage-audit",
+    "coherent-rubric-logic-builder",
+    "criterion-referenced-rubric-generator",
+    "scope-and-sequence-designer",
+    "developmental-progression-synthesis"
    ]
   ],
   [
@@ -1920,6 +2873,14 @@
     "Shulman",
     "professional-learning",
     "knowledge-contingent"
+   ],
+   "Develop pedagogical content knowledge for a topic by surfacing common misconceptions and effective representations. Use when preparing to teach unfamiliar content or improving teaching of hard topics.",
+   [
+    "curriculum-knowledge-architecture-designer",
+    "critical-thinking-task-designer",
+    "lesson-observation-protocol-designer",
+    "reflective-practice-prompt-generator",
+    "technological-pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -1935,6 +2896,15 @@
     "adult-learning",
     "INSET",
     "staff-training"
+   ],
+   "Design a professional development session using adult learning principles with active teacher engagement. Use when planning INSET days, CPD workshops, or staff training sessions.",
+   [
+    "instructional-coaching-conversation-guide",
+    "lesson-study-cycle-designer",
+    "teacher-inquiry-cycle-designer",
+    "reflective-practice-prompt-generator",
+    "pedagogical-content-knowledge-developer",
+    "technological-pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -1950,6 +2920,14 @@
     "reflective-practice",
     "professional-learning",
     "journaling"
+   ],
+   "Generate structured reflection prompts for a specific teaching experience or professional learning challenge. Use when debriefing lessons, journaling, or preparing for coaching conversations.",
+   [
+    "instructional-coaching-conversation-guide",
+    "lesson-observation-protocol-designer",
+    "teacher-inquiry-cycle-designer",
+    "lesson-study-cycle-designer",
+    "pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -1965,6 +2943,15 @@
     "action-research",
     "data-informed",
     "professional-learning"
+   ],
+   "Design a practitioner inquiry cycle from research question through data collection to evidence-informed action. Use when starting action research, teacher-led investigation, or professional inquiry.",
+   [
+    "reflective-practice-prompt-generator",
+    "lesson-study-cycle-designer",
+    "instructional-coaching-conversation-guide",
+    "professional-development-session-designer",
+    "pedagogical-content-knowledge-developer",
+    "technological-pedagogical-content-knowledge-developer"
    ]
   ],
   [
@@ -1981,6 +2968,13 @@
     "Mishra-Koehler",
     "professional-learning",
     "ed-tech"
+   ],
+   "Develop TPACK for integrating a specific technology or AI tool into subject teaching with pedagogical alignment. Use when adopting new ed-tech, reviewing AI tools, or planning technology integration.",
+   [
+    "pedagogical-content-knowledge-developer",
+    "curriculum-knowledge-architecture-designer",
+    "critical-thinking-task-designer",
+    "lesson-observation-protocol-designer"
    ]
   ],
   [
@@ -1995,6 +2989,13 @@
     "revoicing",
     "classroom-talk",
     "accountable-talk"
+   ],
+   "Generate follow-up teaching moves that extend student thinking after a specific classroom response. Use when a student says something worth exploring and the teacher wants to deepen the dialogue.",
+   [
+    "socratic-questioning-sequence-generator",
+    "discussion-protocol-selector",
+    "checking-for-understanding-protocol-designer",
+    "think-aloud-script-generator"
    ]
   ],
   [
@@ -2009,6 +3010,13 @@
     "accountable-talk",
     "protocols",
     "oracy"
+   ],
+   "Select and configure a structured discussion protocol matched to the purpose, topic, and group readiness. Use when planning classroom discussions, Socratic seminars, or structured debate.",
+   [
+    "socratic-questioning-sequence-generator",
+    "dialogic-teaching-move-generator",
+    "academic-language-sentence-frame-generator",
+    "hinge-question-designer"
    ]
   ],
   [
@@ -2023,6 +3031,13 @@
     "misconceptions",
     "diagnostic",
     "checking-understanding"
+   ],
+   "Design a diagnostic hinge question that reveals whether students understand enough to move on. Use when planning key checkpoints mid-lesson during explicit or direct instruction.",
+   [
+    "checking-for-understanding-protocol-designer",
+    "explicit-instruction-sequence-builder",
+    "practice-problem-sequence-designer",
+    "retrieval-practice-generator"
    ]
   ],
   [
@@ -2039,6 +3054,14 @@
     "anti-projection",
     "discussion",
     "inquiry"
+   ],
+   "Design structured perspective-taking activities with anti-projection guardrails. Develops genuine understanding of complexity across history, social sciences, and literature — not performed empathy.",
+   [
+    "dialogic-teaching-move-generator",
+    "discussion-protocol-selector",
+    "ladder-of-inference-reflection",
+    "mental-model-mapper",
+    "socratic-questioning-sequence-generator"
    ]
   ],
   [
@@ -2053,6 +3076,14 @@
     "critical-thinking",
     "dialogue",
     "reasoning"
+   ],
+   "Generate a Socratic questioning sequence that develops conceptual understanding through guided inquiry. Use when facilitating philosophical discussions, concept exploration, or critical examination.",
+   [
+    "discussion-protocol-selector",
+    "dialogic-teaching-move-generator",
+    "hinge-question-designer",
+    "elaborative-interrogation-generator",
+    "ai-socratic-dialogue-designer"
    ]
   ],
   [
@@ -2067,6 +3098,13 @@
     "misconceptions",
     "diagnosis",
     "feedback"
+   ],
+   "Design an error analysis protocol to diagnose the root cause of student mistakes and misconceptions. Use when error patterns appear in student work and targeted feedback is needed.",
+   [
+    "feedback-quality-analyser",
+    "gap-analysis-from-student-work",
+    "metacognitive-prompt-library",
+    "worked-example-fading-designer"
    ]
   ],
   [
@@ -2081,6 +3119,13 @@
     "self-regulation",
     "planning",
     "self-efficacy"
+   ],
+   "Design a structured goal-setting protocol using SMART or implementation-intention frameworks for students. Use when launching units, projects, or developing student self-direction habits.",
+   [
+    "self-regulation-scaffold-generator",
+    "metacognitive-prompt-library",
+    "agency-scaffold-generator",
+    "self-efficacy-builder-sequence"
    ]
   ],
   [
@@ -2095,6 +3140,13 @@
     "thinking-about-thinking",
     "self-regulation",
     "comprehension"
+   ],
+   "Build a library of metacognitive prompts targeting planning, monitoring, or evaluation for a specific task. Use when developing students' thinking-about-thinking during independent work.",
+   [
+    "self-regulation-scaffold-generator",
+    "study-strategy-selector",
+    "error-analysis-protocol",
+    "elaborative-interrogation-generator"
    ]
   ],
   [
@@ -2109,6 +3161,13 @@
     "scaffolding",
     "independence",
     "executive-function"
+   ],
+   "Generate scaffolds supporting student self-regulation across planning, monitoring, and evaluation phases. Use when students struggle to manage their own learning during extended or independent tasks.",
+   [
+    "metacognitive-prompt-library",
+    "goal-setting-protocol-designer",
+    "agency-scaffold-generator",
+    "feedback-quality-analyser"
    ]
   ],
   [
@@ -2123,6 +3182,13 @@
     "revision",
     "self-regulation",
     "metacognition"
+   ],
+   "Select evidence-based study strategies matched to material type, learning goal, and student habits. Use when advising students on revision techniques, homework, or independent study approaches.",
+   [
+    "retrieval-practice-generator",
+    "spaced-practice-scheduler",
+    "metacognitive-prompt-library",
+    "goal-setting-protocol-designer"
    ]
   ],
   [
@@ -2137,6 +3203,12 @@
     "critical-thinking",
     "verification",
     "source-checking"
+   ],
+   "After any AI-generated explanation, require the learner to identify one place it could be wrong, one thing to check, and one source to consult. Builds epistemic vigilance — treats AI output as a claim to evaluate, not truth to absorb.",
+   [
+    "student-learning/explain-first-interrogator",
+    "student-learning/transfer-bridge",
+    "student-learning/srl-session-wrapper"
    ]
   ],
   [
@@ -2151,6 +3223,14 @@
     "confidence",
     "self-monitoring",
     "overconfidence"
+   ],
+   "Capture confidence ratings before and after a learning attempt to identify overconfidence and underconfidence patterns. Use when a student wants to understand how well they actually know something versus how well they think they know it.",
+   [
+    "student-learning/retrieve-first-gate",
+    "student-learning/explain-first-interrogator",
+    "student-learning/ai-claim-checker",
+    "student-learning/srl-session-wrapper",
+    "student-learning/unassisted-evidence-checkpoint"
    ]
   ],
   [
@@ -2165,6 +3245,13 @@
     "reasoning",
     "gate",
     "Chi"
+   ],
+   "Require the learner to explain a concept in their own words before the AI evaluates or extends it. Ensures the AI works from the learner's understanding rather than providing an explanation from scratch.",
+   [
+    "student-learning/retrieve-first-gate",
+    "student-learning/stuck-and-error-diagnosis-coach",
+    "student-learning/transfer-bridge",
+    "student-learning/teach-back-evaluator"
    ]
   ],
   [
@@ -2179,6 +3266,13 @@
     "scaffolding",
     "independence",
     "graduated-autonomy"
+   ],
+   "Track performance across sessions and reduce scaffolding as competence grows. Makes fading visible — the learner knows when scaffolds are removed and why. Use for sustained learning engagement where independence is the goal.",
+   [
+    "student-learning/progressive-hint-ladder",
+    "student-learning/srl-session-wrapper",
+    "student-learning/unassisted-evidence-checkpoint",
+    "student-learning/weekly-agency-review"
    ]
   ],
   [
@@ -2193,6 +3287,13 @@
     "Kapur",
     "desirable-difficulty",
     "consolidation"
+   ],
+   "Stage exploration before instruction on complex problems. The learner produces two attempted approaches before consolidation — which builds on those attempts, not from scratch. Use for genuinely hard problems where struggle produces deeper learning.",
+   [
+    "student-learning/progressive-hint-ladder",
+    "student-learning/stuck-and-error-diagnosis-coach",
+    "student-learning/transfer-bridge",
+    "student-learning/srl-session-wrapper"
    ]
   ],
   [
@@ -2207,6 +3308,13 @@
     "help-seeking",
     "ITS",
     "assistance-dilemma"
+   ],
+   "Provide graduated assistance from abstract conceptual nudge to concrete procedural step, with reflection required before each escalation. Teaches help-seeking as a skill and prevents direct-answer shortcuts.",
+   [
+    "student-learning/retrieve-first-gate",
+    "student-learning/stuck-and-error-diagnosis-coach",
+    "student-learning/productive-failure-protocol",
+    "student-learning/unassisted-evidence-checkpoint"
    ]
   ],
   [
@@ -2221,6 +3329,13 @@
     "metacognition",
     "gate",
     "testing-effect"
+   ],
+   "Before any explanation or answer, require the learner to produce a free-recall attempt and confidence rating. Use when a student wants help understanding or reviewing a topic — this skill ensures the AI works from what the learner already knows.",
+   [
+    "student-learning/explain-first-interrogator",
+    "student-learning/confidence-calibration-check",
+    "student-learning/transfer-bridge",
+    "student-learning/unassisted-evidence-checkpoint"
    ]
   ],
   [
@@ -2236,6 +3351,13 @@
     "Zimmerman",
     "planning",
     "reflection"
+   ],
+   "Wrap a learning session in a plan → monitor → reflect cycle. Use at the start of any substantial study session to set goals, mid-session to check strategy, and at session end to consolidate what changed. Builds self-regulated learning as a habit.",
+   [
+    "student-learning/confidence-calibration-check",
+    "student-learning/unassisted-evidence-checkpoint",
+    "student-learning/weekly-agency-review",
+    "student-learning/fading-manager"
    ]
   ],
   [
@@ -2250,6 +3372,13 @@
     "metacognition",
     "help-seeking",
     "feedback"
+   ],
+   "When a learner gets something wrong or feels stuck, require them to diagnose the problem before receiving help. Ensures help targets the actual cognitive breakdown, not just the surface error.",
+   [
+    "student-learning/progressive-hint-ladder",
+    "student-learning/confidence-calibration-check",
+    "student-learning/productive-failure-protocol",
+    "student-learning/unassisted-evidence-checkpoint"
    ]
   ],
   [
@@ -2264,6 +3393,12 @@
     "teach-back",
     "Biswas",
     "peer-tutoring"
+   ],
+   "The learner teaches the concept to the AI, which plays a curious novice peer and identifies gaps through authentic questions. Use when the learner wants to test their understanding — teaching forces a different kind of organisation than studying.",
+   [
+    "student-learning/explain-first-interrogator",
+    "student-learning/transfer-bridge",
+    "student-learning/srl-session-wrapper"
    ]
   ],
   [
@@ -2278,6 +3413,13 @@
     "near-transfer",
     "far-transfer",
     "portable-understanding"
+   ],
+   "After the learner demonstrates understanding of a concept, present near-transfer and far-transfer challenges. Use to test whether learning is portable or task-specific — this is what separates understanding from familiarity.",
+   [
+    "student-learning/retrieve-first-gate",
+    "student-learning/explain-first-interrogator",
+    "student-learning/productive-failure-protocol",
+    "student-learning/unassisted-evidence-checkpoint"
    ]
   ],
   [
@@ -2292,6 +3434,14 @@
     "independence",
     "evidence",
     "Bastani"
+   ],
+   "After scaffolded practice, run an unassisted check with no AI help. Use to distinguish supported performance from what the learner can currently do independently.",
+   [
+    "student-learning/retrieve-first-gate",
+    "student-learning/confidence-calibration-check",
+    "student-learning/transfer-bridge",
+    "student-learning/srl-session-wrapper",
+    "student-learning/weekly-agency-review"
    ]
   ],
   [
@@ -2306,6 +3456,13 @@
     "weekly-review",
     "learning-analytics",
     "agency"
+   ],
+   "Review the week using accumulated session evidence — retrieval rates, hint depths, calibration accuracy, transfer and unassisted results. The learner identifies patterns and sets a strategy goal. Use weekly or after a multi-session period.",
+   [
+    "student-learning/confidence-calibration-check",
+    "student-learning/srl-session-wrapper",
+    "student-learning/unassisted-evidence-checkpoint",
+    "student-learning/fading-manager"
    ]
   ],
   [
@@ -2322,6 +3479,15 @@
     "wellbeing",
     "influence",
     "collective-action"
+   ],
+   "Map control, influence, and concern after systems analysis. Use when students need wise agency without being made responsible for everything.",
+   [
+    "systems-awareness-iceberg",
+    "aspirational-systems-iceberg",
+    "mental-model-mapper",
+    "agency-scaffold-generator",
+    "self-regulation-scaffold-generator",
+    "project-brief-designer"
    ]
   ],
   [
@@ -2338,6 +3504,15 @@
     "compassionate-systems",
     "mental-models",
     "regenerative"
+   ],
+   "Design the deeper patterns, structures, artefacts, and mental models needed to grow a desired event. Use when a class imagines a better future.",
+   [
+    "systems-awareness-iceberg",
+    "mental-model-mapper",
+    "agency-circles-for-systems-action",
+    "place-based-inquiry-anchor",
+    "agency-scaffold-generator",
+    "project-brief-designer"
    ]
   ],
   [
@@ -2355,6 +3530,15 @@
     "visual-facilitation",
     "emerging-evidence",
     "student-inquiry"
+   ],
+   "Map a complex topic by placing factors on hexagonal tiles where adjacency signals a claimed relationship. Use when students need to surface hidden connections in a system before analysis or action.",
+   [
+    "systems-awareness-iceberg",
+    "mental-model-mapper",
+    "three-horizons-learning-transition-mapper",
+    "leverage-and-response-design",
+    "agency-circles-for-systems-action",
+    "place-based-inquiry-anchor"
    ]
   ],
   [
@@ -2371,6 +3555,14 @@
     "conflict",
     "bias",
     "compassionate-systems"
+   ],
+   "Slow down interpretation from observation to action. Use when students or adults need to examine assumptions in conflict, dialogue, or inquiry.",
+   [
+    "mental-model-mapper",
+    "restorative-practice-protocol-designer",
+    "dialogic-teaching-move-generator",
+    "socratic-questioning-sequence-generator",
+    "systems-awareness-iceberg"
    ]
   ],
   [
@@ -2387,6 +3579,13 @@
     "meadows",
     "feedback-loops",
     "action-design"
+   ],
+   "Design a wise systems intervention from an existing analysis. Maps proposed actions against Meadows' leverage points, checks for unintended consequences, and generates alternatives.",
+   [
+    "systems-awareness-iceberg",
+    "agency-circles-for-systems-action",
+    "mental-model-mapper",
+    "compassionate-systems-awareness-orchestrator"
    ]
   ],
   [
@@ -2403,6 +3602,15 @@
     "culture",
     "reflection",
     "beliefs"
+   ],
+   "Surface beliefs, assumptions, stories, and values shaping a system. Use when deeper mental models need examining with care and evidence.",
+   [
+    "systems-awareness-iceberg",
+    "aspirational-systems-iceberg",
+    "ladder-of-inference-reflection",
+    "systems-wellbeing-impact-mapper",
+    "culturally-responsive-teaching-designer",
+    "place-based-inquiry-anchor"
    ]
   ],
   [
@@ -2419,6 +3627,15 @@
     "structures",
     "leverage",
     "classroom-inquiry"
+   ],
+   "Map a current event below the surface into patterns, structures, and mental models. Use when a class or team needs systemic understanding before action.",
+   [
+    "aspirational-systems-iceberg",
+    "mental-model-mapper",
+    "agency-circles-for-systems-action",
+    "ladder-of-inference-reflection",
+    "place-based-inquiry-anchor",
+    "restorative-practice-protocol-designer"
    ]
   ],
   [
@@ -2435,6 +3652,13 @@
     "school-culture",
     "structural-intervention",
     "ecological-model"
+   ],
+   "Map systemic forces shaping a wellbeing concern without individualising the problem. Uses Bronfenbrenner's ecological model and social determinants to generate structural interventions.",
+   [
+    "systems-awareness-iceberg",
+    "agency-circles-for-systems-action",
+    "leverage-and-response-design",
+    "wellbeing-learning-connection-mapper"
    ]
   ],
   [
@@ -2450,6 +3674,13 @@
     "autonomy",
     "self-regulation",
     "gradual-release"
+   ],
+   "Generate scaffolds that gradually increase student choice, voice, and ownership within a learning task. Use when students depend heavily on teacher direction and need to develop autonomy.",
+   [
+    "motivation-diagnostic-task-redesign",
+    "self-efficacy-builder-sequence",
+    "self-regulated-learning-strategy-selector",
+    "metacognitive-prompt-generator"
    ]
   ],
   [
@@ -2465,6 +3696,13 @@
     "Keltner",
     "engagement",
     "positive-emotion"
+   ],
+   "Design a moment of awe or wonder that hooks curiosity and deepens emotional engagement with content. Use when opening units, introducing surprising material, or reigniting student interest.",
+   [
+    "perma-based-lesson-designer",
+    "motivation-diagnostic-task-redesign",
+    "lesson-opening-designer",
+    "critical-thinking-task-designer"
    ]
   ],
   [
@@ -2480,6 +3718,13 @@
     "relationships",
     "equity",
     "marginalisation"
+   ],
+   "Design targeted interventions that strengthen belonging and inclusion for specific classroom dynamics. Use when students feel isolated, cliques form, or new students need integrating.",
+   [
+    "motivation-diagnostic-task-redesign",
+    "trauma-informed-practice-designer",
+    "ruler-emotional-literacy-sequence",
+    "restorative-practice-protocol-designer"
    ]
   ],
   [
@@ -2494,6 +3739,13 @@
     "engagement",
     "optimal-experience",
     "challenge-skill-balance"
+   ],
+   "Optimise a learning activity for flow by balancing challenge level, skill, clear goals, and immediate feedback. Use when students are bored, anxious, or disengaged during a task.",
+   [
+    "motivation-diagnostic-task-redesign",
+    "perma-based-lesson-designer",
+    "practice-problem-sequence-designer",
+    "self-efficacy-builder-sequence"
    ]
   ],
   [
@@ -2510,6 +3762,13 @@
     "habits",
     "self-regulation",
     "behaviour-change"
+   ],
+   "Create if-then implementation intentions and WOOP plans for specific student behaviour change goals. Use when students know what to do but struggle to follow through on habits or routines.",
+   [
+    "self-efficacy-builder-sequence",
+    "agency-scaffold-generator",
+    "self-regulated-learning-strategy-selector",
+    "metacognitive-prompt-generator"
    ]
   ],
   [
@@ -2525,6 +3784,13 @@
     "autonomy",
     "engagement",
     "task-design"
+   ],
+   "Diagnose motivation problems in a task using self-determination theory and redesign for autonomy, competence, and relatedness. Use when students are disengaged, resistant, or going through the motions.",
+   [
+    "self-efficacy-builder-sequence",
+    "agency-scaffold-generator",
+    "flow-state-condition-designer",
+    "differentiation-adapter"
    ]
   ],
   [
@@ -2540,6 +3806,13 @@
     "flourishing",
     "wellbeing",
     "lesson-design"
+   ],
+   "Design a lesson that embeds PERMA wellbeing elements alongside academic learning objectives. Use when planning lessons that intentionally support both content mastery and student flourishing.",
+   [
+    "wellbeing-learning-connection-mapper",
+    "motivation-diagnostic-task-redesign",
+    "belonging-classroom-culture-designer",
+    "flow-state-condition-designer"
    ]
   ],
   [
@@ -2554,6 +3827,13 @@
     "relationships",
     "accountability",
     "repair"
+   ],
+   "Design a restorative practice protocol for addressing harm, rebuilding trust, and restoring relationships. Use when managing conflict, behavioural incidents, or relationship breakdown between students.",
+   [
+    "belonging-classroom-culture-designer",
+    "trauma-informed-practice-designer",
+    "ruler-emotional-literacy-sequence",
+    "wellbeing-learning-connection-mapper"
    ]
   ],
   [
@@ -2570,6 +3850,13 @@
     "SEL",
     "emotional-literacy",
     "mood-meter"
+   ],
+   "Design a RULER emotional literacy sequence for recognising, understanding, labelling, expressing, and regulating emotions. Use when students struggle with emotional regulation, conflict, or anxiety.",
+   [
+    "belonging-classroom-culture-designer",
+    "trauma-informed-practice-designer",
+    "restorative-practice-protocol-designer",
+    "perma-based-lesson-designer"
    ]
   ],
   [
@@ -2585,6 +3872,13 @@
     "mastery-experiences",
     "attribution",
     "mindset"
+   ],
+   "Design a mastery experience sequence that systematically builds student confidence in a skill they avoid. Use when students say 'I can't do this', avoid tasks, or show learned helplessness.",
+   [
+    "motivation-diagnostic-task-redesign",
+    "agency-scaffold-generator",
+    "differentiation-adapter",
+    "practice-problem-sequence-designer"
    ]
   ],
   [
@@ -2600,6 +3894,13 @@
     "regulation",
     "attachment",
     "behaviour"
+   ],
+   "Design trauma-informed classroom practices that prioritise safety, predictability, connection, and regulation. Use when student behaviour may be trauma-related or the class needs a sensitive approach.",
+   [
+    "belonging-classroom-culture-designer",
+    "restorative-practice-protocol-designer",
+    "ruler-emotional-literacy-sequence",
+    "differentiation-adapter"
    ]
   ],
   [
@@ -2615,6 +3916,13 @@
     "SEL",
     "school-leadership",
     "evidence-rationale"
+   ],
+   "Map evidence-based connections between a wellbeing initiative and specific academic learning outcomes. Use when justifying wellbeing programmes, integrating SEL, or linking pastoral and academic work.",
+   [
+    "perma-based-lesson-designer",
+    "belonging-classroom-culture-designer",
+    "trauma-informed-practice-designer",
+    "ruler-emotional-literacy-sequence"
    ]
   ]
  ]

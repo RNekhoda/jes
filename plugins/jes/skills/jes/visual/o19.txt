@@ -1,5 +1,5 @@
 19 · Шофар
 Пример изогнутого бараньего рога с узким мундштуком и широким открытым концом.
-https://rnekhoda.github.io/jes/v/0.6.0/art/o19.svg
-Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/o19.svg.txt
+https://rnekhoda.github.io/jes/v/0.7.0/art/o19.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/o19.svg.txt
 https://www.chabad.org/library/article_cdo/aid/3376117/jewish/Shulchan-Aruc

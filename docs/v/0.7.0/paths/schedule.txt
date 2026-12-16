@@ -1,0 +1,23 @@
+JES 0.7.0 · Ограниченный ресурс, время или планирование.
+
+Пусть каждый ход расходует общий запас и меняет следующий доступный выбор. Сравни два маршрута и обоснуй перераспределение.
+
+Метод · dilemma-navigation-for-education-design · Gareth Manning, CC BY-SA 4.0
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/original-frameworks/dilemma-navigation-for-education-design/SKILL.md
+
+Перенеси приём в шаг пособия и в проверку. Сопоставь со второй методикой, если задача смешанная.
+
+Для цифровой игры выбери применимые режимы. Свяжи данные и переходы. Для устного варианта перенеси действие без экрана.
+
+https://rnekhoda.github.io/jes/studio/#gate-legion · https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/games/gate-legion
+
+Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+
+Ночной экспресс · 12–15 · Табло маршрута, выбрать пересадку
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s01.txt
+
+Башни решений · 12–15 · Рука карт, распределить ресурсы между башнями
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s25.txt
+
+Карта улиц · Все · Карта квартала, сопоставить виды
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s10.txt

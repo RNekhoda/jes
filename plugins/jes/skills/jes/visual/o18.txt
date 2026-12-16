@@ -1,5 +1,5 @@
 18 · Еврейский календарь
 Нисан, ияр, сиван в этом порядке. Пример трёх соседних листов. Для конкретного года сверь обе даты и наличие двух адаров.
-https://rnekhoda.github.io/jes/v/0.6.0/art/o18.svg
-Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.6.0/art/o18.svg.txt
+https://rnekhoda.github.io/jes/v/0.7.0/art/o18.svg
+Код схемы при сбое просмотра · https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/o18.svg.txt
 https://www.chabad.org/library/article_cdo/aid/526874/jewish/Months.htm

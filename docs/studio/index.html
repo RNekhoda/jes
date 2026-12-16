@@ -37,8 +37,8 @@ const presets={
  ['Гость говорит «Я пока послушаю». Что дальше?',['Оставить рядом свободное место','Спросить ещё раз позже'],[-1,-1],'Что в вашем ответе оставляет право отказаться?'],
  ['Он предлагает неожиданную песню.',['Попросить показать ритм','Сыграть её на открытии'],[-1,-1],'Чьё решение изменило вечер?']]}
 };
+// studio-core:start
 const modes={'daily-meme-quiz':'Выбор ответа','memory-cards-2pg':'Парные карточки','word-card-sort':'Сортировка','gate-legion':'Развилки с бюджетом','fix-the-typo':'Иврит · различение','story':'Ветвящаяся история'};
-let model,pos,score,retry,remaining,deck,open,pairs,visits,team,points;
 const text=v=>typeof v==='string'&&v.trim().length>0&&v.length<=350;
 function validate(d){
  if(!d||!Object.hasOwn(modes,d.mode)||!text(d.title)||!Array.isArray(d.items)||!d.items.length||d.items.length>30)throw Error('Проверьте режим, название и число заданий (1–30).');
@@ -56,6 +56,13 @@ function validate(d){
   if(!ok)throw Error('Задание '+(j+1)+' не соответствует образцу. Проверьте варианты и ключ.')
  });return d
 }
+function attempt(item,choice,assisted=false){
+ const ok=choice===item[2]
+ return {ok,first:ok&&!assisted,message:(ok?assisted?'После подсказки. ':'Верно. ':'Попробуйте ещё. ')+item[3]}
+}
+function nextStep(item,choice){return item[2][choice]}
+// studio-core:end
+let model,pos,score,retry,remaining,deck,open,pairs,visits,team,points;
 function button(where,label,fn,cls=''){
  let b=document.createElement('button');b.textContent=label;b.className=cls;b.onclick=fn;b.dir='auto';$(where).append(b);return b
 }
@@ -100,11 +107,11 @@ function render(){
  $('q').textContent=q;
  options.forEach((label,i)=>{
    let b=button('choices',label+(gate?' · −'+key[i]+' мин.':''),()=>{
-    if(!story&&!gate&&i!==key){retry=true;b.disabled=true;$('feedback').textContent='Попробуйте ещё. '+why;return}
+    if(!story&&!gate&&!attempt(model.items[pos],i,retry).ok){retry=true;b.disabled=true;$('feedback').textContent=attempt(model.items[pos],i).message;return}
     $('choices').querySelectorAll('button').forEach(el=>el.disabled=true);b.style.opacity=1;b.style.background='#75efc3';
     if(gate)remaining-=key[i];if(!retry)score++;
     visits++;$('feedback').textContent=(gate?'Остаток '+remaining+' мин. ':story?'':retry?'После подсказки. ':'Верно. ')+why;
-    button('actions','Дальше →',()=>{pos=story?key[i]:pos+1;retry=false;render()})
+    button('actions','Дальше →',()=>{pos=story?nextStep(model.items[pos],i):pos+1;retry=false;render()})
    });b.dataset.opt=i
  })
 }

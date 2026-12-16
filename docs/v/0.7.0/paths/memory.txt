@@ -1,0 +1,17 @@
+JES 0.7.0 · История, документ, память или хронология.
+
+Соедини документ с датированной деталью и объясни, что известно точно. Перенеси приём на другой документ. Для темы памяти исключи юмор и баллы за трагедию.
+
+Метод · contextualisation-skill-builder · Gareth Manning, CC BY-SA 4.0
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/historical-thinking/contextualisation-skill-builder/SKILL.md
+
+Перенеси приём в шаг пособия и в проверку. Сопоставь со второй методикой, если задача смешанная.
+
+Для цифровой игры выбери применимые режимы. Свяжи данные и переходы. Для устного варианта перенеси действие без экрана.
+
+https://rnekhoda.github.io/jes/studio/#memory-cards-2pg · https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/games/memory-cards-2pg
+
+Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+
+Архивная полка · Все · Хронология, отдели факт от реконструкции
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s09.txt

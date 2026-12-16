@@ -21,6 +21,8 @@ def publish(skill, version, put, base):
     def ref(name):
         return (skill/'references'/(name+'.md')).read_text(encoding="utf-8").strip()
     router = [f"JES {version} · оформление", ref("styles").split("Загрузи только")[0].strip(),
+        "По действию и носителю, с учётом младших. Выбери один номер.\n"+
+        "\n".join(f"{r['id']} · {r['name']} · {r['game']} · {r['panels']}" for r in styles),
         ref('identity'),ref('characters'),ref("objects").split("\n\n")[2],
         "Менора по Рамбаму, 3+3 прямые диагонали и ствол, семь ламп. Две квадратные скрижали без арок.",
         ref('visual-qa'),"Загрузи только выбранные номера вместо 01 по образцу",

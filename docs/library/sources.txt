@@ -1,3 +1,7 @@
 OpenGame nexu-io/opengame/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba
 Gareth Manning GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1
 Sepia Nanako0129/sepia/c2d7c3d47bd5e4ab6bde0bcf78edd8a02526ef37
+
+Индекс JES 0.7.0. Те же записи, дополнены описания, теги и связи. Русские подсказки JES редакционные.
+Образовательные метаданные © 2026 Gareth Manning · CC BY-SA 4.0 · ed-license.txt. Производная выборка описаний и связей распространяется под CC BY-SA 4.0.
+Игровые метаданные nexu-io/opengame · Apache-2.0 · og-license.txt. Отобраны поля game.json и доступные русские переводы. Арт и программный код внешних игр в поставку не входят.

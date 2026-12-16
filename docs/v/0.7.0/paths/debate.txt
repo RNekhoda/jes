@@ -1,0 +1,23 @@
+JES 0.7.0 · Обсуждение, дебаты и смена позиции.
+
+Дай две правдоподобные позиции. Сначала воспроизведи довод другого, затем предложи встречный пример. Проверь, что новая деталь может изменить решение.
+
+Метод · discussion-protocol-selector · Gareth Manning, CC BY-SA 4.0
+https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd3aeab085f3cae80c5c0d769b71cf7c1/skills/questioning-discussion/discussion-protocol-selector/SKILL.md
+
+Перенеси приём в шаг пособия и в проверку. Сопоставь со второй методикой, если задача смешанная.
+
+Для цифровой игры выбери применимые режимы. Свяжи данные и переходы. Для устного варианта перенеси действие без экрана.
+
+https://rnekhoda.github.io/jes/studio/#story · Сценарный движок JES
+
+Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+
+Типографский протест · 14–18 · Меню тезисов, сопоставь довод и возражение
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s30.txt
+
+Печатная полоса · 14–18 · Сетка полосы, восстановить ход событий
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s02.txt
+
+След света · Все · Доска улик, проверить две версии
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s11.txt
