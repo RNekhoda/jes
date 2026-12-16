@@ -51,6 +51,8 @@ const demo=compile(record,fixture)
 assert.equal(demo.report.runs,24)
 assert.equal(read('docs/screen/index.html'),demo.files['index.html'])
 assert.equal(read('docs/screen/guide.txt'),demo.files['guide.txt'])
+for(const line of [...fixture.game.story.items.flatMap(row=>row[1]),'18:42 · Мика','18:41 · Даня','Два признака, без числового порога'])assert.ok(demo.files['guide.txt'].includes(line),line)
+assert.throws(()=>compile(record,{...fixture,lesson:{...fixture.lesson,cards:['Другой автор · Лёве пока ни слова.',...fixture.lesson.cards.slice(1)]}}))
 function trial(change){
  const data=structuredClone(fixture)
  change(data.lesson,data.game,data)

@@ -147,6 +147,24 @@ export function compile(record,data){
       const values={CORE:core,GUIDE:manual.html,DATA:safe({lesson:l,game})}
       files['index.html']=lib('screen.html').replace(/@@(CORE|GUIDE|DATA)@@/g,(_,k)=>values[k])
       check(!files['index.html'].includes('@@')&&files['index.html'].includes(values.DATA)&&files['index.html'].includes(core),'Сбой сборки игры')
+      // Supply the exact on-screen contract to text-only clients from the same data as the player.
+      const ui=files['index.html']
+      const times=[...ui.matchAll(/bubble\('([^']+)',L\.cards\[(\d+)\][^\n]*?,'(\d\d:\d\d)'/g)]
+      check(times.length===2&&times.every(([,who,i])=>l.cards[i].startsWith(who+' · ')||i==='1'&&l.cards[i].startsWith('За минуту до этого · ')),'Сверьте авторов реплик')
+      const [previous,current]=times.map(([,who,i,time])=>[time,who,l.cards[i].split(' · ')[1]].join(' · '))
+      const sort=game.sort.items[0],story=game.story.items
+      files['guide.txt']=[
+        'JES '+p.version+' · '+l.title+' · точные данные игры для автора и ведущего',
+        'Мика — девушка. Лёва и Даня — юноши. На экране нет портретов. Не добавляйте сообщений, отметок времени, вариантов ответа и баллов.',
+        current,sort[0]+' '+sort[1].join(' / '),
+        story[0][0]+' '+story[0][1].join(' / '),
+        'В обоих случаях над сообщением Мики появляется прежняя строка. '+previous,
+        ...[1,2].map(i=>story[i][3]+' '+story[i][0]+' '+story[i][1].join(' / ')),
+        'Сначала свой ответ про ключ. Затем для сравнения · '+game.final.map(r=>r[0]).join(' / '),
+        'Два признака, без числового порога. '+l.goals.map(g=>g.sign).join(' '),
+        'Стиль '+p.style+' · '+l.visualUse+' Сортировка word-card-sort по принципу OpenGame, ветвление story из JES.',
+        'Конец справки. Ниже само пособие.',manual.text
+      ].join('\n\n')
     }else{
       checkStudio(game)
       check(p.modes.includes(game.mode),'Нужен режим из замысла')
