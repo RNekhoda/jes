@@ -11,7 +11,10 @@ https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd
 
 https://rnekhoda.github.io/jes/studio/#memory-cards-2pg · https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/games/memory-cards-2pg
 
-Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+Если действие поможет цели, выбери мастер-класс или командную игру. Включи в подготовку ссылки на примеры.
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/index.txt
+
+Сохрани заданное оформление. Если оно свободно, подбери карточку с учётом младших. При несовпадении используй общий указатель.
 
 Архивная полка · Все · Хронология, отдели факт от реконструкции
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s09.txt

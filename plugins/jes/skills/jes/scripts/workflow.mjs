@@ -16,8 +16,39 @@ function overlap(query,s){
   return [...query].filter(w=>pool.has(w)).length
 }
 const top=(rows,score,n=3)=>rows.map(r=>[r,score(r)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,n).map(x=>x[0])
-const media=['game','slides','comic','video','image','stickers','screen','text','print','oral','workshop','discussion','event','hebrew','recall']
+const media=['game','slides','comic','video','image','stickers','screen','text','print','oral','workshop','movement','discussion','event','hebrew','recall']
 const mapped={html:'screen',htm:'screen',svg:'image',png:'image',jpg:'image',jpeg:'image',webp:'image',pptx:'slides',mp4:'video',webm:'video',pdf:'print'}
+// Offer up to one useful match per format. A missing technique needs a fresh search.
+function practice(job,db,types,holy,q){
+  const choices=[],requested=[],search=[]
+  const available=Math.min(job.minutes,job.activityMinutes??job.minutes)
+  if(!Number.isInteger(available)||available<1)throw Error('Проверь время блока')
+  const hands=/мастер класс|мастерск|руками|изготов|поделк|вырез|смастер|сплести|роспис/.test(q)
+  const move=/подвижн|двигательн|энердж|разминк|эстафет|залип|сплочен|тимбилд|командн.{0,4} игр/.test(q)
+  const limits=normalize(job.constraints||'')+' '+q
+  const oneMedium=types.size&&[...types].every(t=>['image','stickers','video','slides','comic','print','text'].includes(t))
+  for(const kind of ['workshop','movement']){
+    const craft=kind==='workshop'
+    if(craft&&(holy||/без (мастер|подел|материал|реквизит|инвентар)|не (надо |нужен )?мастер/.test(limits)))continue
+    if(!craft&&/без (игр|движен|активн|подвижн)|не (надо |нужны )?(подвижн|игр)/.test(limits))continue
+    const direct=types.has(kind)||(craft?hands:move)
+    if(direct)requested.push(kind)
+    if(!direct&&(oneMedium||types.has('movement')||types.has('workshop')||hands||move))continue
+    const ranked=top(db.activities.filter(a=>a.kind===kind&&a.age<=job.age&&a.minutes<=available&&
+       (!holy||a.quiet)&&(!/без инвентар|без реквизит/.test(limits)||a.id!=='relay')),a=>{
+      if(craft&&/кулинар|выпеч|готовить|вышив|вязани|керамик|гончар|глин[уыа]|бисер/.test(q))return 0
+      const hits=t=>new Set(normalize(t).match(new RegExp(a.match,'gu'))||[]).size
+      const score=hits(job.topic)*3+hits(job.goal)*5
+      if(score)return score
+      if(!direct)return 0
+      if(craft&&/бумаг|поделк/.test(q)&&a.id==='zine')return 1
+      return !craft&&(a.id==='mirror'||a.id==='pause')?1:0
+    },1)
+    if(ranked.length)choices.push(ranked[0].id)
+    else if(direct)search.push(kind)
+  }
+  return {choices,requested,search}
+}
 export function plan(job,db){
   if(typeof job.topic!=='string'||!job.topic.trim()||job.topic.length>2000)throw Error('Нужна короткая тема без персональных данных')
   const q=normalize(job.topic+' '+(job.goal||''))
@@ -33,11 +64,15 @@ export function plan(job,db){
     const type=mapped[name.split('.').at(-1).toLowerCase()]
     if(type)types.add(type)
   }
-  const holy=job.shabbat===true||job.shabbat!==false&&/шаббат|суббот|йом тов/.test(q)&&!(/до начала шаббат|будн|заранее к шаббат/.test(q))
+  const holy=job.shabbat===true||job.shabbat!==false&&/шаббат|суббот|йом тов/.test(q)&&!(/до начала шаббат|будн|заранее к шаббат|до шаббат|подготовк.{1,2} к шаббат|в пятницу до/.test(q))
   if(holy&&[...types].some(t=>['screen','slides','video'].includes(t)))throw Error('На Шаббат перенеси цифровую часть в подготовку и собери устные варианты')
   if(holy)types.add('oral')
+  if(manual&&!types.size&&job.activities!==false){
+    if(/мастер класс|мастерск|поделк/.test(q)&&!/без мастер|без подел|не нужен мастер/.test(q))types.add('workshop')
+    if(/подвижн|двигательн|эстафет|разминк/.test(q)&&!/без подвиж|без игр|без движен/.test(q))types.add('movement')
+  }
   if(manual&&!types.size){types.add('game');types.add('screen')}
-  if(manual&&types.has('game')&&!holy&&![...types].some(t=>['oral','print','workshop','discussion'].includes(t)))types.add('screen')
+  if(manual&&types.has('game')&&!holy&&![...types].some(t=>['oral','print','workshop','movement','discussion'].includes(t)))types.add('screen')
   if((job.cast||job.objects?.length)&&![...types].some(t=>['comic','slides','image','stickers','video','screen','print'].includes(t)))types.add('image')
   const visual=[...types].some(k=>['slides','comic','video','image','stickers','screen','print'].includes(k))
   const candidates=top(db.profiles,r=>{
@@ -48,6 +83,12 @@ export function plan(job,db){
   const picked=job.profile?db.profiles.find(r=>r.id===job.profile):candidates[0]||db.profiles.at(-1)
   if(!picked)throw Error('Неизвестное действие')
   const keys=new Set(['rebbe-review'])
+  const activities=manual&&job.activities!==false ? practice(job,db,types,holy,q) : {choices:[],requested:[],search:[]}
+  if(activities.choices.length||activities.requested.length){
+    keys.add('activities')
+    for(const id of activities.choices)keys.add(db.activities.find(a=>a.id===id).kind)
+    for(const kind of activities.requested)keys.add(kind)
+  }
   const add=kind=>ruleSets[kind]?.forEach(k=>keys.add(k))
   add(manual?'manual':'editing')
   if(job.jewish!==false||holy||/(?:^| )тор[ауые](?: |$)|евре|пиркей|сефари|мицв|цдак|иврит/.test(q))add('jewish')
@@ -62,16 +103,16 @@ export function plan(job,db){
   if(job.objects?.length)add('objects')
   const digital=types.has('game')&&types.has('screen')&&!holy
   if(digital)add('digitalGame')
-  const legal=s=>s.age==='Все'||s.age.split('–').map(Number).every((n,i)=>i?job.age<=n:job.age>=n)
+  const ageMatch=s=>s.age==='Все'||s.age.split('–').map(Number).every((n,i)=>i?job.age<=n:job.age>=n)
   const terms=words([q,picked.when,picked.effect].join(' '))
-  const styles=visual?top(db.styles.filter(legal),s=>{
+  const styles=visual?top(db.styles.filter(ageMatch),s=>{
     const i=picked.styles.indexOf(s.id)
     const field=types.has('comic')?s.panels:types.has('slides')?s.slide:types.has('video')?s.camera:s.game
     return (i<0?0:30-i*6)+overlap(terms,[s.name,s.task,s.setting,s.game,s.panels].join(' '))+3*overlap(terms,field)
   }):[]
   if(visual&&job.style){
-    const explicit=db.styles.find(s=>s.id===job.style&&legal(s))
-    if(!explicit)throw Error('Стиль не подходит младшему возрасту')
+    const explicit=db.styles.find(s=>s.id===job.style)
+    if(!explicit)throw Error('Неизвестный номер карточки')
     styles.unshift(explicit)
   }
   const style=visual?styles[0]||db.styles.find(s=>s.id==='10'):null
@@ -83,6 +124,7 @@ export function plan(job,db){
     return 'art/o'+id+'.txt'
   })
   const paths=[...keys].map(id=>id+'.txt')
+  for(const id of activities.choices)paths.push('activities/'+id+'.txt')
   if(style)paths.push('art/route.txt','art/s'+style.id+'.txt',...assets,...assets.map(a=>a.replace('.txt','.svg.txt')))
   if(manual)paths.push('paths/'+picked.id+'.txt')
   const files=paths.map(path=>{
@@ -92,7 +134,7 @@ export function plan(job,db){
   return {version:db.version,revision:db.revision,kind:manual?'lesson':'edit',timing:job.minutes,commitment:job.commitment??null,
     formats:[...types],shabbat:holy,profile:manual?picked.id:null,action:manual?picked.effect:'Сохранить смысл исходника',method:method?.id??null,
     style:style?.id??null,styleEffect:style?(types.has('comic')?style.panels:types.has('slides')?style.slide:types.has('video')?style.camera:style.game):null,
-    modes,options:manual?3:0,files,modules:[...keys],possibleStyles:[...new Set(styles.map(s=>s.id))].slice(0,3),
+    modes,activities,options:manual?3:0,files,modules:[...keys],possibleStyles:[...new Set(styles.map(s=>s.id))].slice(0,3),
     methodCandidates:method?[method.id,...top(db.methods.filter(m=>m.id!==method.id),m=>overlap(terms,m.info+' '+m.tags.join(' '))+(method.related.includes(m.id)?1:0)+(candidates.some(x=>x.method===m.id)?2:0),2).map(m=>m.id)]:[],
     gameCandidates:digital?top(db.games,g=>overlap(terms,g.info)).map(g=>g.id):[]}
 }

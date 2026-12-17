@@ -1,0 +1,32 @@
+Практикум JES · выбери по действию и времени один подходящий пример. Перенеси его в тему занятия. Если выбор не подходит, см. поиск в карточке «Практикум».
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities.txt
+
+Третья сторона · Мастер-класс · 10+ · 20 мин · Сменить точку зрения, открыть недостающее свидетельство
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/flip.txt
+
+Книжка, которую читают с двух концов · Мастер-класс · 7+ · 15 мин · Соединить две версии события или две реплики в одном развороте
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/zine.txt
+
+Узор с приглашением · Мастер-класс · 7+ · 25 мин · Придумать понятное приглашение гостю через деталь субботнего стола
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/cover.txt
+
+Эстафета добрых дел · Мастер-класс · 8+ · 20 мин · Согласовать передачу между командами и увидеть последствия каждого решения
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/chain.txt
+
+Картонная сцена с ручкой · Мастер-класс · 10+ · 35 мин · Перевести поворот сюжета в движение механизма
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/cams.txt
+
+Живая лента времени · Командная игра · 7+ · 8 мин · можно спокойно, без реквизита · Согласовать порядок действий без подсказки ведущего
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/line.txt
+
+Кто сейчас ведёт? · Командная игра · 7+ · 6 мин · можно спокойно, без реквизита · Увидеть сигнал партнёра и уступить инициативу
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/mirror.txt
+
+Встречный ход · Командная игра · 8+ · 10 мин · Менять тактику по сигналу партнёра, действовать без выбывания
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/relay.txt
+
+Импульс с разворотом · Командная игра · 7+ · 5 мин · Передать сигнал по кругу, заметить изменение и восстановить связь
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/pulse.txt
+
+Общий счёт без дирижёра · Командная игра · 8+ · 5 мин · можно спокойно, без реквизита · Договориться о праве на ход и включить тех, кто ещё не говорил
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/pause.txt

@@ -18,7 +18,10 @@ https://rnekhoda.github.io/jes/screen/
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/screen/guide.txt
 https://rnekhoda.github.io/jes/screen/kit.zip
 
-Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+Если действие поможет цели, выбери мастер-класс или командную игру. Включи в подготовку ссылки на примеры.
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities/index.txt
+
+Сохрани заданное оформление. Если оно свободно, подбери карточку с учётом младших. При несовпадении используй общий указатель.
 
 Пауза в чате · 12–15 · Опрос реакций, найти недостающее сообщение
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s27.txt

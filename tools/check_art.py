@@ -17,6 +17,13 @@ def verify_art(out, skill, version, online, local):
     assert [int(o['id']) for o in objects]==list(range(1,26))
     source=read(atlas/'index.html')
     route=read(folder/'route.txt')
+    assert 'Пожелания автора важнее предпочтений JES' in online and 'применяй молча' in online
+    assert 'Явный выбор автора имеет приоритет' in route
+    assert 'служебные пояснения' in read(folder.parent/'review.txt')
+    for path in [out/'index.html',out/'JES-offline.txt',atlas/'evidence.html',out/'screen/guide.txt',
+                 *[p for p in (out/'v').rglob('*') if p.name in ('identity.txt','identity.html','characters.txt','characters.html','route.txt','evidence.json','images.txt','images.html')]]:
+        body=read(path)
+        assert not any(term in body for term in ('Без израильской','сионистской символики','Перечисли важные запреты','90% при создании героини','90% — редакционная настройка')),path
     assert folder.name+'/route.txt' in online
     for key in ['visual-qa','characters','identity']:
         assert read(skill/'references'/(key+'.md')) in route

@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd
 
 https://rnekhoda.github.io/jes/studio/#gate-legion · https://github.com/nexu-io/opengame/tree/7fd9e5d39ecd90389c50f2e82b39a51ec88f31ba/templates/games/gate-legion
 
-Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+Сохрани заданное оформление. Если оно свободно, подбери карточку с учётом младших. При несовпадении используй общий указатель.
 
 Ночной экспресс · 12–15 · Табло маршрута, выбрать пересадку
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s01.txt

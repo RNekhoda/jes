@@ -40,14 +40,59 @@ for(const [profile,topic,age,extra,skill,style] of cases){
 const edit=plan({kind:'edit',topic:'Правка письма',jewish:false},db)
 assert.deepEqual(edit.modules,['rebbe-review','de-ai']);assert.equal(edit.method,null)
 assert.throws(()=>plan({...fixture.brief,shabbat:true},db))
-assert.throws(()=>plan({...fixture.brief,style:'28'},db))
+assert.throws(()=>plan({...fixture.brief,style:'99'},db))
+assert.equal(plan({...fixture.brief,style:'28'},db).style,'28')
 assert.throws(()=>plan({...fixture.brief,objects:['99']},db))
 assert.throws(()=>plan(fixture.brief,{...db,hashes:{}}))
 assert.ok(plan({...fixture.brief,formats:['text'],outputs:['x.pptx']},db).modules.includes('slides'))
 const record=lock(fixture.brief)
+const choose=(topic,other={})=>lock({topic,age:13,minutes:45,...other}).plan.activities
+const trials=[
+ ['Скрин переписки и проверка слуха','flip'],
+ ['Мастер-класс. Книга о семейной истории из бумаги','zine'],
+ ['До Шаббата делаем покрытие для халы','cover'],
+ ['Мастер-класс. Цепная реакция помощи','chain'],
+ ['Мастер-класс. Картонный механизм для Пурима','cams'],
+ ['Подвижная игра. Хронология событий без слов','line'],
+ ['Тимбилдинг на Шаббат','mirror'],
+ ['Подвижная эстафета в лагере','relay'],
+ ['Разминка. Передаём ритм','pulse'],
+ ['Командная игра. Учимся не перебивать','pause']
+]
+for(const [topic,id] of trials){
+ const result=lock({topic,age:13,minutes:45})
+ assert.ok(result.plan.activities.choices.includes(id),topic+' '+JSON.stringify(result.plan.activities))
+ assert.ok(result.reading.some(x=>x===db.packs['activities/'+id+'.txt']&&x.includes('youtube.com/watch?v=')))
+}
+assert.equal(db.activities.length,trials.length)
+assert.deepEqual(choose('Мастер-класс по выпечке халы',{shabbat:false}).search,['workshop'])
+assert.deepEqual(choose('Мастер-класс по гончарному делу').search,['workshop'])
+assert.ok(choose('Подготовка к Шаббату. Узор на ткани').choices.includes('cover'))
+assert.deepEqual(choose('Подвижная игра',{activityMinutes:3}).search,['movement'])
+assert.deepEqual(choose('Игра на знакомство',{activities:false}).choices,[])
+assert.deepEqual(choose('Картонный механизм',{formats:['workshop'],age:7,activityMinutes:10}).choices,[])
+assert.ok(!choose('Командная игра без инвентаря').choices.includes('relay'))
+assert.ok(!choose('Тимбилдинг на Шаббат').choices.some(id=>!db.activities.find(a=>a.id===id).quiet))
+assert.ok(!choose('Гостеприимство без мастер-классов').choices.includes('cover'))
 const fixed=lock({...fixture.brief,commitment:{signs:['Обещанный критерий']}})
 assert.throws(()=>compile(fixed,{...fixture,brief:fixed.brief}),/критерий/)
 const demo=compile(record,fixture)
+const linked=compile(record,{...fixture,lesson:{...fixture.lesson,activities:['flip']}})
+for(const file of Object.values(linked.files))assert.ok(file.includes('youtube.com/watch?v=6VwmkDnfWm8')&&file.includes('think-maths.co.uk'))
+assert.throws(()=>compile(record,{...fixture,lesson:{...fixture.lesson,activities:['unknown']}}))
+const preferred=lock({...fixture.brief,style:'28'})
+const variant=compile(preferred,{...fixture,brief:preferred.brief,lesson:{...fixture.lesson,style:'28',visualUse:'PRIVATE NOTE'}})
+assert.ok(variant.files['index.html'].includes('color-mix(in srgb,#25213F'))
+for(const file of [...Object.values(demo.files),...Object.values(variant.files)]){
+ assert.doesNotMatch(file,/PRIVATE NOTE|Стиль \d+|Режимы JES|Как собран материал|№27|visualUse|artDirection/)
+ assert.match(file,/Gareth Manning, CC BY-SA 4.0/)
+}
+const official={details:{banner:'Флаг Израиля'}}
+const withRequest=lock({...fixture.brief,artDirection:official})
+const explicitData={...fixture,brief:withRequest.brief,preflight:{...fixture.preflight,details:official.details}}
+assert.throws(()=>compile(withRequest,{...explicitData,preflight:{...fixture.preflight,details:{banner:'другая эмблема'}}}),/сверить деталь/)
+assert.equal(compile(withRequest,explicitData).report.pending.length,0)
+assert.ok(compile(withRequest,{...explicitData,preflight:fixture.preflight}).report.pending.length>0)
 assert.equal(demo.report.runs,24)
 assert.equal(read('docs/screen/index.html'),demo.files['index.html'])
 assert.equal(read('docs/screen/guide.txt'),demo.files['guide.txt'])

@@ -157,6 +157,20 @@
       "text_url": "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/workshop.txt"
     },
     {
+      "id": "activities",
+      "title": "Практикум",
+      "use": "выбор мастер-класса или игры и поиск примеров",
+      "url": "https://rnekhoda.github.io/jes/v/0.7.0/activities.html",
+      "text_url": "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities.txt"
+    },
+    {
+      "id": "movement",
+      "title": "Подвижные игры",
+      "use": "командные игры и повторный раунд",
+      "url": "https://rnekhoda.github.io/jes/v/0.7.0/movement.html",
+      "text_url": "https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/movement.txt"
+    },
+    {
       "id": "event",
       "title": "Событие",
       "use": "Шаббат, праздник, лагерь, шаббатон",

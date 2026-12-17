@@ -58,6 +58,14 @@ def verify():
     check(RAW+"catalog.txt" in online and WORD not in plain and version in plain, "text catalog")
     docs = [OUT/"index.html", OUT/"catalog.html", OUT/"visual/index.html", OUT/"visual/evidence.html", OUT/"visual/chair.html"]
     docs.append(OUT/"team/index.html")
+    docs.append(OUT/"practice/index.html")
+    practice = OUT/"v"/version/"activities"
+    for row in json.loads(read(SKILL/"scripts/activities.json")):
+        name=row["id"]+".txt"
+        card=read(practice/name)
+        check(name in read(practice/"index.txt") and card in local, "missing activity "+name)
+        check(all(x in card and x in read(docs[-1]) for x in (row['name'],row['video'][0],row['source'][1])),name)
+    check('Практикум' in online and 'activities/index.txt' in read(OUT/"v"/version/"use.txt"),"activity routing")
     from check_brief import verify_brief
     verify_brief(OUT, SKILL, version, online, local)
     from check_art import verify_art
@@ -122,6 +130,7 @@ def verify():
         check(set(kit.namelist())=={"index.html","guide.txt"},"screen archive")
         for fname in kit.namelist():
             check(kit.read(fname).decode()==(OUT/"screen"/fname).read_text(encoding="utf-8"),fname)
+    subprocess.run(["node","tools/test-review.mjs"],cwd=OUT.parent,check=True)
     subprocess.run(["node","tools/test-workflow.mjs"],cwd=OUT.parent,check=True)
     subprocess.run(["node","tools/check-export.mjs"],cwd=OUT.parent,check=True)
     print("OK",version,len(docs),"pages + local fallback, routes, probe, copy actions and plugin")

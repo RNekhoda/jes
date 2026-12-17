@@ -38,7 +38,7 @@ export function lock(brief){
   for(const [name,hash] of Object.entries(db.local))check(sha(lib('../'+name))===hash,'Обновите сборку · '+name)
   const p=plan(brief,db)
   const content=p.files.map(({path})=>{
-    if(path.startsWith('paths/'))return db.packs[path]
+    if(path.startsWith('paths/')||path.startsWith('activities/'))return db.packs[path]
     if(path==='art/route.txt')return db.route
     if(path.startsWith('art/'))return lib('../visual/'+path.slice(4).replace('.svg.txt','.svg'))
     return lib('../references/'+path.replace('.txt','.md'))
@@ -95,10 +95,19 @@ function guide(l,p){
     for(const c of l.cards)add('section',c)
     html.push('</div>')
   }
-  add('h3','Как собран материал')
-  line('JES '+p.version+' · '+p.method+' · '+db.methods.find(m=>m.id===p.method).url)
-  if(p.style)line('№'+p.style+' · '+db.styles.find(s=>s.id===p.style).name+' · '+l.visualUse)
-  if(p.modes.length)line('Режимы JES · '+p.modes.join(' + ')+' · https://rnekhoda.github.io/jes/library/play.txt')
+  for(const id of l.activities??[]){
+    check(p.activities.choices.includes(id),'Проверь соответствие практикума замыслу')
+    const activity=db.activities.find(a=>a.id===id)
+    add('h3','К подготовке · '+activity.name)
+    line(activity.video[2])
+    for(const [label,url] of activity.links){
+      out.push(label+' · '+url)
+      html.push('<p><a href="'+escape(url)+'">'+escape(label)+'</a></p>')
+    }
+  }
+  add('h3','Источники и авторство')
+  line('Методика · Gareth Manning, CC BY-SA 4.0. Адаптация JES · '+db.methods.find(m=>m.id===p.method).url)
+  if(p.modes.length)line('Игровые механики · https://rnekhoda.github.io/jes/library/play.txt')
   return {html:html.join('\n'),text:out.join('\n\n')}
 }
 function checkStudio(d){
@@ -122,7 +131,7 @@ export function compile(record,data){
   const problems=inspectLesson(p,l).fixes
   check(!problems.length,problems.join('\n'))
   const media=p.modules.includes('visual-qa')?'visual':'text'
-  const pre=review({...data.preflight,phase:'plan',medium:media})
+  const pre=review({...data.preflight,phase:'plan',medium:media},record.brief.artDirection)
   check(!pre.fix.length,pre.fix.join(', '))
   if(p.modules.includes('sources'))check(verifyQuote(l),'Нет совпадения цитаты, ссылки, сверки и издания в сохранённых источниках')
   const manual=guide(l,p)
@@ -133,7 +142,7 @@ export function compile(record,data){
     game=data.game
     check(game,'Нет игровых данных')
     if(p.profile==='chat'){
-      check(p.style==='27'&&l.cards?.length===3&&l.cards[0].includes(' · ')&&l.cards[1].includes(' · '),'Для этой сцены нужен стиль 27 и три карточки')
+      check(l.cards?.length===3&&l.cards[0].includes(' · ')&&l.cards[1].includes(' · '),'Для этой сцены нужны три карточки')
       const before=inspectGame(game)
       if(before.length){
         game=repairGraph(game)
@@ -144,8 +153,13 @@ export function compile(record,data){
       check(l.cards[0].includes(game.sort.items[0][1][game.sort.items[0][2]]),'Ключ не совпадает с исходной репликой')
       const report=playThrough(game);runs=report.runs;expected=report.views
       const core=[lib('studio-core.mjs'),lib('screen.mjs').replace(/^import .*$/gm,'')].join('\n').replaceAll('export ','')
-      const values={CORE:core,GUIDE:manual.html,DATA:safe({lesson:l,game})}
+      const values={CORE:core,GUIDE:manual.html,DATA:safe({lesson:{cards:l.cards},game})}
       files['index.html']=lib('screen.html').replace(/@@(CORE|GUIDE|DATA)@@/g,(_,k)=>values[k])
+      if(p.style!=='27'){
+        const [ink,first,second]=db.styles.find(s=>s.id===p.style).palette.split(' ')
+        const theme='body{--ink:color-mix(in srgb,#'+ink+' 55%,black);--lime:color-mix(in srgb,#'+first+' 35%,white);--pink:color-mix(in srgb,#'+second+' 45%,white)}'
+        files['index.html']=files['index.html'].replace('</style>',theme+'</style>')
+      }
       check(!files['index.html'].includes('@@')&&files['index.html'].includes(values.DATA)&&files['index.html'].includes(core),'Сбой сборки игры')
       // Supply the exact on-screen contract to text-only clients from the same data as the player.
       const ui=files['index.html']
@@ -154,16 +168,15 @@ export function compile(record,data){
       const [previous,current]=times.map(([,who,i,time])=>[time,who,l.cards[i].split(' · ')[1]].join(' · '))
       const sort=game.sort.items[0],story=game.story.items
       files['guide.txt']=[
-        'JES '+p.version+' · '+l.title+' · точные данные игры для автора и ведущего',
-        'Мика — девушка. Лёва и Даня — юноши. На экране нет портретов. Не добавляйте сообщений, отметок времени, вариантов ответа и баллов.',
+        l.title+' · памятка ведущему',
+        'Мика, Лёва и Даня участвуют в вымышленной переписке. Сначала покажите только сообщение Мики.',
         current,sort[0]+' '+sort[1].join(' / '),
         story[0][0]+' '+story[0][1].join(' / '),
         'В обоих случаях над сообщением Мики появляется прежняя строка. '+previous,
         ...[1,2].map(i=>story[i][3]+' '+story[i][0]+' '+story[i][1].join(' / ')),
         'Сначала свой ответ про ключ. Затем для сравнения · '+game.final.map(r=>r[0]).join(' / '),
         'Два признака, без числового порога. '+l.goals.map(g=>g.sign).join(' '),
-        'Стиль '+p.style+' · '+l.visualUse+' Сортировка word-card-sort по принципу OpenGame, ветвление story из JES.',
-        'Конец справки. Ниже само пособие.',manual.text
+        'Пособие для проведения занятия',manual.text
       ].join('\n\n')
     }else{
       checkStudio(game)
@@ -188,7 +201,7 @@ export function inspectOutput(record,product,dir,observations){
   for(const [k,v] of Object.entries(r.hash))check(sha(readFileSync(join(dir,k)))===v,'Изменившийся или неполный экспорт · '+k)
   const seen=Object.keys(observations?.views??{}).filter(k=>typeof observations.views[k]==='string'&&observations.views[k].trim().length>5)
   const post=review({...observations?.scene,phase:'export',medium:p.modules.includes('visual-qa')?'visual':'text',
-    checkedId:observations?.digest,exportId:r.digest,expected:r.expected,seen})
+    checkedId:observations?.digest,exportId:r.digest,expected:r.expected,seen},record.brief.artDirection)
   const evidence={digest:observations?.digest,seen,quote:'matched',planReview:!r.pending.length,
     finalReview:post.state==='reported'&&seen.includes('guide'),visual:post.state==='reported',game:r.runs>0||seen.includes('reset')&&seen.includes('end')}
   const pending=[...new Set([...r.pending,...post.pending,...post.fix,...evidenceStatus(p,r.digest,evidence,r.expected)])]

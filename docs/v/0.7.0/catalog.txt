@@ -47,6 +47,10 @@ https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/discussion.txt
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/game.txt
 Мастерская — предмет с учебным смыслом
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/workshop.txt
+Практикум — выбор мастер-класса или игры и поиск примеров
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/activities.txt
+Подвижные игры — командные игры и повторный раунд
+https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/movement.txt
 Событие — Шаббат, праздник, лагерь, шаббатон
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/event.txt
 Адаптация — основной сценарий и минимум две опции

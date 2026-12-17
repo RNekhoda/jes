@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/GarethManning/education-agent-skills/17b648edd
 
 https://rnekhoda.github.io/jes/studio/#story · Сценарный движок JES
 
-Для визуала выбери одну допустимую карточку с учётом младших. При несовпадении используй общий указатель.
+Сохрани заданное оформление. Если оно свободно, подбери карточку с учётом младших. При несовпадении используй общий указатель.
 
 Карта улиц · Все · Карта квартала, сопоставить виды
 https://raw.githubusercontent.com/RNekhoda/jes/main/docs/v/0.7.0/art/s10.txt
