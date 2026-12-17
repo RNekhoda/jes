@@ -44,7 +44,11 @@ def verify():
     version = index["version"]
     start, catalog = Page(OUT/"index.html"), Page(OUT/"catalog.html")
     online, local = read(OUT/"JES-START.txt"), read(OUT/"JES-offline.txt")
-    check(set(start.buttons)=={"rules","probe","trial"} and set(start.buttons)<=start.ids,"copy targets")
+    check(start.buttons==["rules","trial","probe"] and set(start.buttons)<=start.ids,"copy targets")
+    check(start.urls==["https://chatgpt.com/"], "only link to ChatGPT from the setup guide")
+    check("setup" in start.ids and "Подключите JES в ChatGPT" in start.body, "shared setup link")
+    check(all(label in start.body for label in ("Создать проект", "Настройки проекта", "Инструкции", "Сохранить")), "project setup steps")
+    check('<code id="trial">/JES</code>' in read(OUT/"index.html") and '<code id="probe">/JES проверка</code>' in read(OUT/"index.html"),"launch commands")
     check("".join(start.rules)==online and WORD not in online, "starter and site diverged")
     check(version in online and version in catalog.body and index["catalog"] in online, "version")
     check("references/" not in online and "автономная версия" in local and "заново открой" not in local, "nonportable instruction")

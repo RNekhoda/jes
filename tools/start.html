@@ -1,52 +1,69 @@
 <!doctype html>
-<html lang="ru"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JES · Помощник методиста</title>
-<meta name="description" content="От первой идеи до занятия, шаббатона или лагеря. Подключите методическую библиотеку JES в своём ChatGPT.">
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как подключить JES в ChatGPT через «Создать проект»</title>
+<meta name="description" content="Создайте проект в своём ChatGPT, добавьте инструкцию JES и отправьте первую команду. Все три шага на одной странице.">
 <style>
-*{box-sizing:border-box}html{--ink:#172240;--paper:#f8f6ec;--blue:#193ed2;--lemon:#e6fa6c;--orange:#ff6635}
-body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.48 'Segoe UI',Arial,sans-serif}
-main,body>header,body>footer{width:min(1120px,91%);margin:auto}header,nav,footer,.row{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-body>header{justify-content:space-between;padding:18px 0;border-bottom:1px solid}
-.logo{font:bold 40px/.95 Arial,sans-serif;letter-spacing:-.08em;color:var(--blue)}.logo i{color:var(--orange)}
-.tag,.num,small{font:700 13px/1.25 'Courier New',monospace;text-transform:uppercase;letter-spacing:.07em}
-a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em}nav a{font-size:15px;font-weight:650}
-h1,h2,h3,p{margin:0}h1,h2,h3{letter-spacing:-.05em;line-height:1.04;font-family:Arial,sans-serif}
-h1{font-size:clamp(54px,6.6vw,88px);margin:18px 0 20px;letter-spacing:-.064em}
-h1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.055em;color:var(--blue)}
-.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:5%;align-items:center;padding:48px 0}
-.account{font-weight:650;font-size:clamp(19px,1.82vw,24px);letter-spacing:-.02em;margin:0 0 10px}
-.account mark{display:inline-block;position:relative;isolation:isolate;color:var(--ink);background:none;white-space:nowrap;font-weight:750}
-.account mark::before{content:"";position:absolute;inset:.07em -.25em .01em -.18em;background:var(--lemon);z-index:-1;
- transform:rotate(-1.3deg);clip-path:polygon(0 6%,99% 0,100% 89%,64% 96%,1% 100%,2% 55%)}
-.intro{max-width:560px;font-size:clamp(17px,1.5vw,20px)}
-.art{align-self:center;margin:0}.art svg{display:block;width:100%;height:auto}
-.demos{margin-top:20px;gap:15px;font-size:16px;font-weight:650}.demos .btn{background:var(--ink);color:white}.demos .btn:hover{background:var(--blue)}.setup{background:var(--blue);color:#fff;border-radius:20px;padding:clamp(22px,3vw,40px)}
-h2{font-size:clamp(34px,4vw,48px)}h3{font-size:23px;margin:12px 0;letter-spacing:-.03em}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:28px 0 18px}.steps>div{border-top:1px solid #ffffff73;padding-top:16px;min-width:0}
-.num,.setup a{color:var(--lemon)}.steptext{font-size:16px;margin-bottom:16px}
-button,.btn{font:700 16px/1.25 'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--lemon);border-radius:8px;
-padding:13px 17px;border:none;cursor:pointer;display:inline-block;text-decoration:none}
-button:hover,.btn:hover{background:#fff}.setup a.btn{color:var(--ink)}button:focus-visible,a:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
-details{border-top:1px solid #ffffff73;padding:14px 0 0;margin-top:12px}summary{cursor:pointer;font-weight:600}textarea{width:100%;padding:16px;border:0;border-radius:8px;font:16px/1.5 'Segoe UI',Arial,sans-serif;margin:12px 0 6px;resize:vertical}
-output{display:block;font-size:15px;font-weight:600;margin-top:8px;color:var(--lemon)}
-.options{padding:42px 0;display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.example{background:var(--lemon);border-radius:16px;padding:25px;align-self:start}
-.example p{font-size:21px;line-height:1.4;margin:16px 0 20px;letter-spacing:-.015em}.example button{background:var(--ink);color:white}.example output{color:var(--ink)}
-.example button:hover{background:var(--blue)}.faq p{margin:10px 0 16px}footer{border-top:1px solid;padding:24px 0 38px;justify-content:space-between}footer nav{gap:15px}
-@media(max-width:850px){.hero{grid-template-columns:1.6fr 1fr}.steps{grid-template-columns:1fr;gap:16px}.options{gap:22px}}
-@media(max-width:660px){nav,.row{gap:12px}nav a{font-size:14px}header .tag{display:none}.hero{grid-template-columns:1fr;padding:30px 0 20px;gap:12px}.art{width:min(78%,285px);margin:auto}h1{font-size:clamp(44px,11vw,62px);margin-bottom:14px}.options{grid-template-columns:1fr;padding:24px 0}.setup{border-radius:12px}.example p{font-size:19px}.account{font-size:clamp(17px,5.1vw,21px)}}
-@media(max-width:460px){.account mark{display:table}}
-</style></head>
+*{box-sizing:border-box}
+:root{--ink:#172240;--blue:#193ed2;--lime:#e6fa6c;--paper:#f8f6ec;--line:#dce0ea}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.48 'Segoe UI',Arial,sans-serif}
+main{width:min(1000px,92%);margin:clamp(20px,3vh,44px) auto 32px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 12px 20px}
+h1,h2,p,figure,ol{margin:0}
+h1,h2{font-family:Arial,sans-serif;line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(36px,4.55vw,56px);margin:10px 0 12px}
+h2{font-size:clamp(22px,2.2vw,26px);letter-spacing:-.032em;margin-bottom:8px}
+.version{color:var(--blue);font:700 13px/1.3 'Courier New',monospace;text-transform:uppercase;letter-spacing:.07em}
+header p{font-size:clamp(17px,1.8vw,20px)}
+mark{display:inline-block;color:inherit;background:linear-gradient(transparent 27%,var(--lime) 27%,var(--lime) 98%,transparent 98%);font-weight:700}
+figure{flex:0 0 17%}figure svg{width:100%;height:auto;display:block}
+ol{list-style:none;padding:0 clamp(20px,3vw,34px);background:white;border:1px solid var(--line);border-radius:24px;box-shadow:0 8px 0 #1722400a}
+li{display:grid;grid-template-columns:46px minmax(0,1fr) 266px;align-items:start;gap:20px;padding:clamp(20px,3.1vh,32px) 0}
+li+li{border-top:1px solid var(--line)}
+.num{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:#eef1ff;color:var(--blue);font:bold 23px/1 Arial,sans-serif}
+li:last-child .num{background:var(--lime);color:var(--ink)}
+strong{font-weight:650}code{color:var(--blue);font:700 .95em/1.25 Consolas,monospace;white-space:nowrap}
+.action{align-self:center;position:relative}
+button,.button{display:flex;align-items:center;justify-content:center;gap:10px;padding:13px 10px;width:100%;min-height:50px;border:0;border-radius:12px;cursor:pointer;font:650 16px/1.3 'Segoe UI',Arial,sans-serif;text-decoration:none;background:var(--blue);color:white}
+.button{background:var(--ink)}
+button:hover,.button:hover{background:#102eaa}
+button:active,.button:active{transform:translateY(1px)}
+:is(a,button,summary,textarea):focus-visible{outline:3px solid #ff6635;outline-offset:4px}
+button svg,.button svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+output{display:block;color:#115e45;font-size:14px;font-weight:600;line-height:1.35;text-align:center}
+output:not(:empty){margin-top:7px}
+details{margin-top:12px;font-size:15px}
+summary{cursor:pointer;color:var(--blue);font-weight:600;width:fit-content}
+details p{margin:9px 0}
+textarea{width:100%;display:block;min-height:185px;border-radius:10px;padding:12px;line-height:1.45;font-size:16px;resize:vertical;border:1px solid #929cb3;color:var(--ink);background:#fafbff}
+#check{margin:22px auto 0;width:fit-content;max-width:min(100%,630px)}
+#check summary{margin:auto;color:var(--ink)}
+#check button{width:auto;margin:12px auto 0;min-height:42px;padding:10px 16px;font-size:15px}
+@media(max-width:850px){
+ main{max-width:640px}header{padding:0 4px 20px}figure{flex-basis:22%}
+ li{grid-template-columns:38px minmax(0,1fr);gap:14px}.action{grid-column:2;width:fit-content}button,.button{padding-inline:18px}
+}
+@media(max-width:520px){
+ main{width:93%}header{position:relative;display:block;padding:5px 5px 18px}
+ figure{position:absolute;width:74px;right:3px;top:-8px}h1{margin-top:24px;font-size:clamp(32px,8.5vw,39px)}
+ ol{padding:0 16px;border-radius:18px}li{grid-template-columns:30px minmax(0,1fr);gap:12px 10px}
+ h2{margin:3px 0 0;font-size:21px}li>div:first-of-type{display:contents}li p,li details,.action{grid-column:1/-1}
+ .num{font-size:18px}.action{width:100%}li details{margin-top:0}body{font-size:16px}
+}
+@media print{body{background:white}main{width:100%}li{grid-template-columns:40px 1fr}.action,details{display:none}}
+</style>
+</head>
 <body>
-<header><div class="row"><span class="logo">JES<i>.</i></span><span class="tag">Jewish Education Studio</span></div>
-<nav><a href="catalog.html">Каталог (%%COUNT%%)</a><a href="https://github.com/RNekhoda/jes">GitHub ↗</a></nav></header>
-<main>
-<section class="hero"><div><span class="tag">Для методиста &nbsp; / &nbsp; версия %%VERSION%%</span>
-<h1>С чего начнём<br><em>занятие?</em></h1>
-<p class="account">JES работает <mark>в вашем аккаунте ChatGPT</mark></p>
-<p class="intro">Расскажите о проекте и первой задумке. JES поможет поставить цель и подготовит основной сценарий и ещё минимум два варианта для разных площадок.</p><div class="row demos"><a class="btn" href="screen/">▶ За рамкой · EnerJew</a><a href="season/">Вечеринка</a><a href="sources/">Sefaria</a><a href="studio/">Собрать игру</a><a href="library/">Библиотека</a><a href="team/">Пример 1 + 2</a></div></div>
-<figure class="art"><svg viewBox="0 0 460 354" role="img" aria-label="Ожившая кассета в синей кипе со звездой Давида машет рукой и спрашивает «А если…»">
+<main id="setup">
+<header>
+<div>
+<span class="version">JES · версия %%VERSION%%</span>
+<h1>Подключите JES в ChatGPT</h1>
+<p>Настройте помощника методиста один раз <mark>в своём аккаунте ChatGPT</mark>.</p>
+</div>
+<figure aria-hidden="true"><svg viewBox="0 0 460 354" role="img" aria-label="Ожившая кассета в синей кипе со звездой Давида машет рукой и спрашивает «А если…»">
 <ellipse cx="228" cy="334" rx="138" ry="9" fill="#172240" opacity=".11"/>
 <g stroke="#172240" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" fill="#fffdf3">
 <!-- Springy legs and blue sneakers -->
@@ -104,41 +121,71 @@ output{display:block;font-size:15px;font-weight:600;margin-top:8px;color:var(--l
 <text x="88" y="61" stroke="none" text-anchor="middle" fill="#172240" font-family="Arial,sans-serif" font-weight="bold" font-size="31" letter-spacing="-1.7">А если…</text>
 </g></g>
 <path d="M399 218L406 244L431 251L406 257L399 283L392 257L366 251L392 244Z M65 247L70 263L86 268L70 273L65 289L60 273L44 268L60 263Z" fill="#193ed2"/>
-</svg></figure></section>
-<section class="setup"><h2>Подключите JES в ChatGPT</h2>
-<div class="steps"><div><span class="num">01</span><h3>Возьмите инструкцию</h3>
-<p class="steptext">При обновлении замените текст целиком. Для начала работы аккаунт GitHub и ключ API не нужны.</p>
-<button data-copy="rules">Скопировать инструкцию</button><output aria-live="polite"></output></div>
-<div><span class="num">02</span><h3>Создайте проект JES</h3>
-<p class="steptext">В меню проекта выберите «••• → Настройки проекта → Инструкции». Вставьте текст и сохраните.</p>
-<a class="btn" target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">Открыть ChatGPT ↗</a></div>
-<div><span class="num">03</span><h3>Проверьте связь</h3>
-<p class="steptext">В новом чате проекта отправьте <strong id="probe">/JES проверка</strong>. Сверьте версию %%VERSION%%, название приёма и слово внизу <a href="v/%%VERSION%%/ideas.html">карточки «Разгон»</a>.</p>
-<button data-copy="probe">Скопировать команду</button><output aria-live="polite"></output></div></div>
-<details id="manual"><summary>Показать инструкцию для ручного копирования</summary>
-<textarea readonly id="rules" aria-label="Инструкция JES" rows="12">%%INSTRUCTIONS%%</textarea>
-<a href="JES-START.txt" download>Скачать инструкцию TXT</a></details>
-</section>
-<section class="options">
-<div class="example"><small>Проба &nbsp; / &nbsp; EnerJew</small><p id="trial">/JES Готовим для EnerJew пособие на час перед каникулами. Возраст 12–17 лет. Хотим весело провести время и придумать повод встретиться снова. К концу встречи ребята смогут составить конкретное приглашение вместе. Условия в разных городах отличаются.</p>
-<button data-copy="trial">Скопировать пример</button><output aria-live="polite"></output></div>
-<div class="faq"><h3>Как продолжить</h3>
-<p>Опишите удачный финал встречи своими словами. JES предложит эскиз и две опции проведения. После одобрения вы получите все три варианта с общей проверкой задач и обратной связью. Создание файлов зависит от инструментов чата.</p>
-<h3>Если каталог не открылся</h3>
-<p>Включите веб-поиск и повторите проверку с <a href="https://raw.githubusercontent.com/RNekhoda/jes/main/docs/catalog.txt">прямой ссылкой на каталог</a>. Или <a download href="JES-offline.txt">скачайте JES с карточками</a>, добавьте файл в проект и напишите «Используй приложенный JES-offline.txt как руководство. /JES». Эта копия обновляется вручную.</p>
-<p>Не указывайте данные детей. В общем проекте чаты видят другие участники.</p></div></section>
-</main><footer><small>JES / %%VERSION%%</small><nav><a href="visual/">34 стиля и 25 схем</a><a href="visual/evidence.html">Источники проверки</a><a href="catalog.html">Все методики</a><a href="JES-plugin.zip" download>Плагин ZIP</a><a href="index.json">JSON</a><a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt">Справка ChatGPT</a></nav></footer>
+</svg></figure>
+</header>
+<ol aria-label="Настройка JES" role="list">
+<li>
+<span class="num" aria-hidden="true">1</span>
+<div>
+<h2>Создайте проект</h2>
+<p>В боковой панели ChatGPT рядом с <strong>«Проекты»</strong> нажмите <strong>«+»</strong> (Новый проект). Введите название <strong>JES</strong> и нажмите <strong>«Создать проект»</strong>.</p>
+</div>
+<div class="action">
+<a class="button" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Открыть ChatGPT<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+</li>
+<li>
+<span class="num" aria-hidden="true">2</span>
+<div>
+<h2>Добавьте инструкцию JES</h2>
+<p>Скопируйте инструкцию с этой страницы. В проекте JES справа вверху нажмите <strong>«•••» → «Настройки проекта» → «Инструкции»</strong>. Вставьте весь текст в это поле и нажмите <strong>«Сохранить»</strong>.</p>
+<details id="manual">
+<summary>Показать текст для ручного копирования</summary>
+<textarea readonly id="rules" aria-label="Инструкция JES" rows="8" spellcheck="false">%%INSTRUCTIONS%%</textarea>
+</details>
+</div>
+<div class="action">
+<button type="button" data-copy="rules"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4.5 16A2.5 2.5 0 0 1 3 13.7V5.5A2.5 2.5 0 0 1 5.5 3h8.2A2.5 2.5 0 0 1 16 4.5"/></svg>Скопировать инструкцию</button>
+<output aria-live="polite"></output>
+</div>
+</li>
+<li>
+<span class="num" aria-hidden="true">3</span>
+<div>
+<h2>Запустите JES</h2>
+<p>Откройте новый чат <strong>внутри проекта JES</strong> и отправьте <code id="trial">/JES</code>. Помощник задаст три вопроса о занятии. Ответьте своими словами.</p>
+</div>
+<div class="action">
+<button type="button" data-copy="trial"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4.5 16A2.5 2.5 0 0 1 3 13.7V5.5A2.5 2.5 0 0 1 5.5 3h8.2A2.5 2.5 0 0 1 16 4.5"/></svg>Скопировать /JES</button>
+<output aria-live="polite"></output>
+</div>
+</li>
+</ol>
+<details id="check">
+<summary>Как проверить подключение?</summary>
+<p>Отправьте <code id="probe">/JES проверка</code> в чате проекта. При успешном подключении JES назовёт версию библиотеки, первый приём и контрольное слово, а также даст две ссылки.</p>
+<p>Если JES не узнаёт команду, проверьте, что чат открыт в проекте JES и инструкция сохранилась в его настройках. Если не открывается каталог, включите веб-поиск и повторите проверку.</p>
+<button type="button" data-copy="probe">Скопировать команду проверки</button>
+<output aria-live="polite"></output>
+</details>
+</main>
 <script>
 for(const button of document.querySelectorAll('button[data-copy]')){
  button.onclick=async()=>{
   const area=document.getElementById(button.dataset.copy),out=button.nextElementSibling;
-  try {await navigator.clipboard.writeText(area.value||area.textContent);out.textContent='Скопировано'}
-  catch {
-    if(area.tagName==='TEXTAREA'){area.closest('details').open=true;area.focus();area.select()}
-    else {const r=document.createRange(),s=window.getSelection();r.selectNodeContents(area);s.removeAllRanges();s.addRange(r)}
-    out.textContent='Текст выделен. Выберите «Копировать».'
+  try {
+   await navigator.clipboard.writeText(area.value||area.textContent);
+   out.textContent=area.id==='rules'?'Инструкция скопирована':'Команда скопирована';
+  }catch{
+   if(area.tagName==='TEXTAREA'){
+    area.closest('details').open=true;area.focus();area.select();
+   }else{
+    const r=document.createRange(),s=window.getSelection();
+    r.selectNodeContents(area);s.removeAllRanges();s.addRange(r);
+   }
+   out.textContent='Текст выделен. Выберите «Копировать».';
   }
- }
+ };
 }
 </script>
 </body></html>

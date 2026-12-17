@@ -198,7 +198,7 @@ def build():
     put("JES-START.txt", online)
     put("JES-offline.txt", local+"\n\n## Сохранённые сверки\n\n"+read(OUT/"sources/index.txt"))
     put("index.html", render(read(ROOT/"tools/start.html"), {
-        "VERSION":version, "INSTRUCTIONS":online, "COUNT":len(paths)}))
+        "VERSION":version, "INSTRUCTIONS":online}))
     put("paper.css",read(ROOT/"tools/paper.css"))
     (OUT/".nojekyll").touch()
     archive = OUT/"JES-plugin.zip"
