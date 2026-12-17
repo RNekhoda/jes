@@ -3,14 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Как подключить JES в ChatGPT через «Создать проект»</title>
-<meta name="description" content="Создайте проект в своём ChatGPT, добавьте инструкцию JES и отправьте первую команду. Все три шага на одной странице.">
+<title>JES в ChatGPT · Подключение и первые шаги</title>
+<meta name="description" content="Как создать проект JES в ChatGPT, начать со своей идеи и собрать занятие с помощью методической библиотеки.">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#172240;--blue:#193ed2;--lime:#e6fa6c;--paper:#f8f6ec;--line:#dce0ea}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.48 'Segoe UI',Arial,sans-serif}
-main{width:min(1000px,92%);margin:clamp(20px,3vh,44px) auto 32px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 12px 20px}
+main{width:min(1000px,92%);margin:clamp(20px,3vh,44px) auto 32px;position:relative}
+section{position:relative;scroll-margin-top:44px;outline:none}
+#inside,#inside:target ~ #setup{display:none}
+#inside:target{display:block}
+header{padding:0 19% 20px 12px;min-height:148px}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.turn{display:flex;align-items:center;gap:8px;font-size:15px;line-height:1.15;font-weight:650;color:var(--blue);text-decoration:none}
+.turn svg{width:44px;height:44px;padding:11px;background:var(--blue);color:white;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;border-radius:50%;flex:none}
+.turn:hover svg,.turn:focus-visible svg{background:var(--lime);color:var(--ink)}
+.back svg{transform:rotate(180deg)}
+@media(min-width:1220px){
+ .turn{position:absolute;top:56%;transform:translateY(-50%);flex-direction:column;gap:12px;width:98px;text-align:center}
+ .forward{left:calc(100% + 6px)}.back{right:calc(100% + 6px)}
+ .turn svg{width:62px;height:62px;padding:15px;order:-1}
+}
 h1,h2,p,figure,ol{margin:0}
 h1,h2{font-family:Arial,sans-serif;line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
 h1{font-size:clamp(36px,4.55vw,56px);margin:10px 0 12px}
@@ -18,12 +31,15 @@ h2{font-size:clamp(22px,2.2vw,26px);letter-spacing:-.032em;margin-bottom:8px}
 .version{color:var(--blue);font:700 13px/1.3 'Courier New',monospace;text-transform:uppercase;letter-spacing:.07em}
 header p{font-size:clamp(17px,1.8vw,20px)}
 mark{display:inline-block;color:inherit;background:linear-gradient(transparent 27%,var(--lime) 27%,var(--lime) 98%,transparent 98%);font-weight:700}
-figure{flex:0 0 17%}figure svg{width:100%;height:auto;display:block}
+figure{position:absolute;right:12px;top:0;width:16%;pointer-events:none}figure svg{width:100%;height:auto;display:block}
 ol{list-style:none;padding:0 clamp(20px,3vw,34px);background:white;border:1px solid var(--line);border-radius:24px;box-shadow:0 8px 0 #1722400a}
 li{display:grid;grid-template-columns:46px minmax(0,1fr) 266px;align-items:start;gap:20px;padding:clamp(20px,3.1vh,32px) 0}
 li+li{border-top:1px solid var(--line)}
 .num{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:#eef1ff;color:var(--blue);font:bold 23px/1 Arial,sans-serif}
 li:last-child .num{background:var(--lime);color:var(--ink)}
+#inside li{grid-template-columns:46px minmax(0,1fr)}
+#inside p{max-width:76ch;text-wrap:pretty}
+blockquote{margin:12px 0 0;border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:12px 18px;background:#f2f5ff;font-size:1.03em}
 strong{font-weight:650}code{color:var(--blue);font:700 .95em/1.25 Consolas,monospace;white-space:nowrap}
 .action{align-self:center;position:relative}
 button,.button{display:flex;align-items:center;justify-content:center;gap:10px;padding:13px 10px;width:100%;min-height:50px;border:0;border-radius:12px;cursor:pointer;font:650 16px/1.3 'Segoe UI',Arial,sans-serif;text-decoration:none;background:var(--blue);color:white}
@@ -42,86 +58,68 @@ textarea{width:100%;display:block;min-height:185px;border-radius:10px;padding:12
 #check summary{margin:auto;color:var(--ink)}
 #check button{width:auto;margin:12px auto 0;min-height:42px;padding:10px 16px;font-size:15px}
 @media(max-width:850px){
- main{max-width:640px}header{padding:0 4px 20px}figure{flex-basis:22%}
+ main{max-width:640px}header{padding:0 4px 20px;min-height:0}figure{width:17%;top:50px;right:4px}
+ h1{max-width:81%}header p{max-width:82%}
+ #inside li{grid-template-columns:38px minmax(0,1fr)}
  li{grid-template-columns:38px minmax(0,1fr);gap:14px}.action{grid-column:2;width:fit-content}button,.button{padding-inline:18px}
 }
 @media(max-width:520px){
  main{width:93%}header{position:relative;display:block;padding:5px 5px 18px}
- figure{position:absolute;width:74px;right:3px;top:-8px}h1{margin-top:24px;font-size:clamp(32px,8.5vw,39px)}
+ figure{width:19%;right:3px;top:64px}h1{margin-top:12px;font-size:clamp(29px,8.5vw,39px)}
+ header p{max-width:none}.version{font-size:11px}.turn{font-size:14px;gap:6px}
+ #inside li{grid-template-columns:30px minmax(0,1fr)}
+ blockquote{grid-column:1/-1;margin:0;padding:10px 12px}
  ol{padding:0 16px;border-radius:18px}li{grid-template-columns:30px minmax(0,1fr);gap:12px 10px}
  h2{margin:3px 0 0;font-size:21px}li>div:first-of-type{display:contents}li p,li details,.action{grid-column:1/-1}
  .num{font-size:18px}.action{width:100%}li details{margin-top:0}body{font-size:16px}
 }
-@media print{body{background:white}main{width:100%}li{grid-template-columns:40px 1fr}.action,details{display:none}}
+@media print{body{background:white}main{width:100%}li{grid-template-columns:40px 1fr}.action,details,.turn{display:none}}
 </style>
 </head>
 <body>
-<main id="setup">
+<main>
+<section id="inside" aria-labelledby="inside-title" tabindex="-1">
 <header>
-<div>
+<div class="topline">
 <span class="version">JES · версия 0.7.0</span>
-<h1>Подключите JES в ChatGPT</h1>
-<p>Настройте помощника методиста один раз <mark>в своём аккаунте ChatGPT</mark>.</p>
+<a class="turn back" href="#setup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>К настройке</a>
 </div>
-<figure aria-hidden="true"><svg viewBox="0 0 460 354" role="img" aria-label="Ожившая кассета в синей кипе со звездой Давида машет рукой и спрашивает «А если…»">
-<ellipse cx="228" cy="334" rx="138" ry="9" fill="#172240" opacity=".11"/>
-<g stroke="#172240" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" fill="#fffdf3">
-<!-- Springy legs and blue sneakers -->
-<path d="M193 246Q173 274 176 306M259 251Q262 289 292 303" stroke-width="13" fill="none"/>
-<path d="M160 300Q165 293 190 296L193 322Q192 331 182 332L111 330C102 316 116 296 140 298L153 305Z" fill="#193ed2"/>
-<path d="M110 319Q137 324 192 320L194 330Q166 337 111 330Q106 327 110 319Z"/>
-<path d="M144 301L135 307M154 305L146 311" stroke="#fffdf3" stroke-width="3"/>
-<g transform="rotate(-12 303 306)">
-<path d="M275 301L303 294L309 302Q334 288 350 303Q359 312 356 324H272Z" fill="#193ed2"/>
-<path d="M272 317Q320 324 356 315L357 325Q334 334 272 327Z"/>
-<path d="M311 302L318 308M322 298L328 304" stroke="#fffdf3" stroke-width="3"/>
-</g>
-<!-- One hand points to the introduction, the other waves -->
-<path d="M154 207Q111 232 83 199M323 205Q386 229 398 163" stroke-width="12" fill="none"/>
-<g transform="translate(2 12) rotate(-14 63 187)">
-<path d="M77 170Q101 181 94 198L85 211Q66 226 55 215Q40 218 39 206Q28 202 33 189L15 187C2 185 5 168 19 169L51 169Q45 159 56 156Q65 154 77 170Z"/>
-<path d="M33 189L53 190Q62 192 56 201L42 206M56 201Q64 205 55 215M51 169Q54 176 70 179Q61 182 61 188" fill="none" stroke-width="3"/>
-<path d="M80 212L94 189Q100 182 105 190L86 221Q78 222 80 212Z"/>
-</g>
-<g transform="translate(8 0) rotate(12 393 125)">
-<path d="M372 162C356 150 360 141 345 125C337 116 348 106 357 112L369 122L359 89C355 76 370 71 376 83L387 109L386 75C385 61 403 61 404 74L405 109L416 86C422 75 436 81 432 94L422 126Q419 149 403 162Z"/>
-<path d="M369 122Q388 123 393 141M399 121L402 130" fill="none" stroke-width="3"/>
-<rect x="368" y="156" width="40" height="13" rx="6.5"/>
-</g>
-<path d="M373 65L362 52M391 54L389 37M438 63L450 52" stroke-width="4" stroke="#193ed2"/>
-<!-- Cassette shell and tape reels -->
-<g transform="rotate(7 232 172)">
-<rect x="129" y="81" width="211" height="183" rx="21" fill="#c54127"/>
-<rect x="120" y="73" width="212" height="183" rx="21" fill="#ff6635"/>
-<rect x="136" y="101" width="182" height="100" rx="16" fill="#ffbc85"/>
-<path d="M136 173H318V186Q318 201 302 201H152Q136 201 136 186Z" fill="#e6fa6c"/>
-<path d="M151 256L167 236H284L301 256Z" fill="#ffbc85"/>
-<circle cx="142" cy="88" r="4"/><circle cx="306" cy="88" r="4"/>
-<path d="M173 247H183M265 247H275" stroke-width="6"/>
-<!-- Cover face -->
-<path d="M183 127Q190 114 205 114M246 112Q264 107 274 119" fill="none" stroke-width="5.5"/>
-<ellipse cx="205" cy="160" rx="23" ry="32"/><ellipse cx="254" cy="156" rx="24" ry="33"/>
-<g stroke="none" fill="#172240">
-<ellipse cx="197" cy="159" rx="11" ry="19"/><ellipse cx="246" cy="156" rx="11" ry="19"/>
-<circle cx="201" cy="152" r="4" fill="white"/><circle cx="250" cy="149" r="4" fill="white"/>
-</g>
-<path d="M208 205Q239 212 261 193C262 234 221 239 208 205Z" fill="#172240"/>
-<path d="M222 219Q233 209 251 215Q239 231 222 219" fill="#ff9482" stroke="none"/>
-<path d="M204 209L210 201M256 191L265 195" stroke-width="3.5"/>
-<path d="M179 194L183 188M187 197L191 191M275 184L279 178M283 187L287 181" stroke-width="3.5" stroke="#bd2b1d"/>
-<!-- Kippah with a woven rim -->
-<g transform="rotate(-14 244 71)">
-<path d="M180 80C185 3 299 1 309 79Q248 101 180 80Z" fill="#193ed2"/>
-<path d="M242 24Q207 34 205 83M247 24Q279 34 285 83" stroke-width="2.6" fill="none"/>
-<path d="M185 73Q248 91 304 72" fill="none" stroke="#f8f6ec" stroke-width="3.3" stroke-dasharray="5 5"/>
-<path d="M244 35L261 65H227ZM244 75L227 45H261Z" stroke="#e6fa6c" stroke-width="3" fill="none"/>
-</g></g>
-<g transform="translate(-2 -2) scale(.93) rotate(-7 90 53)">
-<path d="M33 18H142Q164 18 164 42V65Q164 82 145 82H132L143 106L104 82H33Q12 82 12 60V40Q12 18 33 18Z" fill="#e6fa6c"/>
-<text x="88" y="61" stroke="none" text-anchor="middle" fill="#172240" font-family="Arial,sans-serif" font-weight="bold" font-size="31" letter-spacing="-1.7">А если…</text>
-</g></g>
-<path d="M399 218L406 244L431 251L406 257L399 283L392 257L366 251L392 244Z M65 247L70 263L86 268L70 273L65 289L60 273L44 268L60 263Z" fill="#193ed2"/>
-</svg></figure>
+<h1 id="inside-title">Что внутри JES</h1>
+<p>JES помогает собрать занятие. <mark>Замысел и проверка — за вами.</mark></p>
+</header>
+<ol aria-label="Как работать с JES" role="list">
+<li>
+<span class="num" aria-hidden="true">1</span>
+<div>
+<h2>Что есть в библиотеке</h2>
+<p>Методики, еврейские источники из Sefaria, игровые механики и 34 стиля для иллюстраций, комиксов и слайдов.</p>
+</div>
+</li>
+<li>
+<span class="num" aria-hidden="true">2</span>
+<div>
+<h2>Начните со своей идеи</h2>
+<p>Назовите возраст, время и то, чему хотите научить ребят. Добавьте первую задумку.</p>
+<blockquote><code>/JES</code> Ребятам 13–16 лет, у нас 45 минут. Хочу научить их отличать факт от догадки. Начнём со скриншота переписки. Какой поворот можно придумать?</blockquote>
+</div>
+</li>
+<li>
+<span class="num" aria-hidden="true">3</span>
+<div>
+<h2>Выберите ход и проверьте его</h2>
+<p>JES предложит основной сценарий и ещё два варианта. Выберите подходящий, добавьте свою историю. Перед встречей сверьте цитаты, пройдите игру сами и засеките время.</p>
+</div>
+</li>
+</ol>
+</section>
+<section id="setup" aria-labelledby="setup-title" tabindex="-1">
+<header>
+<div class="topline">
+<span class="version">JES · версия 0.7.0</span>
+<a class="turn forward" href="#inside">Что внутри<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+</div>
+<h1 id="setup-title">Подключите JES в ChatGPT</h1>
+<p>Настройте помощника методиста один раз <mark>в своём аккаунте ChatGPT</mark>.</p>
 </header>
 <ol aria-label="Настройка JES" role="list">
 <li>
@@ -223,6 +221,66 @@ textarea{width:100%;display:block;min-height:185px;border-radius:10px;padding:12
 <button type="button" data-copy="probe">Скопировать команду проверки</button>
 <output aria-live="polite"></output>
 </details>
+</section>
+<figure aria-hidden="true"><svg viewBox="0 0 460 354" role="img" aria-label="Ожившая кассета в синей кипе со звездой Давида машет рукой и спрашивает «А если…»">
+<ellipse cx="228" cy="334" rx="138" ry="9" fill="#172240" opacity=".11"/>
+<g stroke="#172240" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round" fill="#fffdf3">
+<!-- Springy legs and blue sneakers -->
+<path d="M193 246Q173 274 176 306M259 251Q262 289 292 303" stroke-width="13" fill="none"/>
+<path d="M160 300Q165 293 190 296L193 322Q192 331 182 332L111 330C102 316 116 296 140 298L153 305Z" fill="#193ed2"/>
+<path d="M110 319Q137 324 192 320L194 330Q166 337 111 330Q106 327 110 319Z"/>
+<path d="M144 301L135 307M154 305L146 311" stroke="#fffdf3" stroke-width="3"/>
+<g transform="rotate(-12 303 306)">
+<path d="M275 301L303 294L309 302Q334 288 350 303Q359 312 356 324H272Z" fill="#193ed2"/>
+<path d="M272 317Q320 324 356 315L357 325Q334 334 272 327Z"/>
+<path d="M311 302L318 308M322 298L328 304" stroke="#fffdf3" stroke-width="3"/>
+</g>
+<!-- One hand points to the introduction, the other waves -->
+<path d="M154 207Q111 232 83 199M323 205Q386 229 398 163" stroke-width="12" fill="none"/>
+<g transform="translate(2 12) rotate(-14 63 187)">
+<path d="M77 170Q101 181 94 198L85 211Q66 226 55 215Q40 218 39 206Q28 202 33 189L15 187C2 185 5 168 19 169L51 169Q45 159 56 156Q65 154 77 170Z"/>
+<path d="M33 189L53 190Q62 192 56 201L42 206M56 201Q64 205 55 215M51 169Q54 176 70 179Q61 182 61 188" fill="none" stroke-width="3"/>
+<path d="M80 212L94 189Q100 182 105 190L86 221Q78 222 80 212Z"/>
+</g>
+<g transform="translate(8 0) rotate(12 393 125)">
+<path d="M372 162C356 150 360 141 345 125C337 116 348 106 357 112L369 122L359 89C355 76 370 71 376 83L387 109L386 75C385 61 403 61 404 74L405 109L416 86C422 75 436 81 432 94L422 126Q419 149 403 162Z"/>
+<path d="M369 122Q388 123 393 141M399 121L402 130" fill="none" stroke-width="3"/>
+<rect x="368" y="156" width="40" height="13" rx="6.5"/>
+</g>
+<path d="M373 65L362 52M391 54L389 37M438 63L450 52" stroke-width="4" stroke="#193ed2"/>
+<!-- Cassette shell and tape reels -->
+<g transform="rotate(7 232 172)">
+<rect x="129" y="81" width="211" height="183" rx="21" fill="#c54127"/>
+<rect x="120" y="73" width="212" height="183" rx="21" fill="#ff6635"/>
+<rect x="136" y="101" width="182" height="100" rx="16" fill="#ffbc85"/>
+<path d="M136 173H318V186Q318 201 302 201H152Q136 201 136 186Z" fill="#e6fa6c"/>
+<path d="M151 256L167 236H284L301 256Z" fill="#ffbc85"/>
+<circle cx="142" cy="88" r="4"/><circle cx="306" cy="88" r="4"/>
+<path d="M173 247H183M265 247H275" stroke-width="6"/>
+<!-- Cover face -->
+<path d="M183 127Q190 114 205 114M246 112Q264 107 274 119" fill="none" stroke-width="5.5"/>
+<ellipse cx="205" cy="160" rx="23" ry="32"/><ellipse cx="254" cy="156" rx="24" ry="33"/>
+<g stroke="none" fill="#172240">
+<ellipse cx="197" cy="159" rx="11" ry="19"/><ellipse cx="246" cy="156" rx="11" ry="19"/>
+<circle cx="201" cy="152" r="4" fill="white"/><circle cx="250" cy="149" r="4" fill="white"/>
+</g>
+<path d="M208 205Q239 212 261 193C262 234 221 239 208 205Z" fill="#172240"/>
+<path d="M222 219Q233 209 251 215Q239 231 222 219" fill="#ff9482" stroke="none"/>
+<path d="M204 209L210 201M256 191L265 195" stroke-width="3.5"/>
+<path d="M179 194L183 188M187 197L191 191M275 184L279 178M283 187L287 181" stroke-width="3.5" stroke="#bd2b1d"/>
+<!-- Kippah with a woven rim -->
+<g transform="rotate(-14 244 71)">
+<path d="M180 80C185 3 299 1 309 79Q248 101 180 80Z" fill="#193ed2"/>
+<path d="M242 24Q207 34 205 83M247 24Q279 34 285 83" stroke-width="2.6" fill="none"/>
+<path d="M185 73Q248 91 304 72" fill="none" stroke="#f8f6ec" stroke-width="3.3" stroke-dasharray="5 5"/>
+<path d="M244 35L261 65H227ZM244 75L227 45H261Z" stroke="#e6fa6c" stroke-width="3" fill="none"/>
+</g></g>
+<g transform="translate(-2 -2) scale(.93) rotate(-7 90 53)">
+<path d="M33 18H142Q164 18 164 42V65Q164 82 145 82H132L143 106L104 82H33Q12 82 12 60V40Q12 18 33 18Z" fill="#e6fa6c"/>
+<text x="88" y="61" stroke="none" text-anchor="middle" fill="#172240" font-family="Arial,sans-serif" font-weight="bold" font-size="31" letter-spacing="-1.7">А если…</text>
+</g></g>
+<path d="M399 218L406 244L431 251L406 257L399 283L392 257L366 251L392 244Z M65 247L70 263L86 268L70 273L65 289L60 273L44 268L60 263Z" fill="#193ed2"/>
+</svg></figure>
 </main>
 <script>
 for(const button of document.querySelectorAll('button[data-copy]')){
